@@ -9,7 +9,7 @@
 <title>东南亚跨境T恤选品情报作战中枢 · 泰国 & 马来西亚</title>
 <meta name="description" content="专注泰国与马来西亚跨境外贸T恤选品情报平台：官方节日日历、平台热销爆款、娱乐档期与短视频热门IP，经 Google Gemini AI 全量真实性核定。">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='14'%20fill='%230f172a'/%3E%3Ctext%20x='32'%20y='45'%20font-size='36'%20text-anchor='middle'%3E%F0%9F%91%95%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=20261121-v9">
+<link rel="stylesheet" href="style.css?v=20261207-v11">
 <script src="vendor/echarts.min.js"></script>
 <script>if(typeof echarts==='undefined'){document.write('<scr'+'ipt src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></scr'+'ipt>');}</script>
 
@@ -104,14 +104,15 @@
   </header>
 
   <main class="main">
-    <!-- 工作区频道分类切换栏 (告别超长页面杂乱，1屏1主题) -->
+    <!-- 工作区频道分类切换栏 (单行清爽分类，绝不折行) -->
     <div class="hub-nav-bar" id="hub-nav-bar">
-      <button class="hub-tab active" data-hub="overview" type="button">🎯 今日作战总览</button>
-      <button class="hub-tab" data-hub="calendar" type="button">📅 选品日历与文化</button>
-      <button class="hub-tab" data-hub="commerce" type="button">🏅 T恤爆款与热搜</button>
-      <button class="hub-tab" data-hub="trends" type="button">🎬 影视娱乐与社媒</button>
-      <button class="hub-tab" data-hub="ops" type="button">🛡️ 海关气象与资讯</button>
-      <button class="hub-tab" data-hub="all" type="button" style="margin-left:auto;">📋 全部平铺</button>
+      <button class="hub-tab active" data-hub="overview" type="button">🎯 总览</button>
+      <button class="hub-tab" data-hub="calendar" type="button">📅 日历文化</button>
+      <button class="hub-tab" data-hub="commerce" type="button">🏅 爆款店铺</button>
+      <button class="hub-tab" data-hub="search" type="button">🔍 热搜词库</button>
+      <button class="hub-tab" data-hub="trends" type="button">🎬 社媒演艺</button>
+      <button class="hub-tab" data-hub="ops" type="button">🛡️ 税则资讯</button>
+      <button class="hub-tab" data-hub="all" type="button" style="margin-left:auto;">📋 全部</button>
     </div>
 
     <!-- 中枢 1：今日作战顶层中枢 (AI 选品决策 + 真实性证书 + 核心指标) -->
@@ -141,9 +142,66 @@
       <div id="calendar-body"></div>
     </section>
 
-    <!-- 中枢 3：电商货架爆款与站内热搜 (全宽清爽排版) -->
+    <!-- 新增板块 1：泰马文化禁忌与色系印花指南 -->
+    <section class="card-modern hub-panel" id="sec-culture-guide" data-hub-group="calendar all">
+      <div class="card-head">
+        <div class="card-title-group">
+          <h2>🎨 泰马文化禁忌与色系印花指南</h2>
+          <span class="badge-amber">宗教王室红线 · 清真礼仪 · 节庆色系</span>
+        </div>
+        <div class="card-desc">专为泰国佛教/王室文化与马来西亚多元/清真（Halal）市场定制的 T 恤印花与版型避坑指南。</div>
+      </div>
+      <div id="culture-guide-body"></div>
+    </section>
+
+    <!-- 中枢 3：爆款店铺与选品规格 (按决策顺序排列：面料定价 -> 爆款榜 -> 标杆店铺 -> 本地同步工具) -->
     <div class="hub-panel hub-stack" data-hub-group="commerce all">
-      <!-- 独立专属板块：生意参谋 / 知虾 / FastMoss 本地导出实时榜单 -->
+      <!-- 1. 泰马面料克重与尺码定价矩阵 -->
+      <section class="card-modern" id="sec-fabric-sizing">
+        <div class="card-head">
+          <div class="card-title-group">
+            <h2>👕 泰马面料克重、尺码与黄金定价矩阵</h2>
+            <span class="badge-green">热带湿热克重 · 泰码 vs 大马Muslimah版型</span>
+          </div>
+          <div class="card-desc">根据泰国（偏修身/Boxy落肩）与马来西亚（Muslimah 长袖遮臀/大码包容）真实体型与消费力制定选品规格。</div>
+        </div>
+        <div id="fabric-sizing-body"></div>
+      </section>
+
+      <!-- 2. 电商三平台热销爆款榜 -->
+      <section class="card-modern" id="sec-products">
+        <div class="card-head">
+          <div class="card-title-group">
+            <h2>🏅 电商三平台热销爆款榜 (100% 纯T恤)</h2>
+            <span class="badge-blue">Shopee / Lazada / TikTok Shop</span>
+          </div>
+          <div class="card-desc">已剔除全部非T恤杂质与过季商品，每款附带AI总结与直通榜单链接，下方挂载国内选品助手黑马雷达。</div>
+        </div>
+        <div class="filters" id="prod-tabs"></div>
+        <div id="best-wrap">
+          <div class="filters" id="best-filters"></div>
+          <div id="best-body"></div>
+        </div>
+        <div id="comp-wrap" style="display:none">
+          <div class="filters" id="comp-filters"></div>
+          <div id="competitor-body"></div>
+        </div>
+      </section>
+
+      <!-- 3. 泰马标杆店铺与竞品雷达 -->
+      <section class="card-modern" id="sec-competitors">
+        <div class="card-head">
+          <div class="card-title-group">
+            <h2>🏪 泰马标杆店铺与竞品雷达</h2>
+            <span class="badge-blue">36 家本土头部卖家 · 定价与风格拆解</span>
+          </div>
+          <div class="card-desc">覆盖 Shopee / Lazada / TikTok Shop 泰马两站热卖 T 恤标杆店，直观拆解主力客单价、版型与切入点。</div>
+        </div>
+        <div class="filters" id="comp-radar-filters"></div>
+        <div id="comp-radar-body"></div>
+      </section>
+
+      <!-- 4. 生意参谋 / 知虾 / FastMoss 本地导出实时榜单 (工具同步区) -->
       <section class="card-modern" id="sec-local-import" style="border-color:rgba(56,189,248,0.28);">
         <div class="card-head">
           <div class="card-title-group">
@@ -164,36 +222,33 @@
         </div>
         <div id="local-import-body"></div>
       </section>
+    </div>
 
-      <section class="card-modern" id="sec-products">
-        <div class="card-head">
-          <div class="card-title-group">
-            <h2>🏅 电商三平台热销爆款榜 (100% 纯T恤)</h2>
-            <span class="badge-blue">Shopee / Lazada / TikTok Shop</span>
-          </div>
-          <div class="card-desc">已剔除全部非T恤杂质与过季商品，每款附带AI总结与直通榜单链接，下方挂载国内选品助手黑马雷达。</div>
-        </div>
-        <div class="filters" id="prod-tabs"></div>
-        <div id="best-wrap">
-          <div class="filters" id="best-filters"></div>
-          <div id="best-body"></div>
-        </div>
-        <div id="comp-wrap" style="display:none">
-          <div class="filters" id="comp-filters"></div>
-          <div id="competitor-body"></div>
-        </div>
-      </section>
-
+    <!-- 中枢 3B：独立热搜蓝海与实时长尾词库频道 -->
+    <div class="hub-panel hub-stack" data-hub-group="search all">
       <section class="card-modern" id="sec-search">
         <div class="card-head">
           <div class="card-title-group">
             <h2>🔍 泰马站内热搜榜 & 14天热度趋势曲线</h2>
-            <span class="badge-green">高频热词 · 货架稀缺空档</span>
+            <span class="badge-green">450+ 高频热词 · 货架稀缺空档</span>
           </div>
           <div class="card-desc">挖掘搜索量环比翻倍的先发暴利空档款，顶部展示 Top 5 热词近14天走势，附带泰/马原文、AI总结与直通链接。</div>
         </div>
         <div class="filters" id="search-filters"></div>
         <div id="search-body"></div>
+      </section>
+
+      <!-- 新增板块 4：今日 Google / YouTube 泰马实时长尾联想词库 -->
+      <section class="card-modern" id="sec-live-keywords">
+        <div class="card-head">
+          <div class="card-title-group">
+            <h2>⚡ 今日 Google / YouTube 泰马实时长尾联想词库</h2>
+            <span class="badge-purple">260+ 实时下拉词 · 抢占蓝海长尾</span>
+          </div>
+          <div class="card-desc">每日免登录实时探测泰国（泰语）与马来西亚（马来语/英语）买家正在输入的下拉联想词，一键直达核验。</div>
+        </div>
+        <div class="filters" id="live-kw-filters"></div>
+        <div id="live-kw-body"></div>
       </section>
     </div>
 
@@ -224,6 +279,18 @@
           <div class="card-desc">经官方票务核验日期与 AI 侵权风险评级，自动计算应援服采购黄金爆发期。</div>
         </div>
         <div id="entertainment-body"></div>
+      </section>
+
+      <!-- 新增板块 5：泰马高热潮玩与影视 IP 合规热点库 -->
+      <section class="card-modern" id="sec-ip-matrix">
+        <div class="card-head">
+          <div class="card-title-group">
+            <h2>🛡️ 泰马高热潮玩与影视 IP 合规热点库</h2>
+            <span class="badge-purple">潮玩 · 联名 · 版权红线预警</span>
+          </div>
+          <div class="card-desc">汇总泰国与马来西亚高热潮玩（Labubu/Butterbear等）与影视动画 IP 热度信号，并标注商用二创合规边界。</div>
+        </div>
+        <div id="ip-matrix-body"></div>
       </section>
     </div>
 
@@ -362,14 +429,14 @@
     </div>
     <div class="wallpaper-modal-body">
       <div style="display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap;">
-        <input type="text" id="ai-search-input" class="modern-wp-input" style="padding:10px 14px;font-size:13.5px;min-width:240px;" placeholder="输入任意词秒搜或查维基百科：如 泼水节、Songkran、Batik、Wicked、泰国...">
+        <input type="text" id="ai-search-input" class="modern-wp-input" style="padding:10px 14px;font-size:13.5px;min-width:240px;" placeholder="支持自然语言提问：如 近期演唱会、提前3个月备货、泰国近期节日、马来爆款...">
         <button class="btn-wp-primary" id="btn-ai-search-go" type="button">🔍 站内速搜</button>
         <button class="btn-wp-secondary" id="btn-wiki-search-go" type="button" style="border-color:rgba(16,185,129,0.45);color:#6ee7b7;background:rgba(16,185,129,0.12);" title="实时联网查询中文/英文维基百科词条">📖 查维基百科</button>
       </div>
       <div class="ai-quick-chips" id="ai-quick-chips" style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;"></div>
       <div id="wiki-live-box" style="display:none;background:rgba(16,185,129,0.08);border:1px solid rgba(16,185,129,0.35);border-radius:8px;padding:12px 14px;margin-bottom:12px;"></div>
       <div id="ai-assistant-answer" style="background:rgba(56,189,248,0.08);border:1px solid rgba(56,189,248,0.28);border-radius:8px;padding:10px 14px;margin-bottom:12px;font-size:12.5px;color:#e2e8f0;line-height:1.55;"></div>
-      <div id="ai-assistant-results" style="display:flex;flex-direction:column;gap:8px;max-height:46vh;overflow-y:auto;"></div>
+      <div id="ai-assistant-results" style="display:flex;flex-direction:column;gap:8px;"></div>
     </div>
   </div>
 </div>
@@ -453,6 +520,6 @@
   </div>
 </div>
 
-<script src="app.js?v=20261121-v15"></script>
+<script src="app.js?v=20261207-v22"></script>
 </body>
 </html>
