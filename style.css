@@ -1762,3 +1762,158 @@ body{
   margin-bottom: 22px;
 }
 .ai-fab-btn { display: none !important; }
+
+/* ==========================================================================
+   V13 极简清爽双模排版系统（默认：清爽浅色商务风 | 可选：深灰夜间模式）
+   ========================================================================== */
+body:not(.theme-dark) {
+  background: #f4f6f9 !important;
+  color: #0f172a !important;
+}
+body:not(.theme-dark) #wallpaper-layer,
+body:not(.theme-dark) #wallpaper-overlay {
+  display: none !important;
+}
+body:not(.theme-dark) .topbar,
+body:not(.theme-dark) .hub-nav-bar,
+body:not(.theme-dark) .card-modern,
+body:not(.theme-dark) .filters-modern {
+  background: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04) !important;
+  color: #0f172a !important;
+}
+body:not(.theme-dark) .topbar-title h1,
+body:not(.theme-dark) .card-title-group h2,
+body:not(.theme-dark) .g-title,
+body:not(.theme-dark) .ent-title,
+body:not(.theme-dark) .kpi-val,
+body:not(.theme-dark) th {
+  color: #0f172a !important;
+}
+body:not(.theme-dark) .region-pill,
+body:not(.theme-dark) .status-indicator-inline,
+body:not(.theme-dark) .topbar-clocks,
+body:not(.theme-dark) .wallpaper-toggle-btn,
+body:not(.theme-dark) .refresh-btn,
+body:not(.theme-dark) .hub-tab,
+body:not(.theme-dark) .fbtn,
+body:not(.theme-dark) .ent-chip {
+  background: #f8fafc !important;
+  border: 1px solid #e2e8f0 !important;
+  color: #334155 !important;
+}
+body:not(.theme-dark) .hub-tab.active,
+body:not(.theme-dark) .fbtn.active {
+  background: #0284c7 !important;
+  border-color: #0284c7 !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+}
+body:not(.theme-dark) .topbar-search {
+  background: #f8fafc !important;
+  border: 1px solid #cbd5e1 !important;
+}
+body:not(.theme-dark) .topbar-ai-input {
+  color: #0f172a !important;
+}
+body:not(.theme-dark) .g-card,
+body:not(.theme-dark) .ent-card,
+body:not(.theme-dark) .kpi-card {
+  background: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03) !important;
+}
+body:not(.theme-dark) .g-card:hover,
+body:not(.theme-dark) .ent-card:hover {
+  border-color: #0284c7 !important;
+  background: #f8fafc !important;
+  box-shadow: 0 4px 12px rgba(2, 132, 199, 0.08) !important;
+}
+body:not(.theme-dark) .g-tag,
+body:not(.theme-dark) .g-heat,
+body:not(.theme-dark) .badge-accent,
+body:not(.theme-dark) .badge-blue,
+body:not(.theme-dark) .badge-green,
+body:not(.theme-dark) .badge-amber {
+  background: #f1f5f9 !important;
+  border: 1px solid #e2e8f0 !important;
+  color: #334155 !important;
+}
+body:not(.theme-dark) .g-opp,
+body:not(.theme-dark) .ent-ai-box,
+body:not(.theme-dark) .g-ai-summary {
+  background: #f8fafc !important;
+  border-left: 2px solid #cbd5e1 !important;
+  color: #475569 !important;
+}
+body:not(.theme-dark) .data-table td,
+body:not(.theme-dark) table.tbl td,
+body:not(.theme-dark) .cal-meta,
+body:not(.theme-dark) .ent-meta {
+  color: #475569 !important;
+  border-color: #e2e8f0 !important;
+}
+body:not(.theme-dark) .sidebar {
+  background: #ffffff !important;
+  border-right: 1px solid #e2e8f0 !important;
+}
+body:not(.theme-dark) .sidebar .nav a,
+body:not(.theme-dark) .sidebar .brand-title {
+  color: #0f172a !important;
+}
+
+/* ---------- 卡片等高对齐（3列/2列整齐网格，彻底消灭高低错落） ---------- */
+.g-grid, .ent-grid {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)) !important;
+  gap: 16px !important;
+  align-items: stretch !important;
+}
+.g-card, .ent-card {
+  height: 100% !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: flex-start !important;
+  padding: 14px 16px !important;
+  border-radius: 10px !important;
+}
+.g-title, .ent-title {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  min-height: 2.8em;
+}
+.g-opp, .ent-ai-box, .g-ai-summary {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font-size: 12px !important;
+}
+.g-foot, .ent-foot {
+  margin-top: auto !important;
+  padding-top: 8px !important;
+  border-top: 1px solid rgba(148, 163, 184, 0.16);
+}
+
+/* ---------- 去除冗余大段说明文字与杂乱徽章 ---------- */
+.card-desc {
+  display: none !important;
+}
+.card-head {
+  margin-bottom: 14px !important;
+  padding-bottom: 10px !important;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+}
+.ai-audit-banner {
+  padding: 10px 16px !important;
+  margin-bottom: 16px !important;
+  border-radius: 10px !important;
+}
+body:not(.theme-dark) .ai-audit-banner {
+  background: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  color: #0f172a !important;
+}

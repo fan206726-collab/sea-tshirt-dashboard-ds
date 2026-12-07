@@ -2883,6 +2883,18 @@
   // ==========================================================================
   function initAiAssistant(){
     var modal = document.getElementById('ai-assistant-modal');
+    var btnTheme = document.getElementById('btn-theme-mode');
+    if(btnTheme){
+      var savedTheme = localStorage.getItem('sea_theme_mode') || 'light';
+      document.body.classList.toggle('theme-dark', savedTheme === 'dark');
+      btnTheme.textContent = savedTheme === 'dark' ? '☀️' : '🌙';
+      btnTheme.onclick = function(){
+        var isDark = !document.body.classList.contains('theme-dark');
+        document.body.classList.toggle('theme-dark', isDark);
+        localStorage.setItem('sea_theme_mode', isDark ? 'dark' : 'light');
+        btnTheme.textContent = isDark ? '☀️' : '🌙';
+      };
+    }
     var btnTop = document.getElementById('btn-ai-assistant-top');
     var btnFab = document.getElementById('btn-ai-fab');
     var btnClose = document.getElementById('btn-close-ai-assistant');
