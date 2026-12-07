@@ -3082,8 +3082,8 @@
           onOpen: function(){ modal.style.display='none'; showIpDetail(it); }
         });
       });
-      // 10. 泰马实时资讯流 (news_feed)
-      ((D.news_feed || {}).items || []).slice(0, 80).forEach(function(it){
+      // 10. 泰马实时资讯流 (news_feed 全量)
+      ((D.news_feed || {}).items || []).forEach(function(it){
         idx.push({
           kind: 'news',
           siteTag: inferSite((it.country||'') + ' ' + (it.source||'') + ' ' + (it.title||'')),
@@ -3097,31 +3097,119 @@
           rawText: ('资讯 新闻 动态 ' + JSON.stringify(it)).toLowerCase()
         });
       });
+      // 11. X (Twitter) 泰马实时热词 (x_trends) & Google Trends (live_trends)
+      ['TH', 'MY'].forEach(function(cc){
+        var ccName = cc === 'TH' ? '🇹🇭 泰国' : '🇲🇾 马来';
+        ((D.x_trends || {})[cc] || []).forEach(function(it){
+          idx.push({
+            kind: 'trend',
+            siteTag: cc,
+            dateStr: it.t || '',
+            daysLeft: 0,
+            cat: '𝕏 ' + ccName + ' X热词',
+            title: it.tag || it.title || '',
+            sub: ccName + ' · #' + (it.rank||'') + ' · 📅 ' + (it.t || ''),
+            summary: it.source || 'X 实时热议话题，可提炼无版权梗文案做快反印花。',
+            url: it.url || '',
+            rawText: ('x twitter 热词 话题 趋势 ' + ccName + ' ' + JSON.stringify(it)).toLowerCase()
+          });
+        });
+        ((D.live_trends || {})[cc] || []).forEach(function(it){
+          idx.push({
+            kind: 'trend',
+            siteTag: cc,
+            dateStr: it.t || '',
+            daysLeft: 0,
+            cat: '📈 ' + ccName + ' 飙升词',
+            title: it.title || '',
+            sub: ccName + ' · ' + (it.traffic || '实时飙升') + ' · 📅 ' + (it.t || ''),
+            summary: 'Google Trends ' + ccName + ' 实时飙升词，适合快速测款或抢占搜索流量。',
+            url: it.url || '',
+            rawText: ('google trends 飙升 热搜 趋势 ' + ccName + ' ' + JSON.stringify(it)).toLowerCase()
+          });
+        });
+      });
+      // 12. 文化百科词条 (wiki_terms) & 宏观电商指标 (market_watch)
+      var wt = D.wiki_terms || {};
+      Object.keys(wt).forEach(function(k){
+        var w = wt[k] || {};
+        idx.push({
+          kind: 'holiday',
+          siteTag: inferSite(k + ' ' + (w.title||'') + ' ' + (w.extract||'')),
+          dateStr: '',
+          daysLeft: null,
+          cat: '📖 文化百科',
+          title: w.title || k,
+          sub: (w.lang || 'zh') + ' · Wikipedia 核验',
+          summary: (w.extract || '').slice(0, 140),
+          url: w.url || '',
+          rawText: ('百科 文化 习俗 词条 ' + k + ' ' + JSON.stringify(w)).toLowerCase()
+        });
+      });
+      ((D.meta || {}).market_watch || []).forEach(function(m){
+        idx.push({
+          kind: 'market',
+          siteTag: inferSite((m.metric||'') + ' ' + (m.value||'')),
+          dateStr: '',
+          daysLeft: null,
+          cat: '📊 泰马市场数据',
+          title: m.metric || '',
+          sub: (m.value || '').slice(0, 60),
+          summary: (m.note || '') + ' · ' + (m.source || ''),
+          url: '',
+          rawText: ('市场 大盘 gmv aov 客单价 份额 电商 数据 ' + JSON.stringify(m)).toLowerCase()
+        });
+      });
       return idx;
     }
 
     var SYNONYM_MAP = {
-      '纯棉': ['cotton', '精梳棉', '220g', '200g', '重磅', '纯棉'],
-      '重磅': ['220g', '240g', '260g', 'heavyweight', '重磅', 'boxy'],
-      '宽松': ['oversized', 'oversize', 'boxy', '落肩', '宽松', 'labuh'],
+      '纯棉': ['cotton', '精梳棉', '220g', '200g', '重磅', '纯棉', '100%棉'],
+      '重磅': ['220g', '240g', '260g', 'heavyweight', '重磅', 'boxy', '厚实'],
+      '宽松': ['oversized', 'oversize', 'boxy', '落肩', '宽松', 'labuh', '街头'],
+      'oversize': ['oversized', 'oversize', '宽松', '落肩', 'boxy', '大码'],
       '大码': ['plus size', 'oversized', '3xl', '4xl', '5xl', '大码', '宽松'],
-      '防晒': ['uv', '速干', '凉感', '冰丝', '防晒'],
-      '穆斯林': ['muslimah', 'labuh', 'lengan panjang', '长袖', '遮臀', '清真'],
-      '演唱会': ['演唱会', '音乐节', '见面会', '巡演', 'concert', 'festival', 'live'],
-      '节日': ['节日', '节庆', '假日', '公假', '习俗', 'holiday', '水灯节', '宋干', '圣诞', '开斋'],
-      '侵权': ['侵权', '版权', '高危', '红线', '肖像', '合规', 'logo'],
-      '爆款': ['爆款', '热销', '销量', '好卖', 'bestseller'],
-      '店铺': ['店铺', '竞品', '卖家', '同行'],
-      '价格': ['thb', 'rm', 'myr', '定价', '价格', '利润']
+      '防晒': ['uv', '速干', '凉感', '冰丝', '防晒', '透气'],
+      '穆斯林': ['muslimah', 'labuh', 'lengan panjang', '长袖', '遮臀', '清真', '开斋'],
+      '演唱会': ['演唱会', '音乐节', '见面会', '巡演', 'concert', 'festival', 'live', 'tour', '应援'],
+      '节日': ['节日', '节庆', '假日', '公假', '习俗', 'holiday', '水灯节', '宋干', '泼水节', '圣诞', '开斋', '春节', '黑五'],
+      '泼水节': ['songkran', '泼水节', '宋干节', '泰国新年'],
+      '水灯节': ['loy krathong', '水灯节', '天灯节'],
+      '黑五': ['black friday', '黑五', 'cyber monday', '网一'],
+      '圣诞': ['christmas', 'xmas', '圣诞'],
+      '侵权': ['侵权', '版权', '高危', '红线', '肖像', '合规', 'logo', '二创'],
+      '爆款': ['爆款', '热销', '销量', '好卖', 'bestseller', '畅销'],
+      '店铺': ['店铺', '竞品', '卖家', '同行', '标杆'],
+      '价格': ['thb', 'rm', 'myr', '定价', '价格', '利润', 'aov', '客单价'],
+      '动漫': ['anime', '动漫', '二次元', 'manga', 'anilist', '番剧'],
+      '复古': ['vintage', 'retro', '复古', '做旧', '水洗'],
+      '情侣': ['couple', '情侣', '亲子', 'family', '套装'],
+      'tiktok': ['tiktok', '短视频', '热梗', 'viral'],
+      'shopee': ['shopee', '虾皮'],
+      'lazada': ['lazada', '来赞达'],
+      'bkk': ['曼谷', 'bangkok', 'bkk', '泰国'],
+      'kl': ['吉隆坡', 'kuala lumpur', 'kl', '马来'],
+      'cny': ['春节', '农历新年', 'cny', 'chinese new year', '新年'],
+      'eid': ['开斋节', 'eid', 'raya', 'hari raya'],
+      'xmas': ['圣诞', 'christmas', 'xmas'],
+      'jay': ['周杰伦', 'jay chou'],
+      'skz': ['stray kids', 'skz'],
+      'bp': ['blackpink', 'bp'],
+      'tt': ['tiktok'],
+      'yt': ['youtube'],
+      'nf': ['netflix']
     };
 
     function parseIntent(q){
       var s = q.toLowerCase();
       var intent = {
         raw: q,
-        wantRecent: /(近期|最近|马上|即将|这几天|这周|本月|近期内|近期有)/.test(s),
+        wantRecent: /(近期|最近|马上|即将|这几天|这周|本周|本月|近期内|近期有)/.test(s),
         wantPrep3M: /(提前|3个月|三个月|1~3个月|黄金备货|q1|明年)/.test(s),
         wantToday: /(今天|今日|最新|实时)/.test(s),
+        wantSafe: /(不侵权|无侵权|安全|无版权|原创|合规|避坑)/.test(s),
+        wantHighProfit: /(高利润|高客单|精品|重磅|220g|240g|260g)/.test(s),
+        wantVolume: /(走量|平价|低价|引流|性价比|150|199)/.test(s),
         monthFilter: null,
         siteFilter: null,
         kindFilter: null,
@@ -3134,22 +3222,29 @@
         if(nm > 12) nm -= 12;
         intent.monthFilter = ('0' + nm).slice(-2);
       }
-      if(/(泰国|曼谷|芭堤雅|清迈|泰语)/.test(s)) intent.siteFilter = 'TH';
-      else if(/(马来|大马|吉隆坡|槟城|马来语|穆斯林|muslimah)/.test(s)) intent.siteFilter = 'MY';
+      if(/(泰国|曼谷|芭堤雅|清迈|泰语|thailand|bangkok|\bth\b)/.test(s)) intent.siteFilter = 'TH';
+      else if(/(马来|大马|吉隆坡|槟城|马来语|穆斯林|muslimah|malaysia|\bmy\b)/.test(s)) intent.siteFilter = 'MY';
 
-      if(/(演唱会|音乐节|见面会|演出|巡演|concert|festival)/.test(s)) intent.kindFilter = 'concert';
-      else if(/(节日|节庆|假日|公假|习俗|文化)/.test(s)) intent.kindFilter = 'holiday';
-      else if(/(爆款|热销|卖什么|好卖|款式)/.test(s)) intent.kindFilter = 'bestseller';
+      if(/(演唱会|音乐节|见面会|演出|巡演|concert|festival|tour)/.test(s)) intent.kindFilter = 'concert';
+      else if(/(节日|节庆|假日|公假|习俗|文化|泼水|宋干|水灯|圣诞|开斋|春节|黑五)/.test(s)) intent.kindFilter = 'holiday';
+      else if(/(爆款|热销|卖什么|好卖|款式|bestseller)/.test(s)) intent.kindFilter = 'bestseller';
       else if(/(热搜|搜索词|关键词|蓝海|联想词)/.test(s)) intent.kindFilter = 'search';
       else if(/(店铺|竞品|卖家|同行)/.test(s)) intent.kindFilter = 'shop';
-      else if(/(趋势|热点|社媒|tiktok|youtube|x|netflix|热梗)/.test(s)) intent.kindFilter = 'trend';
+      else if(/(趋势|热点|社媒|tiktok|youtube|netflix|热梗|x热词)/.test(s)) intent.kindFilter = 'trend';
       else if(/(侵权|版权|禁忌|合规|风险|红线)/.test(s)) intent.kindFilter = 'ip';
+      else if(/(gmv|aov|客单价|大盘|市场数据|份额)/.test(s)) intent.kindFilter = 'market';
 
-      // 清洗意图停用词，提取真正的内容关键词
-      var cleaned = s.replace(/(请问|帮我|查一下|查看|查询|有没有|有什么|哪些|什么|最近|近期|马上|即将|提前|备货|三个月|3个月|下个月|下月|今天|今日|最新|实时|的|在|和|与|卖|好卖|比较|推荐|一下)/g, ' ');
+      // 中英文边界自动拆词（如 "220g纯棉" -> "220g 纯棉"）并清洗停用词
+      var normalized = s
+        .replace(/([a-z0-9]+)([^\x00-\xff])/gi, '$1 $2')
+        .replace(/([^\x00-\xff])([a-z0-9]+)/gi, '$1 $2');
+      // 清洗停用词（保留实质产品词与反推目标词）
+      var cleaned = normalized.replace(/(请问|帮我|查一下|查看|查询|搜索|找一下|有没有|有什么|哪些|什么|最近|近期|马上|即将|提前|备货|三个月|3个月|下个月|下月|今天|今日|最新|实时|不侵权|无侵权|安全|高利润|高客单|走量|平价|的|在|和|与|卖|好卖|比较|推荐|一下|吗|呢|反推|分析)/g, ' ');
       var rawTokens = cleaned.split(/[\s,，。？?！!、/]+/).filter(function(w){ return w.length >= 1; });
+      var seenTk = {};
       rawTokens.forEach(function(tk){
-        // 如果纯是“泰国/马来/演唱会/节日/爆款”等已被 intent 捕获的词，仍保留为加分项但不强卡死
+        if(seenTk[tk]) return;
+        seenTk[tk] = true;
         var exps = [tk];
         Object.keys(SYNONYM_MAP).forEach(function(sk){
           if(tk.indexOf(sk)>=0 || sk.indexOf(tk)>=0){ exps = exps.concat(SYNONYM_MAP[sk]); }
@@ -3167,35 +3262,53 @@
       var intent = parseIntent(q);
 
       if(!q){
-        matched = _idx.slice(0, 15);
+        matched = _idx.slice(0, 15).map(function(it){ return Object.assign({}, it, { _reasons: ['📌 推荐情报'] }); });
       } else {
         var scored = [];
         _idx.forEach(function(item){
           var score = 0;
-          // 1. 类别强过滤（如果用户明确问了演唱会/节日/店铺/爆款等）
+          var reasons = [];
+          // 0. 若用户明确要求“不侵权/安全”，剔除高危 IP 项并加分合规项
+          if(intent.wantSafe){
+            if(item.kind === 'ip' || /高危|高风险|肖像权|disney|marvel|sanrio|labubu|pokemon|one piece/i.test(item.rawText)) return;
+            if(item.kind === 'holiday' || item.kind === 'search'){ score += 18; reasons.push('🛡️ 低风险'); }
+          }
+          // 1. 类别加权（主类+45，关联类不强杀而给较低分以便多维召回）
           if(intent.kindFilter){
-            if(item.kind === intent.kindFilter) score += 40;
-            else if(intent.kindFilter === 'ip' && (item.kind === 'holiday' || item.kind === 'bestseller')) score += 15;
+            if(item.kind === intent.kindFilter){ score += 45; }
+            else if(intent.kindFilter === 'ip' && (item.kind === 'holiday' || item.kind === 'bestseller')){ score += 18; }
+            else if(intent.kindFilter === 'trend' && (item.kind === 'news' || item.kind === 'movie')){ score += 12; }
+            else if(intent.kindFilter === 'bestseller' && item.kind === 'search'){ score += 15; }
+            else if(intent.kindFilter === 'concert' && item.kind === 'news'){ score += 10; }
             else return;
           }
           // 2. 国家站点过滤
           if(intent.siteFilter){
-            if(item.siteTag === intent.siteFilter || item.siteTag === 'TH_MY') score += 25;
+            if(item.siteTag === intent.siteFilter || item.siteTag === 'TH_MY'){
+              score += 25;
+              reasons.push(intent.siteFilter === 'TH' ? '🇹🇭 泰国' : '🇲🇾 马来');
+            }
             else if(item.siteTag === 'GLOBAL' && !intent.kindFilter) score += 5;
             else return;
           }
           // 3. 时间窗过滤与加分
           if(intent.wantPrep3M){
-            if(item.daysLeft !== null && item.daysLeft >= 25 && item.daysLeft <= 130) score += 35;
-            else if(item.daysLeft !== null) return;
+            if(item.daysLeft !== null && item.daysLeft >= 25 && item.daysLeft <= 130){
+              score += 35;
+              reasons.push('⏳ 30~120天备货窗');
+            } else if(item.daysLeft !== null) return;
           } else if(intent.wantRecent){
-            if(item.daysLeft !== null && item.daysLeft >= 0 && item.daysLeft <= 95) score += 35;
-            else if(item.daysLeft !== null && item.daysLeft < 0) return;
+            if(item.daysLeft !== null && item.daysLeft >= 0 && item.daysLeft <= 95){
+              score += 35;
+              reasons.push('🔥 近期临近');
+            } else if(item.daysLeft !== null && item.daysLeft < 0) return;
           }
           if(intent.monthFilter){
             var mPart = String(item.dateStr || '').slice(5, 7);
-            if(mPart === intent.monthFilter) score += 35;
-            else if(item.dateStr) return;
+            if(mPart === intent.monthFilter){
+              score += 35;
+              reasons.push('📅 ' + Number(intent.monthFilter) + '月');
+            } else if(item.dateStr) return;
           }
           // 4. 内容与同义词打分
           var kwHits = 0;
@@ -3204,25 +3317,24 @@
             var hit = kw.synonyms.some(function(syn){ return item.rawText.indexOf(syn) >= 0; });
             if(hit){
               kwHits++;
-              score += (titleLower.indexOf(kw.token) >= 0) ? 25 : 12;
+              score += (titleLower.indexOf(kw.token) >= 0) ? 28 : 14;
+              if(!/^(泰国|马来|大马|曼谷|吉隆坡|演唱会|音乐节|节日|节庆|爆款|热搜|店铺|趋势|侵权)$/.test(kw.token)){
+                reasons.push('命中:' + kw.token);
+              }
             }
           });
-          // 如果既没有特定意图，又没有任何关键词命中，则跳过
-          if(!intent.kindFilter && !intent.siteFilter && !intent.wantRecent && !intent.wantPrep3M && !intent.monthFilter && kwHits === 0){
+          if(!intent.kindFilter && !intent.siteFilter && !intent.wantRecent && !intent.wantPrep3M && !intent.monthFilter && !intent.wantSafe && !intent.wantHighProfit && !intent.wantVolume && kwHits === 0){
             return;
           }
-          // 若有额外内容关键词但一个都没命中（比如“泰国 周杰伦”），降权或剔除
           if(intent.keywords.length > 0 && kwHits === 0 && !intent.wantRecent && !intent.wantPrep3M && !intent.monthFilter){
-            // 检查关键词是不是纯粹就是意图词本身
             var nonIntentKws = intent.keywords.filter(function(kw){
               return !/^(泰国|马来|大马|曼谷|吉隆坡|演唱会|音乐节|节日|节庆|爆款|热搜|店铺|趋势|侵权)$/.test(kw.token);
             });
             if(nonIntentKws.length > 0) return;
           }
           if(score > 0){
-            // 时效排序加分：越临近的未来事件越靠前
             var tieBreak = (item.daysLeft !== null && item.daysLeft >= 0) ? (500 - Math.min(item.daysLeft, 400)) : 0;
-            scored.push({ item: item, score: score + tieBreak * 0.05 });
+            scored.push({ item: Object.assign({}, item, { _reasons: reasons.slice(0, 3) }), score: score + tieBreak * 0.05 });
           }
         });
         scored.sort(function(a, b){
@@ -3238,21 +3350,75 @@
       matched.forEach(function(m){ catsCount[m.cat] = (catsCount[m.cat] || 0) + 1; });
       var catSummary = Object.keys(catsCount).sort(function(a, b){ return catsCount[b] - catsCount[a]; }).map(function(k){ return k + ' (' + catsCount[k] + ')'; }).join('、');
 
+      function fmtFutureDate(daysFromNow){
+        var dt = new Date();
+        dt.setDate(dt.getDate() + daysFromNow);
+        return dt.getFullYear() + '-' + ('0' + (dt.getMonth() + 1)).slice(-2) + '-' + ('0' + dt.getDate()).slice(-2);
+      }
+      function buildReverseAnalysis(query, itObj, list){
+        var ql = String(query || '').toLowerCase();
+        var siteLabel = itObj.siteFilter === 'TH' ? '🇹🇭 泰国站' : (itObj.siteFilter === 'MY' ? '🇲🇾 马来站' : '🇹🇭 泰国 + 🇲🇾 马来双站');
+        // 1. 版型与面料反推
+        var fitAdvice = '';
+        if(/muslimah|穆斯林|长袖|开斋|raya|eid/.test(ql) || itObj.siteFilter === 'MY'){
+          fitAdvice = '大马推荐「190g~210g 透气精梳棉」+ 宽松落肩/Muslimah 长袖遮臀版型（兼顾清真得体与湿热气候）。';
+        } else if(itObj.wantHighProfit || /220|240|重磅|boxy|街头|复古/.test(ql)){
+          fitAdvice = '推荐「220g~240g 重磅精梳棉」Boxy 落肩短宽版型，搭配水洗/发泡印花提升溢价空间。';
+        } else {
+          fitAdvice = '泰国湿热气候首选「180g~200g 凉感纯棉」Oversize 版型；潮牌街风可加码「220g 重磅」差异化卡位。';
+        }
+        // 2. 定价与税则反推
+        var fxThb = (D.fx && D.fx.USD_THB) ? Number(D.fx.USD_THB).toFixed(2) : '33.99';
+        var fxMyr = (D.fx && D.fx.USD_MYR) ? Number(D.fx.USD_MYR).toFixed(2) : '4.19';
+        var priceAdvice = itObj.wantVolume
+          ? '走量款建议 🇹🇭 ฿139–฿189 / 🇲🇾 RM 16–RM 25（注意 7% VAT 与 10% LVG 含税定价）。'
+          : (itObj.wantHighProfit
+            ? '高利润款建议 🇹🇭 ฿249–฿399 / 🇲🇾 RM 35–RM 59（实时汇率 1 USD ≈ ' + fxThb + ' THB / ' + fxMyr + ' MYR）。'
+            : '主流利润带 🇹🇭 ฿179–฿269 / 🇲🇾 RM 22–RM 39，已适配 7% 泰国 VAT 与 10% 马来 LVG 税则。');
+        // 3. 备货时间轴反推
+        var nextEvent = null;
+        for(var i=0; i<list.length; i++){
+          if(list[i].daysLeft !== null && list[i].daysLeft >= 3){ nextEvent = list[i]; break; }
+        }
+        var timeAdvice = '';
+        if(nextEvent){
+          var dl = nextEvent.daysLeft;
+          var sampleDay = dl > 45 ? fmtFutureDate(dl - 45) : '建议立即完成';
+          var shipDay = dl > 25 ? fmtFutureDate(dl - 25) : '建议走空运快反（3~5日达）';
+          timeAdvice = '锁定最近节点「' + esc(nextEvent.title.slice(0,20)) + '」（距今 <b>' + dl + '</b> 天）→ 反推打样定稿：<b>' + sampleDay + '</b>，首批备货出仓：<b>' + shipDay + '</b>。';
+        } else {
+          timeAdvice = '常青款/实时热点建议「7天小单快反测款（15~30件/SKU）」，测出高点击后再补单海运压成本。';
+        }
+        // 4. 侵权与文化红线反推
+        var riskWords = /(labubu|disney|迪士尼|marvel|漫威|sanrio|hello kitty|pokemon|宝可梦|one piece|海贼|周杰伦|blackpink|bts|stray kids|bigbang|maroon|肖像|logo)/i;
+        var hasRisk = riskWords.test(ql) || (list.length > 0 && riskWords.test(list[0].title || ''));
+        var riskAdvice = hasRisk
+          ? '<span style="color:#fca5a5;">⚠️ 检测到强 IP/演艺元素：严禁直接使用人物肖像、官方 Logo 或原版卡通形象，建议反推「应援色块 + 城市坐标 + 复古抽象字体」安全二创！</span>'
+          : '✅ 未触发已知高危 IP 红线；仍需避开泰国王室符号、大马宗教敏感图腾及第三方注册商标。';
+        return '<div style="margin-top:8px;padding:8px 10px;background:rgba(15,23,42,0.72);border:1px solid rgba(56,189,248,0.22);border-radius:8px;font-size:11.5px;line-height:1.6;">'
+          + '<div style="color:#38bdf8;font-weight:700;margin-bottom:3px;">🧠 AI 选品反推推演（' + siteLabel + '）：</div>'
+          + '<div>📐 <b>版型面料：</b>' + fitAdvice + '</div>'
+          + '<div>💰 <b>定价税则：</b>' + priceAdvice + '</div>'
+          + '<div>⏳ <b>备货倒推：</b>' + timeAdvice + '</div>'
+          + '<div>🛡️ <b>合规风控：</b>' + riskAdvice + '</div>'
+          + '</div>';
+      }
+
       if(ansBox){
         if(!q){
-          ansBox.innerHTML = '<b>🤖 AI 智能选品助手（已索引 ' + _idx.length + ' 条全站实时情报）：</b>支持直接用自然语言提问！例如：<code>近期演唱会</code>、<code>提前3个月备货演唱会</code>、<code>下个月泰国有什么节日</code>、<code>马来卖什么T恤好</code>、<code>220g纯棉</code>、<code>如何防侵权</code>。';
+          ansBox.innerHTML = '<b>🤖 AI 智能选品与反推助手（已索引 ' + _idx.length + ' 条全站实时情报）：</b>支持自然语言与条件反推！例如：<code>提前3个月备货演唱会</code>、<code>不侵权 马来 长袖</code>、<code>泰国220g纯棉</code>、<code>高利润 复古</code>、<code>Labubu</code>。';
         } else if(!matched.length){
-          ansBox.innerHTML = '<b>🤖 AI 选品助手：</b>暂未匹配到「<b>' + esc(q) + '</b>」的精确情报。建议尝试自然语言提问：<code>近期演唱会</code>、<code>泰国近期节日</code>、<code>马来爆款T恤</code>、<code>TikTok今日热梗</code>。';
+          var shopeeThUrl = 'https://shopee.co.th/search?keyword=' + encodeURIComponent(q);
+          var shopeeMyUrl = 'https://shopee.com.my/search?keyword=' + encodeURIComponent(q);
+          ansBox.innerHTML = '<b>🤖 AI 选品反推引擎：</b>站内暂未直接收录「<b>' + esc(q) + '</b>」，已为您自动生成跨站选品反推方案，并附实时验证入口：'
+            + ' <a href="' + shopeeThUrl + '" target="_blank" rel="noopener" style="color:#38bdf8;">Shopee 泰国核价 ↗</a> · '
+            + '<a href="' + shopeeMyUrl + '" target="_blank" rel="noopener" style="color:#38bdf8;">Shopee 马来核价 ↗</a>'
+            + buildReverseAnalysis(q, intent, []);
         } else {
           var topPreview = matched.slice(0, 3).map(function(m){ return '「' + esc(m.title.slice(0,22)) + (m.daysLeft!==null && m.daysLeft>=0 ? '（剩'+m.daysLeft+'天）' : '') + '」'; }).join('、');
-          var adviceTip = intent.kindFilter === 'concert'
-            ? '建议优先提前 30~90 天布局抽象线条/应援色/城市字样 T 恤，严禁使用明星肖像或官方 Logo。'
-            : (intent.kindFilter === 'holiday'
-              ? '点开下方任意节日卡片即可查看【泰国 & 马来西亚双边习俗对比】与合规红线。'
-              : '点击下方任意结果卡片可打开完整详情抽屉，或点右侧「🔗 直通查看」免登录预览。');
-          ansBox.innerHTML = '<b>🤖 AI 智能分析结论：</b>已为您理解意图并精准筛选出 <b>' + matched.length + '</b> 条情报（分布：' + esc(catSummary) + '）。<br/>'
-            + '<span style="color:#7dd3fc;">💡 重点关注：</span>' + topPreview + '。<br/>'
-            + '<span style="color:#6ee7b7;">🎯 行动建议：</span>' + adviceTip;
+          ansBox.innerHTML = '<b>🤖 AI 智能检索结论：</b>精准匹配 <b>' + matched.length + '</b> 条情报（分布：' + esc(catSummary) + '）。<br/>'
+            + '<span style="color:#7dd3fc;">💡 核心命中：</span>' + topPreview + '。'
+            + buildReverseAnalysis(q, intent, matched);
         }
       }
 
@@ -3261,8 +3427,11 @@
         var row = document.createElement('div');
         row.style.cssText = 'background:rgba(15,23,42,0.8);border:1px solid rgba(255,255,255,0.08);border-radius:8px;padding:10px 12px;cursor:' + (m.onOpen ? 'pointer' : 'default') + ';transition:border-color .15s;';
         var linkHtml = m.url ? ('<a href="' + esc(m.url) + '" target="_blank" rel="noopener" style="color:#38bdf8;font-size:11px;text-decoration:none;font-weight:600;" onclick="event.stopPropagation()">🔗 直通查看 ↗</a>') : '';
-        row.innerHTML = '<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:4px;">'
-          + '<span style="font-size:11px;color:#38bdf8;background:rgba(56,189,248,0.12);padding:2px 7px;border-radius:4px;font-weight:600;">' + esc(m.cat) + '</span>'
+        var reasonHtml = (m._reasons && m._reasons.length)
+          ? ('<span style="display:inline-flex;gap:4px;flex-wrap:wrap;margin-left:6px;">' + m._reasons.map(function(rs){ return '<span style="font-size:10px;color:#34d399;background:rgba(16,185,129,0.12);padding:1px 6px;border-radius:4px;">' + esc(rs) + '</span>'; }).join('') + '</span>')
+          : '';
+        row.innerHTML = '<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:4px;flex-wrap:wrap;">'
+          + '<div style="display:flex;align-items:center;flex-wrap:wrap;"><span style="font-size:11px;color:#38bdf8;background:rgba(56,189,248,0.12);padding:2px 7px;border-radius:4px;font-weight:600;">' + esc(m.cat) + '</span>' + reasonHtml + '</div>'
           + linkHtml
           + '</div>'
           + '<div style="font-size:13px;font-weight:600;color:#f8fafc;margin-bottom:3px;">' + esc(m.title) + '</div>'
@@ -3273,7 +3442,7 @@
       });
     }
 
-    var quickTags = ['近期演唱会', '提前3个月备货演唱会', '泰国近期节日', '马来爆款T恤', '220g重磅纯棉', 'Muslimah长袖', 'TikTok今日热梗', '防侵权红线'];
+    var quickTags = ['近期演唱会', '提前3个月备货演唱会', '不侵权 马来 长袖', '高利润 220g 复古', '泰国近期节日', 'Labubu', 'TikTok今日热梗', 'bkk 音乐节'];
     if(chipsBox){
       chipsBox.innerHTML = '';
       quickTags.forEach(function(tg){
@@ -3353,8 +3522,14 @@
       runSearch(input.value);
       setTimeout(function(){ input.focus(); }, 60);
     }
-    if(btnTop) btnTop.onclick = openAssistant;
-    if(btnFab) btnFab.onclick = openAssistant;
+    if(btnTop) btnTop.onclick = function(){ openAssistant(); };
+    if(btnFab) btnFab.onclick = function(){ openAssistant(); };
+    var topAiInput = document.getElementById('topbar-ai-input');
+    var topAiGo = document.getElementById('topbar-ai-go');
+    if(topAiGo && topAiInput){
+      topAiGo.onclick = function(){ input.value = topAiInput.value; openAssistant(); };
+      topAiInput.onkeydown = function(e){ if(e.key === 'Enter'){ input.value = topAiInput.value; openAssistant(); } };
+    }
     if(btnClose) btnClose.onclick = function(){ modal.style.display = 'none'; };
     modal.onclick = function(e){ if(e.target === modal) modal.style.display = 'none'; };
     document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.style.display !== 'none') modal.style.display = 'none'; });

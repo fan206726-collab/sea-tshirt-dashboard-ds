@@ -9,7 +9,7 @@
 <title>东南亚跨境T恤选品情报作战中枢 · 泰国 & 马来西亚</title>
 <meta name="description" content="专注泰国与马来西亚跨境外贸T恤选品情报平台：官方节日日历、平台热销爆款、娱乐档期与短视频热门IP，经 Google Gemini AI 全量真实性核定。">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='14'%20fill='%230f172a'/%3E%3Ctext%20x='32'%20y='45'%20font-size='36'%20text-anchor='middle'%3E%F0%9F%91%95%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=20261207-v11">
+<link rel="stylesheet" href="style.css?v=20261207-v12">
 <script src="vendor/echarts.min.js"></script>
 <script>if(typeof echarts==='undefined'){document.write('<scr'+'ipt src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></scr'+'ipt>');}</script>
 
@@ -39,66 +39,35 @@
 </aside>
 
 <div class="layout">
-  <!-- 现代 SaaS 级极简顶栏 -->
+  <!-- 极简单层顶栏：品牌 + AI 全局智能搜索 + 工具 -->
   <header class="topbar">
-    <button class="nav-toggle" id="nav-toggle" type="button" aria-label="切换导航">☰</button>
-    <div class="topbar-title">
-      <h1>东南亚跨境外贸选品情报中枢</h1>
-      <span class="region-pill">🇹🇭 泰国站</span>
-      <span class="region-pill">🇲🇾 马来西亚站</span>
-      <span class="platform-pill">Shopee / Lazada / TikTok Shop</span>
+    <div class="topbar-left">
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="展开快捷目录" title="展开快捷目录">☰</button>
+      <div class="topbar-title">
+        <h1>👕 SEA T-Shirt Intel</h1>
+        <span class="region-pill">🇹🇭 泰 · 🇲🇾 马</span>
+        <span class="status-indicator-inline"><span class="status-dot"></span><span id="report-date">2026-12-07</span></span>
+      </div>
     </div>
 
-    <!-- 跨时区运营联动时钟 (北京 / 曼谷 / 吉隆坡) -->
-    <div class="topbar-clocks" id="topbar-clocks" title="中泰马跨时区运营联动时钟 · 泰国比北京慢1小时">
-      <div class="clock-item" title="中国大陆 · 北京时间 (跨境运营与国内发货基准)">
-        <span class="clock-flag">🇨🇳</span>
-        <span class="clock-city">北京</span>
-        <span class="clock-time" id="clock-bj">--:--:--</span>
-        <span class="clock-zone">UTC+8</span>
-      </div>
-      <div class="clock-sep">/</div>
-      <div class="clock-item" title="泰国 · 曼谷时间 (比北京慢1小时 · 当地流量黄金期 20:00-23:00)">
-        <span class="clock-flag">🇹🇭</span>
-        <span class="clock-city">曼谷</span>
-        <span class="clock-time highlight-bkk" id="clock-bkk">--:--:--</span>
-        <span class="clock-zone">UTC+7 (慢1h)</span>
-      </div>
-      <div class="clock-sep">/</div>
-      <div class="clock-item" title="马来西亚 · 吉隆坡时间 (与北京同在UTC+8 · 晚间下单高峰)">
-        <span class="clock-flag">🇲🇾</span>
-        <span class="clock-city">吉隆坡</span>
-        <span class="clock-time" id="clock-kl">--:--:--</span>
-        <span class="clock-zone">UTC+8</span>
-      </div>
+    <div class="topbar-search">
+      <input type="text" id="topbar-ai-input" class="topbar-ai-input" placeholder="🤖 AI 全站智搜：输入 提前3个月备货演唱会 / 泰国220g / 穆斯林 / 侵权词...">
+      <button type="button" id="topbar-ai-go" class="topbar-ai-btn">智搜</button>
     </div>
 
     <div class="topbar-right">
-      <div class="status-indicator">
-        <span class="status-dot"></span>
-        <span id="report-date">2026-11-18 星期三</span>
-        <span class="cert-pill">✓ 100% 官方真实性核验</span>
+      <div class="topbar-clocks" id="topbar-clocks" title="北京 / 曼谷(慢1h) / 吉隆坡">
+        <div class="clock-item"><span class="clock-flag">🇨🇳</span><span class="clock-time" id="clock-bj">--:--</span></div>
+        <div class="clock-sep">/</div>
+        <div class="clock-item"><span class="clock-flag">🇹🇭</span><span class="clock-time highlight-bkk" id="clock-bkk">--:--</span></div>
+        <div class="clock-sep">/</div>
+        <div class="clock-item"><span class="clock-flag">🇲🇾</span><span class="clock-time" id="clock-kl">--:--</span></div>
       </div>
-      <button class="wallpaper-toggle-btn" id="btn-ai-assistant-top" type="button" title="AI 选品小助手极速搜索">
-        <span class="btn-icon">🔍</span>
-        <span>AI 速搜</span>
-      </button>
-      <button class="wallpaper-toggle-btn" id="btn-open-calc" type="button" title="T恤跨境定价与利润计算器">
-        <span class="btn-icon">💰</span>
-        <span>算利润</span>
-      </button>
-      <button class="wallpaper-toggle-btn" id="btn-open-ipcheck" type="button" title="上架标题高危侵权词自检">
-        <span class="btn-icon">🛡️</span>
-        <span>查侵权</span>
-      </button>
-      <button class="wallpaper-toggle-btn" id="btn-open-favs" type="button" title="我的选品备忘清单与导出">
-        <span class="btn-icon">⭐</span>
-        <span>选品单 (<span id="fav-count-badge">0</span>)</span>
-      </button>
-      <button class="wallpaper-toggle-btn" id="btn-wallpaper-toggle" type="button" title="切换工作台壁纸">
-        <span class="btn-icon">🎨</span>
-        <span>壁纸</span>
-      </button>
+      <button class="wallpaper-toggle-btn" id="btn-ai-assistant-top" type="button" title="打开 AI 选品小助手"><span>🤖</span><span>AI 助手</span></button>
+      <button class="wallpaper-toggle-btn" id="btn-open-calc" type="button" title="T恤跨境定价与利润计算器"><span>💰</span><span>利润</span></button>
+      <button class="wallpaper-toggle-btn" id="btn-open-ipcheck" type="button" title="上架标题高危侵权词自检"><span>🛡️</span><span>查侵权</span></button>
+      <button class="wallpaper-toggle-btn" id="btn-open-favs" type="button" title="我的选品备忘清单"><span>⭐</span><span>清单(<span id="fav-count-badge">0</span>)</span></button>
+      <button class="wallpaper-toggle-btn" id="btn-wallpaper-toggle" type="button" title="切换工作台壁纸"><span>🎨</span></button>
       <button class="refresh-btn" onclick="location.reload()" title="刷新页面">↻</button>
     </div>
   </header>
@@ -128,7 +97,7 @@
     </div>
 
     <!-- 中枢 2：选品日历与营销节点 (106 项核验节点) -->
-    <section class="card-modern hub-panel" id="sec-calendar" data-hub-group="overview calendar all">
+    <section class="card-modern hub-panel" id="sec-calendar" data-hub-group="calendar all">
       <div class="card-head">
         <div class="card-title-group">
           <h2>📅 选品日历与营销节点大盘</h2>
@@ -422,7 +391,7 @@
         <span class="header-icon">🤖</span>
         <div>
           <h3>AI 选品小助手 · 全站极速智能检索</h3>
-          <p>秒级穿透 700+ 条日历、爆款T恤、热搜词、电影IP、TikTok/YouTube/X 及选品助手数据</p>
+          <p>秒级穿透 1,400+ 条日历、爆款T恤、热搜词、泰马实时资讯、电影IP、TikTok/YouTube/X 及文化百科</p>
         </div>
       </div>
       <button class="wallpaper-modal-close" id="btn-close-ai-assistant" type="button" aria-label="关闭">×</button>
@@ -520,6 +489,6 @@
   </div>
 </div>
 
-<script src="app.js?v=20261207-v22"></script>
+<script src="app.js?v=20261207-v24"></script>
 </body>
 </html>

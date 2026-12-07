@@ -772,7 +772,7 @@ body{
 #th-filter-bar .thf-group{display:flex; gap:8px; flex-wrap:wrap; align-items:center}
 #thf-note{margin-left:auto; font-size:12px; color:var(--txt2); text-align:right; line-height:1.6}
 
-.ver-bar{position:fixed;left:50%;transform:translateX(-50%);bottom:18px;z-index:99998;
+.ver-bar{position:fixed;right:20px;bottom:18px;z-index:99998;
   background:#0f172a;color:#e6edf7;border:1px solid rgba(74,163,255,.5);border-radius:999px;
   padding:10px 14px 10px 18px;font-size:13px;display:flex;align-items:center;gap:12px;
   box-shadow:0 10px 30px rgba(0,0,0,.35);font-family:inherit;}
@@ -1664,3 +1664,101 @@ body{
 .g-grid, .ent-grid {
   gap: 16px !important;
 }
+
+/* ---------- 极简推倒重构：隐藏桌面端冗余固定侧栏，采用顶栏一体化布局 ---------- */
+.sidebar {
+  position: fixed !important;
+  left: -260px;
+  top: 0;
+  bottom: 0;
+  z-index: 9500;
+  transition: left 0.22s ease;
+}
+.sidebar.open { left: 0; }
+.layout {
+  margin-left: 0 !important;
+  width: 100% !important;
+  max-width: 1520px;
+  margin-right: auto !important;
+  margin-left: auto !important;
+}
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 12px 24px !important;
+  flex-wrap: wrap;
+}
+.topbar-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+.topbar-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.topbar-title h1 { font-size: 16px !important; margin: 0; white-space: nowrap; }
+.status-indicator-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #94a3b8;
+  background: rgba(255,255,255,0.04);
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+.topbar-search {
+  flex: 1;
+  min-width: 240px;
+  max-width: 460px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(15, 23, 42, 0.85);
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  border-radius: 10px;
+  padding: 4px 6px 4px 12px;
+}
+.topbar-ai-input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: #f8fafc;
+  font-size: 13px;
+  outline: none;
+  min-width: 0;
+}
+.topbar-ai-input::placeholder { color: #64748b; }
+.topbar-ai-btn {
+  background: linear-gradient(135deg, #0284c7, #4f46e5);
+  color: #fff;
+  border: none;
+  border-radius: 7px;
+  padding: 5px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.topbar-ai-btn:hover { filter: brightness(1.1); }
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+.nav-toggle { display: inline-flex !important; }
+.main {
+  padding: 20px 24px 80px 24px !important;
+}
+.card-modern {
+  padding: 22px 24px !important;
+  border-radius: 14px !important;
+  margin-bottom: 22px;
+}
+.ai-fab-btn { display: none !important; }

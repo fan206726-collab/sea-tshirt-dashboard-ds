@@ -13,6 +13,7 @@ T恤选品工作台 · 28路免登录全网实时活水抓取引擎 (live_engine
 import os
 import json
 import re
+import time
 import datetime
 import urllib.request
 import urllib.parse
@@ -137,30 +138,38 @@ def fetch_live_autocomplete(lang, gl, seed_queries):
 
 def fetch_google_news_rss(url, source_label, country_label, limit=12):
     items = []
-    try:
-        raw = fetch_bytes(url, timeout=8)
-        raw_clean = re.sub(rb'[\x00-\x08\x0b\x0c\x0e-\x1f]', b'', raw)
-        raw_clean = re.sub(rb'&(?!(?:amp|lt|gt|quot|apos|#\d+|#x[0-9a-fA-F]+);)', b'&amp;', raw_clean)
-        root = ET.fromstring(raw_clean)
-        for item in root.findall(".//item")[:limit]:
-            title = (item.findtext("title") or "").strip()
-            link = (item.findtext("link") or "").strip()
-            pub = (item.findtext("pubDate") or TODAY_STR).strip()
-            if not title or not link:
+    for attempt in range(2):
+        try:
+            if attempt > 0:
+                time.sleep(1.6)
+            else:
+                time.sleep(0.35)
+            raw = fetch_bytes(url, timeout=8)
+            raw_clean = re.sub(rb'[\x00-\x08\x0b\x0c\x0e-\x1f]', b'', raw)
+            raw_clean = re.sub(rb'&(?!(?:amp|lt|gt|quot|apos|#\d+|#x[0-9a-fA-F]+);)', b'&amp;', raw_clean)
+            root = ET.fromstring(raw_clean)
+            for item in root.findall(".//item")[:limit]:
+                title = (item.findtext("title") or "").strip()
+                link = (item.findtext("link") or "").strip()
+                pub = (item.findtext("pubDate") or TODAY_STR).strip()
+                if not title or not link:
+                    continue
+                items.append({
+                    "title": title,
+                    "url": link,
+                    "source": source_label,
+                    "country": country_label,
+                    "published": TODAY_STR,
+                    "pub_raw": pub,
+                    "category": "实时情报",
+                    "tshirt_relevance": "高（东南亚本土实时热点）"
+                })
+            print(f"[+] {source_label} 实时抓回: {len(items)} 条！")
+            break
+        except Exception as e:
+            if "429" in str(e) and attempt == 0:
                 continue
-            items.append({
-                "title": title,
-                "url": link,
-                "source": source_label,
-                "country": country_label,
-                "published": TODAY_STR,
-                "pub_raw": pub,
-                "category": "实时情报",
-                "tshirt_relevance": "高（东南亚本土实时热点）"
-            })
-        print(f"[+] {source_label} 实时抓回: {len(items)} 条！")
-    except Exception as e:
-        print(f"[-] {source_label} 抓取异常: {e}")
+            print(f"[-] {source_label} 抓取异常: {e}")
     return items
 
 def fetch_anilist_trending(limit=15):
@@ -312,6 +321,18 @@ def enrich_dashboard_live(data):
         for idx, item in enumerate(x_comb, 1):
             item["rank"] = idx
         gt["X (Twitter)"] = x_comb
+        # 同步刷新 data["x_trends"]，消灭 11-13 旧时间戳
+        xt = data.setdefault("x_trends", {})
+        if x_th_live:
+            xt["TH"] = [{"rank": i+1, "tag": x["title"], "source": "getdaytrends 实时抓取", "url": x["link"], "fetched_at": NOW_UTC8.strftime("%Y-%m-%d %H:%M:%S"), "t": TODAY_STR, "win": "day", "t_src": "live"} for i, x in enumerate(x_th_live[:10])]
+        if x_my_live:
+            xt["MY"] = [{"rank": i+1, "tag": x["title"], "source": "getdaytrends 实时抓取", "url": x["link"], "fetched_at": NOW_UTC8.strftime("%Y-%m-%d %H:%M:%S"), "t": TODAY_STR, "win": "day", "t_src": "live"} for i, x in enumerate(x_my_live[:10])]
+    # 同步刷新 data["live_trends"] 的 TH / MY 实时飙升词
+    lt = data.setdefault("live_trends", {})
+    if gt_th:
+        lt["TH"] = [{"rank": i+1, "title": x.get("title",""), "traffic": x.get("traffic",""), "url": x.get("search_url") or x.get("url",""), "t": TODAY_STR, "fetched_at": NOW_UTC8.strftime("%Y-%m-%d %H:%M:%S")} for i, x in enumerate(gt_th[:10])]
+    if gt_my:
+        lt["MY"] = [{"rank": i+1, "title": x.get("title",""), "traffic": x.get("traffic",""), "url": x.get("search_url") or x.get("url",""), "t": TODAY_STR, "fetched_at": NOW_UTC8.strftime("%Y-%m-%d %H:%M:%S")} for i, x in enumerate(gt_my[:10])]
 
     tt_th_news = fetch_google_news_rss("https://news.google.com/rss/search?q=" + urllib.parse.quote("TikTok viral Thailand OR Bangkok") + "&hl=en-TH&gl=TH&ceid=TH:en", "🇹🇭 泰国 TikTok 今日热点", "泰国", 13)
     tt_my_news = fetch_google_news_rss("https://news.google.com/rss/search?q=" + urllib.parse.quote("TikTok viral Malaysia OR KL") + "&hl=en-MY&gl=MY&ceid=MY:en", "🇲🇾 马来 TikTok 今日热点", "马来西亚", 13)
