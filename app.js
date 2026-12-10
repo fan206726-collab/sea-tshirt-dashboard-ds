@@ -3405,10 +3405,10 @@
         var riskWords = /(labubu|disney|迪士尼|marvel|漫威|sanrio|hello kitty|pokemon|宝可梦|one piece|海贼|周杰伦|blackpink|bts|stray kids|bigbang|maroon|肖像|logo)/i;
         var hasRisk = riskWords.test(ql) || (list.length > 0 && riskWords.test(list[0].title || ''));
         var riskAdvice = hasRisk
-          ? '<span style="color:#fca5a5;">⚠️ 检测到强 IP/演艺元素：严禁直接使用人物肖像、官方 Logo 或原版卡通形象，建议反推「应援色块 + 城市坐标 + 复古抽象字体」安全二创！</span>'
+          ? '<span class="ai-risk-warn">⚠️ 检测到强 IP/演艺元素：严禁直接使用人物肖像、官方 Logo 或原版卡通形象，建议反推「应援色块 + 城市坐标 + 复古抽象字体」安全二创！</span>'
           : '✅ 未触发已知高危 IP 红线；仍需避开泰国王室符号、大马宗教敏感图腾及第三方注册商标。';
-        return '<div style="margin-top:8px;padding:8px 10px;background:rgba(15,23,42,0.72);border:1px solid rgba(56,189,248,0.22);border-radius:8px;font-size:11.5px;line-height:1.6;">'
-          + '<div style="color:#38bdf8;font-weight:700;margin-bottom:3px;">🧠 AI 选品反推推演（' + siteLabel + '）：</div>'
+        return '<div class="ai-reverse-box">'
+          + '<div style="color:#0284c7;font-weight:700;margin-bottom:3px;">🧠 AI 选品反推推演（' + siteLabel + '）：</div>'
           + '<div>📐 <b>版型面料：</b>' + fitAdvice + '</div>'
           + '<div>💰 <b>定价税则：</b>' + priceAdvice + '</div>'
           + '<div>⏳ <b>备货倒推：</b>' + timeAdvice + '</div>'
@@ -4101,18 +4101,20 @@
       var grid = el('div');
       grid.style.cssText = 'display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px;';
       rows.slice(0, 36).forEach(function(c, idx){
-        var card = el('div');
-        card.style.cssText = 'background:rgba(15,23,42,0.55);border:1px solid rgba(148,163,184,0.18);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:8px;';
-        var name = c.shop_name || c.name || ('标杆店铺 #'+(idx+1));
-        var u = c.url || c.source_url || '';
+        var card = el('div', 'comp-card');
+        var name = c.product || c.shop_name || c.name || ('标杆店铺 #'+(idx+1));
+        var price = c.price || c.price_range || c.avg_price || '';
+        var pos = c.theme || c.positioning || c.style || c.highlight || '泰马高复购纯棉/印花T恤';
+        var sig = c.monthly_sales || c.monthly_signal || c.sales_est || '';
+        var u = c.link || c.url || c.source_url || '';
         card.innerHTML = '<div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">'
-          + '<span style="font-size:11px;padding:2px 7px;border-radius:99px;background:rgba(56,189,248,0.15);color:#7dd3fc;font-weight:600;">'+esc(c.platform||'Shopee')+' · '+esc(c.country||c.site||'SEA')+'</span>'
-          + '<span style="font-size:11px;color:#fbbf24;font-weight:600;">'+esc(c.price_range||c.avg_price||'')+'</span>'
+          + '<span class="g-tag">'+esc(c.platform||'Shopee')+' · '+esc(c.country||c.site||'SEA')+'</span>'
+          + '<span style="font-size:11px;color:#d97706;font-weight:600;white-space:nowrap;">'+esc(price)+' '+esc(c.trend||'')+'</span>'
           + '</div>'
-          + '<div style="font-size:13.5px;font-weight:700;color:#f1f5f9;">'+esc(name)+'</div>'
-          + '<div style="font-size:12px;color:#cbd5e1;line-height:1.5;"><b>主营定位：</b>'+esc(c.positioning||c.style||c.highlight||'泰马高复购纯棉/印花T恤')+'</div>'
-          + (c.monthly_signal||c.sales_est ? '<div style="font-size:11.5px;color:#6ee7b7;">📈 '+esc(c.monthly_signal||c.sales_est)+'</div>' : '')
-          + (u ? '<div style="margin-top:auto;padding-top:4px;"><a href="'+esc(u)+'" target="_blank" rel="noopener" style="font-size:11.5px;color:#38bdf8;text-decoration:none;font-weight:600;">🔗 查看店铺/参考出处 ↗</a></div>' : '');
+          + '<div class="g-title" style="font-size:13.5px;font-weight:700;">'+esc(name)+'</div>'
+          + '<div style="font-size:12px;line-height:1.5;opacity:0.85;"><b>主题类目：</b>'+esc(pos)+'</div>'
+          + (sig ? '<div style="font-size:11.5px;color:#059669;line-height:1.45;">📈 '+esc(sig)+'</div>' : '')
+          + (u ? '<div style="margin-top:auto;padding-top:6px;"><a href="'+esc(u)+'" target="_blank" rel="noopener" style="font-size:11.5px;color:#0284c7;text-decoration:none;font-weight:600;">🔗 查看类目/参考出处 ↗</a></div>' : '');
         grid.appendChild(card);
       });
       box.appendChild(grid);

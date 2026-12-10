@@ -9,7 +9,7 @@
 <title>东南亚跨境T恤选品情报作战中枢 · 泰国 & 马来西亚</title>
 <meta name="description" content="专注泰国与马来西亚跨境外贸T恤选品情报平台：官方节日日历、平台热销爆款、娱乐档期与短视频热门IP，经 Google Gemini AI 全量真实性核定。">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='14'%20fill='%230f172a'/%3E%3Ctext%20x='32'%20y='45'%20font-size='36'%20text-anchor='middle'%3E%F0%9F%91%95%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=20261207-v13">
+<link rel="stylesheet" href="style.css?v=20261210-v18">
 <script src="vendor/echarts.min.js"></script>
 <script>if(typeof echarts==='undefined'){document.write('<scr'+'ipt src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></scr'+'ipt>');}</script>
 
@@ -30,6 +30,13 @@
     </div>
   </div>
   <nav class="nav" id="nav"></nav>
+  <div class="sidebar-tools" style="padding:10px 12px;border-top:1px solid rgba(148,163,184,0.16);display:flex;flex-direction:column;gap:6px;">
+    <button class="wallpaper-toggle-btn" id="btn-ai-assistant-top" type="button" style="width:100%;justify-content:flex-start;"><span>🤖</span><span>AI 选品小助手</span></button>
+    <button class="wallpaper-toggle-btn" id="btn-open-calc" type="button" style="width:100%;justify-content:flex-start;"><span>💰</span><span>利润计算器</span></button>
+    <button class="wallpaper-toggle-btn" id="btn-open-ipcheck" type="button" style="width:100%;justify-content:flex-start;"><span>🛡️</span><span>标题防侵权</span></button>
+    <button class="wallpaper-toggle-btn" id="btn-open-favs" type="button" style="width:100%;justify-content:flex-start;"><span>⭐</span><span>选品清单 (<span id="fav-count-badge">0</span>)</span></button>
+    <button class="wallpaper-toggle-btn" id="btn-wallpaper-toggle" type="button" style="width:100%;justify-content:flex-start;"><span>🎨</span><span>壁纸设置</span></button>
+  </div>
   <div class="sidebar-foot">
     <div class="engine-status">
       <span class="pulse-dot"></span>
@@ -43,11 +50,7 @@
   <header class="topbar">
     <div class="topbar-left">
       <button class="nav-toggle" id="nav-toggle" type="button" aria-label="展开快捷目录" title="展开快捷目录">☰</button>
-      <div class="topbar-title">
-        <h1>👕 SEA T-Shirt Intel</h1>
-        <span class="region-pill">🇹🇭 泰 · 🇲🇾 马</span>
-        <span class="status-indicator-inline"><span class="status-dot"></span><span id="report-date">2026-12-07</span></span>
-      </div>
+      <span class="status-indicator-inline"><span class="status-dot"></span><span id="report-date">2026-12-07</span></span>
     </div>
 
     <div class="topbar-search">
@@ -63,12 +66,7 @@
         <div class="clock-sep">/</div>
         <div class="clock-item"><span class="clock-flag">🇲🇾</span><span class="clock-time" id="clock-kl">--:--</span></div>
       </div>
-      <button class="wallpaper-toggle-btn" id="btn-ai-assistant-top" type="button" title="打开 AI 选品小助手"><span>🤖</span><span>AI 助手</span></button>
-      <button class="wallpaper-toggle-btn" id="btn-open-calc" type="button" title="T恤跨境定价与利润计算器"><span>💰</span><span>利润</span></button>
-      <button class="wallpaper-toggle-btn" id="btn-open-ipcheck" type="button" title="上架标题高危侵权词自检"><span>🛡️</span><span>查侵权</span></button>
-      <button class="wallpaper-toggle-btn" id="btn-open-favs" type="button" title="我的选品备忘清单"><span>⭐</span><span>清单(<span id="fav-count-badge">0</span>)</span></button>
-      <button class="wallpaper-toggle-btn" id="btn-theme-mode" type="button" title="切换清爽浅色 / 深灰夜间模式"><span>🌓</span></button>
-      <button class="wallpaper-toggle-btn" id="btn-wallpaper-toggle" type="button" title="切换工作台壁纸"><span>🎨</span></button>
+      <button class="wallpaper-toggle-btn" id="btn-theme-mode" type="button" title="切换清爽浅色 / 深灰夜间模式"><span>🌙</span></button>
       <button class="refresh-btn" onclick="location.reload()" title="刷新页面">↻</button>
     </div>
   </header>
@@ -490,6 +488,6 @@
   </div>
 </div>
 
-<script src="app.js?v=20261207-v25"></script>
+<script src="app.js?v=20261210-v29"></script>
 </body>
 </html>

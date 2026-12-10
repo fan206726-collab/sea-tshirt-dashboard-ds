@@ -1866,7 +1866,7 @@ body:not(.theme-dark) .sidebar .brand-title {
 /* ---------- 卡片等高对齐（3列/2列整齐网格，彻底消灭高低错落） ---------- */
 .g-grid, .ent-grid {
   display: grid !important;
-  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)) !important;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)) !important;
   gap: 16px !important;
   align-items: stretch !important;
 }
@@ -1912,8 +1912,187 @@ body:not(.theme-dark) .sidebar .brand-title {
   margin-bottom: 16px !important;
   border-radius: 10px !important;
 }
-body:not(.theme-dark) .ai-audit-banner {
+/* ==========================================================================
+   V14 极简双栏 SaaS 布局（左侧固定简洁导航 + 顶部一体化搜索 + 纯净浅/深双模）
+   ========================================================================== */
+@media (min-width: 1024px) {
+  .sidebar {
+    position: fixed !important;
+    left: 0 !important;
+    top: 0;
+    bottom: 0;
+    width: 210px !important;
+    z-index: 900;
+    display: flex !important;
+    flex-direction: column;
+  }
+  .layout {
+    margin-left: 210px !important;
+    width: calc(100% - 210px) !important;
+    max-width: none !important;
+  }
+  .nav-toggle { display: none !important; }
+}
+.hub-nav-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px !important;
+  margin-bottom: 16px !important;
+}
+.ai-audit-content, .ai-audit-metrics {
+  display: none !important;
+}
+.ai-audit-banner {
+  padding: 8px 14px !important;
+  margin-bottom: 14px !important;
+}
+body:not(.theme-dark) .wallpaper-modal-dialog,
+body:not(.theme-dark) .modal,
+body:not(.theme-dark) .drawer-panel,
+body:not(.theme-dark) .intel-radar-card {
+  background: #ffffff !important;
+  color: #0f172a !important;
+  border-color: #e2e8f0 !important;
+}
+body:not(.theme-dark) .wallpaper-modal-header {
+  background: #f8fafc !important;
+  border-bottom-color: #e2e8f0 !important;
+}
+body:not(.theme-dark) .wallpaper-modal-header h3,
+body:not(.theme-dark) #ai-assistant-answer,
+body:not(.theme-dark) #ai-assistant-results div {
+  color: #0f172a !important;
+}
+body:not(.theme-dark) #ai-assistant-answer,
+body:not(.theme-dark) #ai-assistant-results > div {
+  background: #f8fafc !important;
+  border-color: #e2e8f0 !important;
+}
+body:not(.theme-dark) #ai-search-input {
+  background: #ffffff !important;
+  color: #0f172a !important;
+  border-color: #cbd5e1 !important;
+}
+body:not(.theme-dark) .ver-bar {
+  background: #ffffff !important;
+  color: #0f172a !important;
+  border: 1px solid #cbd5e1 !important;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.1) !important;
+}
+.topbar {
+  flex-wrap: nowrap !important;
+  min-height: 56px;
+  padding: 8px 20px !important;
+}
+body:not(.theme-dark) .clock-time,
+body:not(.theme-dark) .clock-sep,
+body:not(.theme-dark) h3,
+body:not(.theme-dark) h4,
+body:not(.theme-dark) .g-subhead,
+body:not(.theme-dark) .section-sub,
+body:not(.theme-dark) .ai-audit-title,
+body:not(.theme-dark) .ai-audit-meta {
+  color: #0f172a !important;
+}
+body:not(.theme-dark) #ai-audit-banner,
+body:not(.theme-dark) .ai-audit-banner,
+body:not(.theme-dark) .kpi-card-modern,
+body:not(.theme-dark) .kpi-card,
+body:not(.theme-dark) .fx-card,
+body:not(.theme-dark) .weather-card,
+body:not(.theme-dark) .cal-card,
+body:not(.theme-dark) .market-card,
+body:not(.theme-dark) .news-card,
+body:not(.theme-dark) .kpi-box {
+  background: #ffffff !important;
+  color: #0f172a !important;
+  border-color: #e2e8f0 !important;
+}
+.ai-reverse-box {
+  margin-top: 8px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 11.5px;
+  line-height: 1.65;
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  color: #0f172a;
+}
+body.theme-dark .ai-reverse-box {
+  background: rgba(15, 23, 42, 0.72);
+  border: 1px solid rgba(56, 189, 248, 0.22);
+  color: #e2e8f0;
+}
+.ai-risk-warn { color: #dc2626; font-weight: 600; }
+body.theme-dark .ai-risk-warn { color: #fca5a5; }
+body:not(.theme-dark) #kpi-row > div,
+body:not(.theme-dark) #kpi-row .kpi {
   background: #ffffff !important;
   border: 1px solid #e2e8f0 !important;
   color: #0f172a !important;
+}
+body:not(.theme-dark) #kpi-row .k,
+body:not(.theme-dark) #kpi-row .s {
+  color: #64748b !important;
+}
+body:not(.theme-dark) #kpi-row .v {
+  color: #0f172a !important;
+}
+body:not(.theme-dark) #fx-body * {
+  color: #0f172a !important;
+}
+body:not(.theme-dark) #fx-body > div > div,
+body:not(.theme-dark) #sec-global [style*="rgba(15"],
+body:not(.theme-dark) #sec-global [style*="rgba(30"] {
+  background: #f8fafc !important;
+  border-color: #e2e8f0 !important;
+  color: #0f172a !important;
+}
+/* V17: 彻底修复浅色模式下表格白字看不清 + 趋势标签竖排折行问题 */
+body:not(.theme-dark) table th {
+  background: #f8fafc !important;
+  color: #0f172a !important;
+  border-bottom: 1px solid #cbd5e1 !important;
+}
+body:not(.theme-dark) table td,
+body:not(.theme-dark) table td span,
+body:not(.theme-dark) table td div,
+body:not(.theme-dark) table td b,
+body:not(.theme-dark) table td strong {
+  color: #1e293b !important;
+}
+body:not(.theme-dark) table td .muted,
+body:not(.theme-dark) table td .sub,
+body:not(.theme-dark) table td .note,
+body:not(.theme-dark) table td .src {
+  color: #475569 !important;
+}
+body:not(.theme-dark) table td a {
+  color: #0284c7 !important;
+}
+body:not(.theme-dark) table tr:hover td {
+  background: #f1f5f9 !important;
+}
+table td .badge,
+table td [class*="trend"],
+table td [class*="sig"],
+table td .pill {
+  white-space: nowrap !important;
+  display: inline-block;
+}
+.comp-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  color: #0f172a;
+  border-radius: 12px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+body.theme-dark .comp-card {
+  background: rgba(15, 23, 42, 0.55);
+  border-color: rgba(148, 163, 184, 0.18);
+  color: #f1f5f9;
 }
