@@ -1,6 +1,6 @@
 {
-  "build": "20261219-1511",
-  "published_at": "2026-12-19 15:11:04",
+  "build": "20261219-1717",
+  "published_at": "2026-12-19 17:17:58",
   "channel": "production",
-  "description": "Auto updated live data and Gemini AI intelligence review."
+  "description": "Auto updated live data; per-section freshness in meta.freshness."
 }

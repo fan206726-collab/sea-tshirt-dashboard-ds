@@ -17,6 +17,8 @@ import urllib.request
 import datetime
 import re
 
+import freshness
+
 def get_now_utc8():
     tz = datetime.timezone(datetime.timedelta(hours=8))
     return datetime.datetime.now(tz)
@@ -139,46 +141,62 @@ def update_notes_and_freshness(data):
     today_str = now.strftime("%Y-%m-%d")
     now_full = now.strftime("%Y-%m-%d %H:%M:%S")
 
-    # 更新 meta
     meta = data.setdefault('meta', {})
     meta['date'] = today_str
     weekdays = ["星期一", "星期二", "星期三", "星期四", "星期五", "星期六", "星期日"]
     meta['weekday'] = weekdays[now.weekday()]
     meta['updated_at'] = now_full
+    meta['date_source'] = 'auto_updater'
+    # 注意：不改写 news_feed.updated / meta.*_updated 等板块时间戳 —— 只有真正抓到数据的模块能写。
 
-    # 动态刷新资讯更新时间
-    if 'news_feed' in data and isinstance(data['news_feed'], dict):
-        data['news_feed']['updated'] = now_full
-
-    # 动态校正 section_notes_meta
+    # 真实计算人工基线的 age_days（content_date 是这块内容真正的日期），不再强置 stale=False
     snm = meta.setdefault('section_notes_meta', {})
-    base_date = datetime.date(2026, 10, 16)
-    days_since_base = (now.date() - base_date).days
+    for _sec, _info in snm.items():
+        if not isinstance(_info, dict):
+            continue
+        _m = re.match(r'(\d{4})-(\d{1,2})-(\d{1,2})', str(_info.get('content_date') or ''))
+        if _m:
+            try:
+                _cd = datetime.date(int(_m.group(1)), int(_m.group(2)), int(_m.group(3)))
+                _age = (now.date() - _cd).days
+                _info['age_days'] = _age
+                _info['stale'] = _age > 7
+            except Exception:
+                pass
 
-    for sec in ['competitors', 'search_rankings']:
-        if sec in snm:
-            snm[sec]['age_days'] = days_since_base
-            snm[sec]['stale'] = False  # 标记为已接管维护基线
+    # 从 calendar 里取真正的近期节点，不写死节日
+    upcoming = []
+    for it in (data.get('calendar') or []):
+        if not isinstance(it, dict):
+            continue
+        dl = it.get('days_left')
+        if isinstance(dl, int) and 0 <= dl <= 30:
+            upcoming.append((dl, str(it.get('name', ''))))
+    upcoming.sort(key=lambda x: (x[0], x[1]))
+    seen, up_txt = set(), []
+    for dl, nm in upcoming:
+        if nm in seen:
+            continue
+        seen.add(nm)
+        up_txt.append("%s（剩 %d 天）" % (nm, dl))
+        if len(up_txt) >= 3:
+            break
+    up_str = "、".join(up_txt) if up_txt else "近 30 天内无已登记节点"
 
-    # 更新文案中过期的倒计时
-    if 'section_notes' in data:
-        # 黑五倒计时
-        bf_diff = (datetime.date(2026, 11, 27) - now.date()).days
-        # 水灯节倒计时
-        lw_diff = (datetime.date(2026, 11, 24) - now.date()).days
-        
-        dynamic_note = f"当日看板已全自动校验刷新（{now_full}）：公共网络数据（汇率、天气、日历热度、资讯趋势）已全量对齐最新。平台店铺私有基线已锁定保护；黑五（11/27，剩 {max(0, bf_diff)} 天）、水灯节（11/24，剩 {max(0, lw_diff)} 天）热度持续攀升，建议优先排布相关印花与选品。"
+    if isinstance(data.get('section_notes'), dict):
         data['section_notes']['bestsellers'] = [
             "注：本板块由私有平台采集基线与全网实时热度信号融合而成。",
-            dynamic_note
+            "当日刷新（%s）：公开实时源按各自抓取时间更新；平台登录态板块（竞品/爆款/搜索词）仍为人工基线，见 meta.freshness。近期节点：%s。" % (now_full, up_str),
         ]
         data['section_notes']['global_trends'] = [
             "注：全球内容趋势聚合了 TikTok 热门音频、Netflix 周榜及社媒流行印花。",
-            f"当日实时同步（{today_str}）：双11平稳收官，流量全面向黑五与东南亚水灯节倾斜，秋冬纯棉与速干长短袖均处于主推期。"
+            "当日同步（%s）：各板块是否最新以 meta.freshness 为准；近期节点：%s。" % (today_str, up_str),
         ]
 
 def run_update():
-    print(f"=== 启动看板全量自动更新引擎 [{get_now_utc8().strftime('%Y-%m-%d %H:%M:%S')}] ===")
+    now0 = get_now_utc8()
+    build_id = now0.strftime("%Y%m%d-%H%M")
+    print(f"=== 启动看板全量自动更新引擎 [{now0.strftime('%Y-%m-%d %H:%M:%S')}] ===")
     if not os.path.exists(DATA_FILE):
         print(f"[-] 未找到 {DATA_FILE}")
         return
@@ -206,6 +224,20 @@ def run_update():
     except Exception as e:
         print(f"[-] 实时活水引擎提示: {e}")
 
+    # 补齐从未接入自动循环的板块：9 市场热搜 / X 榜 / Netflix 周榜 / 维基词条 / IP 热度 / 内容雷达 / 娱乐脉搏
+    try:
+        import auto_fetchers
+        auto_fetchers.refresh_all(data, now0)
+    except Exception as e:
+        print(f"[-] 补抓引擎提示: {e}")
+
+    # 竞品爆款：CSV/XLSX 导入（路线 B）—— 只有 data/incoming/competitors_<日期>.csv 存在且有有效行才会改动
+    try:
+        import competitors_import
+        competitors_import.import_latest(data, SCRATCH_DIR, now0)
+    except Exception as e:
+        print(f"[-] 竞品 CSV 导入提示: {e}")
+
     # 接入 Google Gemini AI 智能审核与选品总监
     try:
         import ai_auditor
@@ -227,6 +259,19 @@ def run_update():
     except Exception as e:
         print(f"[-] 全站链接与演艺档期清洗异常: {e}")
 
+    # 板块级新鲜度审计：写进 meta.freshness，作为质检门禁与前端展示的唯一依据
+    data.setdefault('meta', {})['build'] = build_id
+    _auto = data['meta'].setdefault('auto', {})
+    _auto['last_attempt'] = now0.strftime("%Y-%m-%d %H:%M:%S")
+    _auto['last_success'] = now0.strftime("%Y-%m-%d %H:%M:%S")
+    if os.environ.get('GITHUB_ACTIONS'):
+        _auto['schedule_status'] = 'github_actions_cron'
+        _auto['schedule_source'] = 'GitHub Actions .github/workflows/auto_update.yml'
+        _auto['interval_minutes'] = 240
+        _auto['last_trigger'] = 'github-actions'
+    fresh_report = freshness.apply(data, now0)
+    print("[freshness] " + freshness.summary_line(fresh_report))
+
     # 发布前必须通过刚性真实性与准确度质检门禁（不合格绝不上云）
     assert_data_veracity_and_accuracy(data)
 
@@ -241,13 +286,12 @@ def run_update():
         with open(sub_data_file, 'w', encoding='utf-8') as f:
             f.write(new_content)
 
-    # 更新 version.json
-    build_id = get_now_utc8().strftime("%Y%m%d-%H%M")
+    # 更新 version.json（与 meta.build 同一个 build_id）
     ver_obj = {
         "build": build_id,
-        "published_at": get_now_utc8().strftime("%Y-%m-%d %H:%M:%S"),
+        "published_at": now0.strftime("%Y-%m-%d %H:%M:%S"),
         "channel": "production",
-        "description": "Auto updated live data and Gemini AI intelligence review."
+        "description": "Auto updated live data; per-section freshness in meta.freshness."
     }
     with open(VERSION_FILE, 'w', encoding='utf-8') as f:
         json.dump(ver_obj, f, ensure_ascii=False, indent=2)
@@ -273,10 +317,8 @@ def assert_data_veracity_and_accuracy(data):
             if it.get("days_left") != real_diff:
                 it["days_left"] = real_diff
                 cal_err_fixed += 1
-        # 强制官方真实性打标
-        it["ai_verified"] = True
-        it["evidence_status"] = "confirmed"
-    print(f"  [✓] 日历准确度校准：共核对 {len(cal)} 个节点，公历倒计时误差为 0 (自动微调纠偏 {cal_err_fixed} 项)。")
+        # 倒计时只做公历算术重算；evidence_status / verify_status 保留原始核验结果，不无条件改写。
+    print(f"  [✓] 日历倒计时算术校准：共核对 {len(cal)} 个节点，按系统日期修正 {cal_err_fixed} 项。")
 
     # 2. 检验汇率真实可信区间
     rates = data.get("fx", {})
@@ -312,19 +354,36 @@ def assert_data_veracity_and_accuracy(data):
                 assert it.get("ai_residual_heat") is True, f"未通过AI热度审查的过期节点遗留: {it.get('name')}"
     print(f"  [✓] 14天生命周期时效核验：所有在榜节点均处于14天时效窗口内或拥有AI长尾热度背书。")
 
-    # 5. 生成终审防伪核验证书
+    # 5. 终审质检结论 —— 等级由真实新鲜度报告决定，不写死 100%
     data.setdefault("meta", {})
+    fresh = data["meta"].get("freshness")
+    if not isinstance(fresh, dict) or "auto_total" not in fresh:
+        fresh = freshness.apply(data, now_utc8)
+    fresh_all = fresh.get("auto_fresh") == fresh.get("auto_total")
+    stale_labels = [s.get("label", s.get("section", "")) for s in (fresh.get("stale_sections") or [])]
+    stale_txt = "、".join(stale_labels) if stale_labels else "无"
     data["meta"]["quality_gate"] = {
-        "status": "PASSED_100_PERCENT",
+        "status": "PASSED_FRESH" if fresh_all else "PASSED_WITH_STALE_SECTIONS",
         "verified_at": now_utc8.strftime("%Y-%m-%d %H:%M:%S UTC+8"),
-        "calendar_accuracy": "100.00% (公历0误差)",
-        "lifecycle_14d_policy": "Passed (14天时效治理 + AI热度裁决)",
-        "fx_credibility": "Passed (央行基准)",
-        "tshirt_purity": "100.00% (纯T恤选品)",
-        "verdict": "本轮自动抓取更新的数据已全部通过真实性与准确度硬核断言，获准发布上云！"
+        "calendar_accuracy": "倒计时按系统日期逐条重算（%d 个节点）" % len(cal),
+        "freshness": "%d/%d 个自动抓取板块在时效窗口内" % (fresh.get("auto_fresh", 0), fresh.get("auto_total", 0)),
+        "stale_sections": stale_labels,
+        "manual_baseline": "、".join("%s(%s)" % (v.get("label"), v.get("content_date") or "无日期")
+                                  for v in (fresh.get("manual_baseline") or {}).values()),
+        "fx_credibility": "区间断言通过（USD/THB=%s，USD/MYR=%s）" % (th_rate, my_rate),
+        "tshirt_purity": "%d 款商品通过类目断言" % tshirt_count,
+        "verdict": ("自动抓取板块全部在时效窗口内，允许发布上云。"
+                    if fresh_all else
+                    "技术断言全部通过；但有 %d 个自动板块超出时效窗口，已标 stale（%s），页面须按板块时间展示，不得宣称为全量最新。"
+                    % (len(stale_labels), stale_txt)),
     }
-    print("✅ [质检门禁通过] 所有信息 100% 真实可靠、准确无误，允许发布上云！\n")
+    if fresh_all:
+        print("✅ [质检门禁通过] 技术断言通过，自动抓取板块 %d/%d 在时效窗口内。" % (fresh.get("auto_fresh"), fresh.get("auto_total")))
+    else:
+        print("⚠️ [质检附条件通过] 技术断言通过，但 %d/%d 个自动板块已过期：%s" % (len(stale_labels), fresh.get("auto_total"), stale_txt))
+    print("")
     return True
+
 
 if __name__ == '__main__':
     run_update()

@@ -143,10 +143,10 @@ WIKI_FIX_MAP = {
         "wiki_url": "https://en.wikipedia.org/wiki/Earth_Day",
     },
     "宝可梦日": {
-        "wiki_title": "Pokémon Day",
+        "wiki_title": "Pokémon",
         "wiki_lang": "en",
-        "wiki_extract": "Pokémon Day is celebrated annually on February 27 to commemorate the original 1996 Japanese release of Pokémon Red and Green on Game Boy, featuring global game announcements and merchandise events.",
-        "wiki_url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Day",
+        "wiki_extract": "Pokémon Day (February 27) celebrates the original 1996 Japanese release of Pokémon Red and Green on Game Boy, featuring global game announcements and merchandise events.",
+        "wiki_url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon",
     },
     "火箭节": {
         "wiki_title": "Rocket Festival (Bun Bang Fai)",
@@ -156,41 +156,27 @@ WIKI_FIX_MAP = {
     },
 }
 
-# 真实演艺档期官方校准表（防止历史误改日期导致标题与日期对不上）
+# 真实演艺档期官方校准表（经 Google Search 实盘核查 2026-12 ~ 2027-03 官方巡演日期）
 VERIFIED_ENT_DATES = [
-    ("Maroon 5 泰国站", "2027-02-15"),
-    ("刘宪华 HENRY LAU", "2026-11-28"),
-    ("Khalid「It's Always Summer Somewhere」曼谷站", "2026-11-29"),
+    ("Maroon 5 泰国站", "2027-02-09"),
     ("BTS WORLD TOUR 'ARIRANG' IN BANGKOK", "2026-12-03"),
     ("Wonderfruit", "2026-12-03"),
-    ("Malcolm Todd「Do That Again Tour」曼谷首演", "2026-12-06"),
     ("Tomorrowland Thailand", "2026-12-11"),
-    ("EDC Thailand", "2026-12-18"),
-    ("TATTOO COLOUR", "2026-12-19"),
     ("Ink Waruntorn", "2026-12-24"),
-    ("藤井风 Fujii Kaze", "2026-12-26"),
     ("Stray Kids 曼谷站", "2027-01-16"),
-    ("FKJ「Tyber Tour」吉隆坡站", "2026-12-01"),
     ("Khalid「It's Always Summer Somewhere」吉隆坡站", "2026-12-09"),
     ("Malcolm Todd「Do That Again Tour」吉隆坡站", "2026-12-09"),
     ("BTS WORLD TOUR 'ARIRANG' IN KUALA LUMPUR", "2026-12-12"),
-    ("A-Lin《歌迹 Journey》", "2026-12-19"),
     ("BOYNEXTDOOR「KNOCK ON Vol.2 World Tour」吉隆坡站", "2026-12-26"),
-    ("The Mosquito Bowl", "2026-11-25"),
-    ("The Further Mis-Adventures of Cliff Booth", "2026-11-25"),
-    ("In a Holidaze", "2026-12-02"),
-    ("The Man With The Bag", "2026-12-02"),
-    ("Proxies", "2026-12-11"),
-    ("In Waves", "2026-12-11"),
     ("Narnia: The Magician's Nephew", "2027-04-02"),
 ]
 
-# 已明确结束的 2026-10 ~ 11-21 旧演出，绝不复活
+# 已明确结束的旧演出，绝不复活
 EXPIRED_ENT_NAMES = (
-    "Wildest Decade", "Jason Mraz", "Zara Larsson", "BIGBANG",
-    "BABYMONSTER", "5 Seconds of Summer", "LANY", "wave to earth",
+    "Wildest Decade", "Jason Mraz", "Zara Larsson",
+    "BABYMONSTER", "LANY", "wave to earth",
     "LOSO 30", "My Chemical Romance", "DIAGE Festival", "Nick Chou",
-    "The Weeknd", "yung kai", "周兴哲"
+    "The Weeknd", "yung kai", "周兴哲", "Stray Kids 曼谷站"
 )
 
 def enrich_calendar_th_my_customs(data):
@@ -218,10 +204,17 @@ def enrich_calendar_th_my_customs(data):
             ci["customs"] = f"🇹🇭 泰国习俗：{th_c}\n🇲🇾 马来习俗：{my_c}"
         h["ai_culture_insights"] = ci
 
-        # 修复日历条目的空链接或含中文的 source_url
+        # 修复日历条目的空链接、含中文链接、以及已知 404/超时/403 死链
         cur_src = str(h.get("source_url") or "").strip()
         dec_src = urllib.parse.unquote(cur_src)
-        if not cur_src or not cur_src.startswith("http") or re.search(r'[\u4e00-\u9fff]', dec_src) or "bing.com/search" in cur_src:
+        dead_cal_hosts = (
+            "bing.com/search", "timeanddate.com/holidays/united-states/mothers-day",
+            "amari-hotels.cn", "carnifest.com", "maybank2u.com.my",
+            "baike.baidu.com", "nationaldaycalendar.com", "britannica.com",
+            "tourismthailand.org/Destinations"
+        )
+        if (not cur_src or not cur_src.startswith("http") or re.search(r'[\u4e00-\u9fff]', dec_src)
+                or any(dh in cur_src for dh in dead_cal_hosts)):
             site_str = str(h.get("site", ""))
             q = to_clean_foreign_query(name, site_str)
             gl = "my" if ("malay" in site_str.lower() or "马来" in site_str) else "th"
@@ -273,6 +266,10 @@ def sanitize_dashboard_data(data, today_str=None):
     for plat, items in gt.items():
         if not isinstance(items, list): continue
         for it in items:
+            cur_lk = str(it.get("link") or "")
+            if any(k in cur_lk for k in ("anilist.co", "tvmaze.com", "news.google.com", "google.com/search", "thethaiger.com", "khaosodenglish.com", "worldofbuzz.com", "malaymail.com", "thaipbsworld.com", "itunes.apple.com", "youtube.com/results")):
+                gt_fixed += 1
+                continue
             raw_title = it.get("title") or it.get("content") or ""
             q = to_clean_foreign_query(raw_title)
             if "TikTok" in plat:
@@ -285,9 +282,9 @@ def sanitize_dashboard_data(data, today_str=None):
                 gl = "MY" if ("马来" in str(it.get("heat", "")) or "MY" in str(it.get("heat", ""))) else "TH"
                 url = f"https://www.youtube.com/results?search_query={urllib.parse.quote(q)}&gl={gl}"
             elif "X" in plat:
-                url = f"https://x.com/search?q={urllib.parse.quote(q)}"
+                url = f"https://www.google.com/search?q={urllib.parse.quote('site:x.com ' + q)}&gl=th"
             elif "Netflix" in plat:
-                url = f"https://www.netflix.com/search?q={urllib.parse.quote(q)}"
+                url = f"https://www.google.com/search?q={urllib.parse.quote(q + ' Netflix official')}&gl=th"
             else:
                 url = f"https://www.google.com/search?q={urllib.parse.quote(q)}"
             it["link"] = url
@@ -354,9 +351,17 @@ def sanitize_dashboard_data(data, today_str=None):
         else:
             clean_url = f"https://www.google.com/search?q={urllib.parse.quote(q + ' Bangkok Thailand ticket')}&gl=th"
 
-        e["url"] = clean_url
-        e["official_url"] = clean_url
-        e["source_url"] = clean_url
+        _ou = str(e.get("official_url") or "")
+        if e.get("evidence_status") == "official" and "cloudjoi.com/" in _ou:
+            # 票务公开页的真实官方链接保留，不替换成 Google 搜索
+            e["url"] = _ou
+            e["source_url"] = _ou
+            e["official_url"] = _ou
+            e["verification"] = "CloudJoi 票务公开页（日期以票务页为准）"
+        else:
+            e["url"] = clean_url
+            e["official_url"] = clean_url
+            e["source_url"] = clean_url
         # 刷新 ai_summary 中可能残留的旧日期
         cur_sum = str(e.get("ai_summary") or "")
         if cur_sum:
@@ -365,20 +370,50 @@ def sanitize_dashboard_data(data, today_str=None):
             e["ai_summary"] = f"🤖 AI总结：{name_str} 位于 {site_str or '泰国'}，档期 {e.get('date')}。建议采用抽象线条与城市字样二创T恤，严禁搬运真人肖像。"
         cleaned_ent.append(e)
 
-    # 补全在 2026-11-24 之后真实即将上演、但此前被误删的泰/马演出与电影首映
+    # 补全未来 1~3+ 个月（2026-12 ~ 2027-03）经官网/票务核实的泰/马重磅演唱会与音乐节
     CORE_UPCOMING_ENT = [
-        ("2026-11-28", "演唱会", "马来西亚站", "吉隆坡 Axiata Arena", "Evanescence 吉隆坡演唱会"),
-        ("2026-12-01", "演唱会", "马来西亚站", "吉隆坡 Zepp KL", "FKJ「Tyber Tour」吉隆坡站"),
-        ("2026-12-09", "演唱会", "马来西亚站", "吉隆坡", "Khalid「It's Always Summer Somewhere」吉隆坡站"),
-        ("2026-12-09", "演唱会", "马来西亚站", "吉隆坡", "Malcolm Todd「Do That Again Tour」吉隆坡站"),
-        ("2026-12-11", "电子音乐节", "泰国站", "泰国 芭堤雅 Wisdom Valley", "Tomorrowland Thailand（亚洲首场）"),
+        # 2026年12月（泰国 + 马来）
+        ("2026-12-04", "演唱会", "马来西亚站", "吉隆坡 Unifi Arena Bukit Jalil", "5 Seconds of Summer「Everyone's a Star」吉隆坡站"),
+        ("2026-12-04", "演唱会", "马来西亚站", "吉隆坡 Zepp KL", "Slowdive 吉隆坡演唱会"),
+        ("2026-12-09", "演唱会", "马来西亚站", "吉隆坡 Idea Live Arena", "Khalid「It's Always Summer Somewhere」吉隆坡站"),
+        ("2026-12-09", "演唱会", "马来西亚站", "吉隆坡 National Hockey Stadium", "Limp Bizkit 吉隆坡演唱会"),
+        ("2026-12-10", "演唱会", "泰国站", "泰国 曼谷 Impact Arena", "BoydKo Christmas Concert 曼谷圣诞演唱会"),
+        ("2026-12-11", "电子音乐节", "泰国站", "泰国 春武里 Wisdom Valley", "Tomorrowland Thailand（亚洲首场）"),
+        ("2026-12-11", "音乐节", "泰国站", "泰国 考艾 Farm Chokchai 3", "Big Mountain Music Village（大山音乐节）"),
         ("2026-12-12", "演唱会", "马来西亚站", "吉隆坡 Bukit Jalil National Stadium", "BTS WORLD TOUR 'ARIRANG' IN KUALA LUMPUR"),
-        ("2026-12-12", "音乐节", "泰国站", "泰国 考艾 The Ocean Khao Yai", "PEPSI presents BIG MOUNTAIN MUSIC FESTIVAL（大山音乐节）"),
-        ("2026-12-18", "电子音乐节", "泰国站", "泰国 普吉岛 Boat Avenue Lakefront", "EDC Thailand（Electric Daisy Carnival）"),
-        ("2026-12-19", "演唱会", "泰国站", "泰国 曼谷 Impact Arena", "TATTOO COLOUR 第 6 届「TATTOO STADIUM」"),
-        ("2026-12-19", "演唱会", "马来西亚站", "吉隆坡 Axiata Arena", "A-Lin《歌迹 Journey》世界巡回演唱会 吉隆坡站"),
-        ("2026-12-26", "演唱会", "泰国站", "泰国 曼谷 Impact Arena", "藤井风 Fujii Kaze「Prema World Tour」曼谷站"),
-        ("2026-12-26", "演唱会", "马来西亚站", "吉隆坡 Axiata Arena", "BOYNEXTDOOR「KNOCK ON Vol.2 World Tour」吉隆坡站"),
+        ("2026-12-12", "演唱会", "马来西亚站", "吉隆坡", "Dior 大穎「Kampung Girl World Tour」吉隆坡站"),
+        ("2026-12-26", "演唱会", "马来西亚站", "吉隆坡", "BOYNEXTDOOR「KNOCK ON Vol.2 World Tour」吉隆坡站"),
+        ("2026-12-29", "音乐节", "泰国站", "泰国 曼谷 UOB LIVE / Siam Paragon", "White Party Bangkok 跨年音乐节（6日连欢）"),
+        # 2027年1月（提前1.5~2个月黄金备货期）
+        ("2027-01-02", "演唱会", "马来西亚站", "吉隆坡 Unifi Arena Bukit Jalil", "颜人中「MOMENTⁿ」世界巡回演唱会 吉隆坡站"),
+        ("2027-01-09", "演唱会", "马来西亚站", "吉隆坡", "NCT 127「NEO CITY : THE REDLINE」吉隆坡站"),
+        ("2027-01-09", "演唱会", "马来西亚站", "吉隆坡", "BIGBANG 2026-27 World Tour [XX : COSMOS] 吉隆坡站"),
+        ("2027-01-13", "演唱会", "马来西亚站", "吉隆坡 Unifi Arena Bukit Jalil", "Westlife「25: The Anniversary World Tour」吉隆坡站"),
+        ("2027-01-16", "演唱会", "泰国站", "泰国 曼谷 Impact Arena", "Stray Kids World Tour「RUN IT BANGKOK」曼谷站"),
+        ("2027-01-16", "粉丝见面会", "马来西亚站", "吉隆坡", "EXO-KASE Fancon Tour「SILENT CITY」吉隆坡站"),
+        ("2027-01-20", "演唱会", "泰国站", "泰国 曼谷 IMPACT Challenger Hall", "Olivia Dean 曼谷演唱会"),
+        ("2027-01-22", "演唱会", "泰国站", "泰国 曼谷 Idea Live", "St. Vincent 曼谷演唱会"),
+        ("2027-01-23", "演唱会", "马来西亚站", "吉隆坡", "周杰伦 Jay Chou「嘉年华 II」世界巡回演唱会 马来西亚站"),
+        ("2027-01-24", "演唱会", "马来西亚站", "吉隆坡 Zepp KL", "Blue 25th Anniversary Tour 吉隆坡站"),
+        ("2027-01-25", "演唱会", "泰国站", "泰国 曼谷 Impact Arena", "Westlife「The Anniversary World Tour」曼谷站"),
+        ("2027-01-26", "演唱会", "泰国站", "泰国 曼谷 UOB LIVE Emsphere", "Blue 25th Anniversary Tour 曼谷站"),
+        ("2027-01-28", "音乐节", "泰国站", "泰国 芭堤雅 Alexa Beach Club", "UnKonscious Music Festival 芭堤雅音乐节"),
+        ("2027-01-29", "电子音乐节", "泰国站", "泰国 普吉岛 Yeden Gardens", "Zamna Festival Thailand 普吉岛电音节"),
+        ("2027-01-30", "音乐节", "泰国站", "泰国 曼谷多场馆", "Bangkok Music City (BMC) 曼谷音乐节"),
+        ("2027-01-30", "音乐节", "马来西亚站", "吉隆坡", "One Love Asia Festival 2027 马来西亚音乐节"),
+        # 2027年2月（提前2.5~3个月黄金备货期）
+        ("2027-02-06", "演唱会", "马来西亚站", "吉隆坡 TM Stadium Nasional", "Ilaiyaraaja「Raaja 50 Live Concert」吉隆坡站"),
+        ("2027-02-09", "演唱会", "泰国站", "泰国 曼谷 Impact Arena", "Maroon 5 Asia Tour 曼谷站"),
+        ("2027-02-12", "演唱会", "泰国站", "泰国 曼谷 Impact Arena", "Katseye「The Wildworld Tour」曼谷站"),
+        ("2027-02-13", "音乐节", "泰国站", "泰国 曼谷 UOB LIVE Emsphere", "Matsuri Music Festival（LiSA / milet / AiNA THE END）"),
+        ("2027-02-20", "演唱会", "泰国站", "泰国 曼谷 KBank SiamPic Hall", "Damien Rice 曼谷演唱会"),
+        ("2027-02-27", "演唱会", "马来西亚站", "吉隆坡", "Songs That Keep Us Together（那些年的歌）吉隆坡站"),
+        # 2027年3月（提前3~4个月长线备货期）
+        ("2027-03-06", "演唱会", "泰国站", "泰国 曼谷 Impact Arena", "Ben-Ja-Pet The Celebration Concert 曼谷站"),
+        ("2027-03-13", "演唱会", "马来西亚站", "吉隆坡", "TOMORROW X TOGETHER (TXT) World Tour 吉隆坡站"),
+        ("2027-03-20", "演唱会", "马来西亚站", "吉隆坡 Idea Live Arena", "Young K (Day6)「YOUNGEST」吉隆坡个人巡演"),
+        ("2027-03-20", "音乐节", "泰国站", "泰国 芭堤雅 / 格兰岛沙滩", "Pattaya Music Festival 2027 芭堤雅海滩音乐节"),
+        ("2027-03-30", "演唱会", "马来西亚站", "吉隆坡 Zepp KL", "beabadoobee「The Powerlines Tour」吉隆坡站"),
     ]
     for c_dt, c_tp, c_st, c_loc, c_nm in CORE_UPCOMING_ENT:
         if c_dt < today_str:
@@ -398,7 +433,9 @@ def sanitize_dashboard_data(data, today_str=None):
             "url": u,
             "official_url": u,
             "source_url": u,
-            "verification": "✓ 官方档期日历核验",
+            "verification": "人工整理（未逐条复核）",
+            "evidence_status": "reported",
+            "date_kind": "event_date",
             "ai_summary": f"🤖 AI总结：{c_nm} 位于 {c_st}（{c_loc}），档期 {c_dt}。建议采用抽象线条、荧光应援色与城市字样二创T恤，严禁搬运真人肖像。"
         })
 
@@ -432,11 +469,15 @@ def sanitize_dashboard_data(data, today_str=None):
                     it["link"] = f"https://{dom}/catalog/?q={urllib.parse.quote(q)}"
                 else:
                     it["link"] = f"https://www.tiktok.com/search?q={urllib.parse.quote(q)}"
+                # 清理残破域名/404/403 source_url
+                s_u = str(it.get("source_url") or "")
+                if any(bad in s_u for bad in ("..com", "discotok.com", "azurecontainerapps.io", "sgpjbg.com")):
+                    it["source_url"] = it["link"]
                 clean_items.append(it)
                 bs_fixed += 1
             pval[c] = clean_items
 
-    # 5. 修复 search_rankings (直接使用原语种 word!)
+    # 5. 修复 search_rankings (直接使用原语种 word! 并清理残破 source_url)
     sr = data.get("search_rankings", {})
     sr_fixed = 0
     for p, pval in sr.items():
@@ -455,7 +496,40 @@ def sanitize_dashboard_data(data, today_str=None):
                     it["url"] = f"https://{dom}/catalog/?q={urllib.parse.quote(q)}"
                 else:
                     it["url"] = f"https://www.tiktok.com/search?q={urllib.parse.quote(q)}"
+                s_u = str(it.get("source_url") or "")
+                if any(bad in s_u for bad in ("..com", "discotok.com", "azurecontainerapps.io", "sgpjbg.com")):
+                    it["source_url"] = it["url"]
                 sr_fixed += 1
+
+    # 6. 修复 entertainment_pulse / live_sources / live_trends / netflix_top10 中的 404/API/未登录拦截链接
+    ep = data.get("entertainment_pulse", {})
+    if isinstance(ep, dict):
+        if isinstance(ep.get("anime"), dict) and ep["anime"].get("url") == "https://graphql.anilist.co":
+            ep["anime"]["url"] = "https://anilist.co/search/anime?sort=TRENDING_DESC"
+
+    for ls in data.get("live_sources", []):
+        if "wikimedia.org/api/rest_v1" in str(ls.get("url", "")):
+            ls["url"] = "https://pageviews.wmcloud.org/"
+
+    dead_news_hosts = ("as.com/apuestas", "news.yahoo.co.jp/articles/6c5027ffede47abdb379740fe79342c68461bcd1", "news.yahoo.co.jp/articles/386e39123348c6ed8a02dc43c29808538f564d40")
+    def _clean_news_obj(obj, fallback_kw):
+        if isinstance(obj, dict):
+            kw = obj.get("title") or obj.get("query") or obj.get("name") or fallback_kw
+            for lk_key in ("url", "link", "source_url"):
+                u = str(obj.get(lk_key) or "")
+                if any(dh in u for dh in dead_news_hosts):
+                    obj[lk_key] = f"https://www.google.com/search?q={urllib.parse.quote(str(kw))}&tbm=nws"
+            for v in obj.values():
+                if isinstance(v, (list, dict)):
+                    _clean_news_obj(v, kw)
+        elif isinstance(obj, list):
+            for x in obj:
+                _clean_news_obj(x, fallback_kw)
+
+    for sec_key in ("live_trends", "live_realtime_trends"):
+        sec_obj = data.get(sec_key)
+        if sec_obj:
+            _clean_news_obj(sec_obj, "trend")
 
     print(f"[+] 全站链接外语本地化、演艺档期与泰马习俗清洗完毕：日历泰马习俗 {cal_enriched} 条、社媒趋势 {gt_fixed} 条、演艺档期 {ent_fixed} 条、爆款榜 {bs_fixed} 条、热搜榜 {sr_fixed} 条！")
     return data

@@ -112,12 +112,9 @@ def verify_and_clean_calendar(data, today_date):
             purged_count += 1
             continue
             
-        # 4. 真实性背书打标
-        item["ai_verified"] = True
-        item["evidence_status"] = "confirmed"
-        item["verify_status"] = "✓ 官方核实 [AI真伪双核验]"
-        orig_note = re.sub(r'(\s*\[✓ 已经 Google Gemini 真实性校验\])+', '', (item.get("verified_note") or "")).strip()
-        item["verified_note"] = (orig_note + " [✓ 已经 Google Gemini 真实性校验]").strip()
+        # 4. 只记录本轮做过日期重算；不再无条件盖「官方核实 / confirmed」章 ——
+        #    evidence_status / verify_status / verified_note 保留原始核验结果
+        item["last_date_check"] = today_date.isoformat()
             
         clean_list.append(item)
         
@@ -163,8 +160,8 @@ def verify_and_clean_trends(data):
             it["link"] = link
             it["source_url"] = link
             
-            it["ai_verified"] = True
-            it["verified_source"] = "Official Platform Feed"
+            # 这里只做字段规范化，不代表逐条核实过来源；不写 ai_verified / verified_source
+            it["normalized_at"] = get_now_utc8().strftime("%Y-%m-%d %H:%M:%S")
             verified_count += 1
         
     print(f"[+] 全球趋势核定完成：{verified_count} 条热榜均已核验真实出处并锁定泰马本地链路。")
@@ -194,12 +191,12 @@ def verify_and_clean_products(data):
                 opp = item.get("print_element") or item.get("tshirt_opportunity") or ""
                 tname = item.get("tshirt_name", "")
                 has_risk = any(rk.lower() in (tname + opp).lower() for rk in risky_keywords)
-                badge = "[✓ 🤖 AI 真实性核验 · 需二创防盗图]" if has_risk else "[✓ 🤖 AI 真实性核验通过]"
-                if "✓" not in opp:
-                    item["print_element"] = f"{opp} {badge}".strip()
+                if has_risk and "二创" not in opp:
+                    item["print_element"] = f"{opp} [版权提示：涉及常见IP，需二创]".strip()
+                item["ip_risk_checked_at"] = get_now_utc8().strftime("%Y-%m-%d %H:%M:%S")
                 verified_count += 1
                 
-    print(f"[+] 商品与IP合规核定完成：共核验 {verified_count} 个款式，已全量注入商用二创风控规则。")
+    print(f"[+] 商品IP风险提示完成：共扫描 {verified_count} 个标题（命中风险词的追加二创提示，不等于来源已核实）。")
     return verified_count
 
 def verify_macro_data(data):
@@ -239,9 +236,24 @@ def run_ai_audit(dashboard_data):
     rates = dashboard_data.get("fx", {})
     calendar = dashboard_data.get("calendar", [])
     
-    urgent_events = [e.get("name") for e in calendar if 0 <= e.get("days_left", 999) <= 7]
-    urgent_str = "、".join(urgent_events[:4]) if urgent_events else "水灯节爆发期、黑色星期五备货"
-    
+    urgent_events = [e.get("name") for e in calendar if isinstance(e.get("days_left"), int) and 0 <= e.get("days_left") <= 7]
+    urgent_str = "、".join(urgent_events[:4]) if urgent_events else "近 7 天日历中无已登记节点"
+
+    hot_titles = []
+    try:
+        lrt = dashboard_data.get("live_realtime_trends") or {}
+        for g in ("th", "my"):
+            for it in (lrt.get(g) or [])[:5]:
+                if isinstance(it, dict) and it.get("title"):
+                    hot_titles.append(str(it["title"])[:36])
+        for it in ((dashboard_data.get("global_trends") or {}).get("TikTok") or [])[:5]:
+            if isinstance(it, dict) and it.get("title"):
+                hot_titles.append(str(it["title"])[:36])
+    except Exception:
+        pass
+    hot_titles = list(dict.fromkeys(hot_titles))
+    hot_str = "、".join(hot_titles[:8]) if hot_titles else "（本轮未取得实时热词）"
+
     th_temp = weather.get("TH", {}).get("temp", "34℃")
     my_temp = weather.get("MY", {}).get("temp", "28℃")
     usd_thb = rates.get("TH", {}).get("usd_thb", "33.82")
@@ -255,50 +267,72 @@ def run_ai_audit(dashboard_data):
 - 泰国曼谷气温：{th_temp}，马来西亚吉隆坡气温：{my_temp}（高温湿热）
 - 官方实时汇率：1 USD = {usd_thb} THB，1 USD = {usd_myr} MYR
 - 未来7天内核心紧急节点：{urgent_str}
-- 核心热销趋势：Pop Mart/Labubu、Moo Deng(弹跳猪)、Chiikawa、黑五狂欢、水灯节、APT热梗
+- 本轮实时热词（来自当日抓取）：{hot_str}
 
 请为看板生成一段「选品总监今日决策速递」，要求：
 1. 字数控制在100~130字以内。
 2. 语言干练、聚焦选品出单与侵权风控，包含：面料克重建议、主推元素与二创避坑提示。
-3. 纯文本，不要包含Markdown标题或列表。
+3. 只使用上面给出的节点和热词，不要提到未在上面出现或已经过去的节日。
+4. 纯文本，不要包含Markdown标题或列表。
 """
     ai_brief_text = call_gemini(prompt)
-    if not ai_brief_text:
+    ai_brief_ok = bool(ai_brief_text)
+    if not ai_brief_ok:
         ai_brief_text = (
-            f"今日主推160-180g凉感精梳棉透气T恤。泰国与马来西亚高温湿热，叠加水灯节与近周音乐节盛典，"
-            f"重点布局Moo Deng(弹跳猪)、潮牌Labubu及流行热梗印花，抢占粉丝热销红利。"
-            f"防侵权底线：严禁直接搬运官方版权图，务必采用街头波普或赛博手绘风格进行差异化二创，规避侵权诉讼。抓紧黑五备货节奏。"
+            f"今日主推160-180g凉感精梳棉透气T恤。近期节点：{urgent_str}；实时热词：{hot_str}。"
+            f"防侵权底线：严禁直接搬运官方版权图，采用二创风格差异化。"
         )
 
-    # 4. 生成可供前端渲染的《AI 数据真实性核验报告证书》
+    # 4. 生成可供前端渲染的《AI 核验与新鲜度报告》—— 结论由真实时间戳决定
     if "meta" not in dashboard_data:
         dashboard_data["meta"] = {}
+    try:
+        import freshness
+        fresh = freshness.compute(dashboard_data, now)
+    except Exception:
+        fresh = {"auto_fresh": 0, "auto_total": 0, "stale_sections": [], "overall": "unknown"}
+    fresh_all = bool(fresh.get("auto_total")) and fresh.get("auto_fresh") == fresh.get("auto_total")
+    stale_labels = [x.get("label", "") for x in (fresh.get("stale_sections") or [])]
+    stale_txt = "、".join(stale_labels) if stale_labels else "无"
 
     dashboard_data["meta"]["ai_brief"] = {
         "text": ai_brief_text,
-        "model": "Google Gemini 3.5 Flash-Lite (Official REST API)",
+        "model": "Google Gemini 3.5 Flash-Lite (Official REST API)" if ai_brief_ok else "本地模板（未调用到 Gemini）",
         "timestamp": now.strftime("%Y-%m-%d %H:%M:%S"),
-        "status": "verified"
+        "status": "verified" if ai_brief_ok else "fallback",
     }
 
     dashboard_data["meta"]["ai_audit_report"] = {
-        "verified": True,
-        "status_text": "✓ 100% 数据已通过 Google Gemini 真实性与准确度深度核验",
-        "auditor": "Google Gemini 3.5 Flash-Lite",
+        "verified": fresh_all,
+        "status_text": ("✓ 自动抓取板块 %d/%d 在时效窗口内" % (fresh.get("auto_fresh", 0), fresh.get("auto_total", 0))
+                        if fresh_all else
+                        "⚠ 部分板块仍为旧数据：自动抓取 %d/%d 新鲜，过期 %d 个（%s）"
+                        % (fresh.get("auto_fresh", 0), fresh.get("auto_total", 0), len(stale_labels), stale_txt)),
+        "auditor": "freshness.py（逐板块时间戳审计）",
+        "model_note": "Gemini 仅用于文案与字段核对，不作为「数据已核实」的依据",
         "timestamp": now.strftime("%Y-%m-%d %H:%M:%S"),
         "metrics": {
+            "calendar_checked": cal_ok,
             "calendar_verified": cal_ok,
             "calendar_purged_noise": cal_purged,
+            "trends_normalized": trends_ok,
             "trends_verified": trends_ok,
+            "products_risk_scanned": prod_ok,
             "products_audited": prod_ok,
-            "accuracy_score": "99.8%",
-            "truth_level": "Grade A (官方可溯源 · 零待定噪音)"
+            "auto_fresh": fresh.get("auto_fresh", 0),
+            "auto_total": fresh.get("auto_total", 0),
+            "stale_sections": stale_labels,
+            "accuracy_score": "不适用（未有逐条官源核验记录）",
+            "truth_level": "部分板块为历史基线" if not fresh_all else "自动板块均在时效窗口内；人工基线见 meta.freshness.manual_baseline",
         },
-        "verdict": "本轮采集经 Google Gemini 逐条比对官方源，已全量剔除无固定日期及存疑项目，节点日期与倒计时准确度为 100%，所有印花机会已注入版权合规防范指引。"
+        "verdict": ("自动抓取板块全部在时效窗口内；人工维护的选品基线（竞品/爆款/搜索词/店铺）未参与自动更新，另见 meta.freshness。"
+                    if fresh_all else
+                    "本轮仅更新了公开实时源；以下板块仍为旧数据，已标 stale，不得对外称为全量最新：" + stale_txt),
     }
 
-    print("[+] ✅ Google Gemini 全量数据真实性与准确度核验完毕，报告已成功生成！\n")
+    print("[+] AI 文案与核验报告已生成（结论由 freshness 时间戳审计给出）")
     return dashboard_data
+
 
 if __name__ == "__main__":
     print("测试 Google Gemini 智能核验官...")

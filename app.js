@@ -2401,11 +2401,11 @@
     var headHtml = '<div class="ai-audit-head">'
       + '<div class="ai-audit-title"><span>🤖</span> Google Gemini 选品总监 · 每日核心决策与数据真实性核验报告</div>'
       + '<div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">'
-      + '<span class="ai-badge-ok">✓ 100% 真实性与准确度已核验</span>'
+      + '<span class="ai-badge-ok">' + (report.verified ? '✓ 自动抓取板块均在时效窗口内' : '⚠ 部分板块为旧数据，见更新时间表') + '</span>'
       + '<span class="ai-audit-meta">' + esc(brief.timestamp || report.timestamp || '') + ' · 模型: ' + esc(report.auditor || 'Google Gemini 3.5 Flash-Lite') + '</span>'
       + '</div></div>';
       
-    var contentHtml = '<div class="ai-audit-content"><b>【今日核心决策速递】</b> ' + esc(brief.text || '今日聚焦泰马轻薄透气面料，紧抓水灯节与年终音乐节红利，严守二创防侵权红线。') + '</div>';
+    var contentHtml = '<div class="ai-audit-content"><b>【今日核心决策速递】</b> ' + esc(brief.text || '今日聚焦泰马轻薄透气面料与二创防侵权红线（本轮未取得 AI 文案）。') + '</div>';
     
     var met = report.metrics || {};
     var gov = m.lifecycle_governance || {};
