@@ -296,3 +296,80 @@ def import_latest(data, base_dir, now=None):
     snm["competitors"] = {"content_date": snap_date, "age_days": (now.date() - datetime.date.fromisoformat(snap_date)).days, "stale": False}
     print("[competitors_csv] 已导入 %s：%d 行（跳过 %d 行），快照 %s" % (os.path.basename(path), len(recs), len(skipped), snap_date))
     return True
+
+
+# ============================ 平台爆款榜（电商三平台热销爆款榜）CSV 导入 ============================
+BS_PLATFORM = {"lazada": "Lazada", "shopee": "Shopee", "tiktok": "TikTok", "tiktokshop": "TikTok"}
+
+
+def import_bestsellers(data, base_dir, now=None):
+    """data/incoming/bestsellers_YYYY-MM-DD.csv(.xlsx) -> data['bestsellers'] {平台:{国家:[items]}}
+    成功才写 meta.bestsellers_updated；没有文件返回 False。"""
+    now = now or datetime.datetime.now(UTC8)
+    inc = os.path.join(base_dir, "data", "incoming")
+    cands = []
+    for pat in ("bestsellers_*.csv", "bestsellers_*.xlsx"):
+        cands += glob.glob(os.path.join(inc, pat))
+    best = None
+    for fp in cands:
+        nm = os.path.basename(fp)
+        if "template" in nm.lower() or nm.startswith("~$"):
+            continue
+        m = re.search(r"(20\d{2})[-_.]?(\d{2})[-_.]?(\d{2})", nm)
+        if not m:
+            continue
+        try:
+            d = datetime.date(int(m.group(1)), int(m.group(2)), int(m.group(3))).isoformat()
+        except Exception:
+            continue
+        if best is None or d >= best[1]:
+            best = (fp, d)
+    if not best:
+        print("[bestsellers_csv] 未发现 data/incoming/bestsellers_YYYY-MM-DD.csv(.xlsx)，保持原状")
+        return False
+    fp, snap = best
+    rows = _read_xlsx(fp) if fp.lower().endswith(".xlsx") else _read_csv(fp)
+    if not rows:
+        return False
+    hmap = _header_map(list(rows[0].keys()))
+    if not hmap.get("product") and "商品" not in "".join(hmap):
+        print("[bestsellers_csv] 表头无法识别:", list(rows[0].keys())[:10]); return False
+    out = {"Lazada": {"🇹🇭 泰国": [], "🇲🇾 马来西亚": []}, "Shopee": {"🇹🇭 泰国": [], "🇲🇾 马来西亚": []}, "TikTok": {"🇹🇭 泰国": [], "🇲🇾 马来西亚": []}}
+    cnt = 0
+    for i, r in enumerate(rows, 1):
+        def g(*keys):
+            for k in keys:
+                h = hmap.get(k)
+                if h and r.get(h) not in (None, ""):
+                    return str(r.get(h)).strip()
+            return ""
+        plat = BS_PLATFORM.get(g("platform").replace(" ", "").lower()) or _norm_platform(g("platform"))
+        ctry = _norm_country(g("country"))
+        title = g("product", "title")
+        if not plat or not ctry or not title:
+            continue
+        f = float(_num(g("sales_30d")) or 0)
+        trend = g("trend") or "—"
+        item = {"product": title, "cn": g("cn") or title, "price": g("price") or "—", "signal": g("signal") or "CSV 导入快照",
+                "type": g("type") or "热门款", "theme": g("theme") or "未标注", "theme_cat": g("theme") or "未标注",
+                "selling_points": g("selling_points"), "target_audience": g("target_audience"), "fabric": g("fabric") or "—", "fit": g("fit") or "—",
+                "print_process": g("print_process") or "—", "life_cycle": g("life_cycle") or "—", "compliance_level": g("compliance_level") or "—",
+                "price_anchor": g("price_anchor") or g("price") or "—", "trend": trend, "rank": int(_num(g("rank")) or i),
+                "t": snap, "t_src": "snapshot", "win": "unknown", "t_note": "人工导入的榜单快照 %s（CSV/XLSX）" % snap,
+                "evidence_status": "manual_import", "snapshot_date": snap, "print_element": g("print_element"), "link": g("link"), "observed_at": now.strftime("%Y-%m-%d %H:%M:%S")}
+        out[plat][ctry].append(item); cnt += 1
+    if not cnt:
+        print("[bestsellers_csv] 无有效行，保持旧数据"); return False
+    for plat in out:
+        for c in out[plat]:
+            out[plat][c].sort(key=lambda x: x.get("rank") or 999)
+    data["bestsellers"] = out
+    meta = data.setdefault("meta", {})
+    meta["bestsellers_updated"] = now.strftime("%Y-%m-%d %H:%M:%S")
+    meta["bestsellers_source"] = os.path.basename(fp)
+    snm = meta.setdefault("section_notes_meta", {})
+    snm["bestsellers"] = {"content_date": snap, "age_days": (now.date() - datetime.date.fromisoformat(snap)).days, "stale": False}
+    os.makedirs(os.path.join(base_dir, "data", "snapshots", "bestsellers"), exist_ok=True)
+    io.open(os.path.join(base_dir, "data", "snapshots", "bestsellers", snap + ".json"), "w", encoding="utf-8").write(json.dumps(out, ensure_ascii=False, indent=1))
+    print("[bestsellers_csv] 已导入 %s：%d 行，快照 %s" % (os.path.basename(fp), cnt, snap))
+    return True

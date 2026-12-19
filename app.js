@@ -1657,7 +1657,7 @@
     body.innerHTML='';
     var items=D.anime_film||[];
     if(!items.length){ body.innerHTML='<div style="padding:14px;color:#8fa3b8">暂无院线动漫与影视 IP 数据</div>'; return; }
-    var types=['全部','大片','动漫','动画','泰剧','马来'];
+    var types=['全部','剧情','动作冒险','恐怖','科幻奇幻','惊悚','悬疑','专题'];
     var sites=['全部','🇹🇭 泰国','🇲🇾 马来西亚','TH / MY 双站'];
     var st=SUB_SEL.anime;
     if(types.indexOf(st.type)<0) st.type='全部';
@@ -1708,7 +1708,7 @@
           +'<span class="ent-site">'+esc(it.site||'双站')+'</span>'
           +(heat?'<span class="ent-days">'+esc(heat)+'</span>':'')+'</div>'
           +'<div class="ent-title">'+esc(title)+'</div>'
-          +(it.cinema?'<div class="ent-loc">🎬 '+esc(it.cinema)+(rDate?' · 📅 '+esc(rDate)+' ('+esc(it.verified||'✓ AI核验')+')':'')+'</div>':'')
+          +(it.cinema?'<div class="ent-loc">🎬 '+esc(it.cinema)+(rDate?' · 📅 '+(it.date_basis==='original_release'?'原上映日 ':'档期 ')+esc(rDate)+' ('+esc(it.verified||'来源未标注')+')':'')+'</div>':'')
           + aiHtml
           +'<div class="ent-style">👕 '+esc(opp)+'</div>'
           +'<div style="display:flex;justify-content:flex-end;margin-top:4px;padding-top:6px;border-top:1px solid rgba(255,255,255,0.06);">'+linkHtml+'</div>';
@@ -2291,15 +2291,9 @@
           btn.onclick=function(){
             btn.textContent = '加载中…';
             btn.disabled = true;
-            reloadDashboardData(function(ok){
-              BUILD = j.build;
-              if(bar && bar.parentNode) bar.parentNode.removeChild(bar);
-              var tip = el('div', 'ver-bar', '✓ 已成功加载最新数据');
-              tip.style.background = '#0e7090';
-              tip.style.color = '#fff';
-              document.body.appendChild(tip);
-              setTimeout(function(){ if(tip.parentNode) tip.parentNode.removeChild(tip); }, 2500);
-            });
+            // 版本号 = 本次构建号；整页带版本参数重载，index.html / app.js?v / dashboard_data.js 一起换新，
+            // 不再出现「只热更了数据、壳还是旧的」或点了没反应
+            location.replace(location.pathname + '?v=' + encodeURIComponent(j.build) + '&_=' + Date.now());
           };
         }
         var cls=document.getElementById('ver-close');
@@ -2563,15 +2557,15 @@
       gtBox.id = 'live-gt-box';
       gtBox.className = 'intel-radar-card';
       gtBox.style.marginBottom = '16px';
-      var gtH = '<h3 class="intel-sub-title">🔥 此时此刻 · 泰马 Google Trends 官网实时飙升榜 <span class="intel-time">(免登录官方接口 · ' + esc(lrt.updated_at || '') + ')</span></h3>';
-      gtH += '<div class="two-col-grid" style="gap:12px;">';
-      [{k:'th', lbl:'🇹🇭 泰国实时飙升 Top 10'}, {k:'my', lbl:'🇲🇾 马来西亚实时飙升 Top 10'}].forEach(function(m){
+      var gtH = '<h3 class="intel-sub-title">🔥 此时此刻 · Google Trends 实时飙升榜 <span class="intel-time">(泰国 / 马来西亚 / 全球 三榜分区 · ' + esc(lrt.updated_at || '') + ')</span></h3>';
+      gtH += '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;">';
+      [{k:'th', lbl:'🇹🇭 泰国实时飙升 Top 10'}, {k:'my', lbl:'🇲🇾 马来西亚实时飙升 Top 10'}, {k:'global', lbl:'🌍 全球主要市场实时飙升 Top 15'}].forEach(function(m){
         gtH += '<div style="background:rgba(15,23,42,0.65);border:1px solid rgba(56,189,248,0.2);border-radius:8px;padding:12px;">'
           + '<div style="font-weight:700;color:#fbbf24;margin-bottom:8px;font-size:13px;">' + m.lbl + '</div>';
         (lrt[m.k] || []).forEach(function(it){
           gtH += '<div style="padding:7px 0;border-bottom:1px solid rgba(255,255,255,0.05);font-size:12px;">'
             + '<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">'
-            + '<b style="color:#f8fafc;">#' + it.rank + ' ' + esc(it.title) + '</b>'
+            + '<b style="color:#f8fafc;">#' + it.rank + ' ' + esc(it.title) + (m.k==='global' && it.market ? ' <span style="font-weight:400;color:#94a3b8;font-size:10px;">'+esc(it.market)+'</span>' : '') + '</b>'
             + '<span style="color:#10b981;font-size:11px;white-space:nowrap;">' + esc(it.traffic) + '</span>'
             + '</div>'
             + '<div style="font-size:11px;color:#94a3b8;margin-top:2px;line-height:1.4;">' + esc(it.ai_summary) + '</div>'
@@ -2581,6 +2575,7 @@
         gtH += '</div>';
       });
       gtH += '</div>';
+      if(lrt.global_note){ gtH += '<div style="font-size:11px;color:#94a3b8;margin-top:6px;">' + esc(lrt.global_note) + '</div>'; }
       gtBox.innerHTML = gtH;
       var gBody = document.getElementById('global-body');
       if(gBody && gBody.parentNode) gBody.parentNode.insertBefore(gtBox, gBody);
@@ -4046,24 +4041,117 @@
   // ==========================================================================
   function renderCultureGuide(){
     var box = $('#culture-guide-body'); if(!box) return;
-    box.innerHTML = '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;">'
-      + '<div style="background:rgba(16,185,129,0.07);border:1px solid rgba(16,185,129,0.28);border-radius:12px;padding:14px 16px;">'
-      + '  <div style="font-size:14px;font-weight:700;color:#6ee7b7;margin-bottom:8px;">🇹🇭 泰国市场 · 文化习俗与印花红线</div>'
-      + '  <ul style="margin:0;padding-left:18px;font-size:12.5px;color:#e2e8f0;line-height:1.7;">'
-      + '    <li><b>王室/国家禁忌：</b>严禁印制泰国王室肖像、泰国国旗或皇室徽章作商业销售；王室纪念日流行纯黄色/淡蓝色素雅款。</li>'
-      + '    <li><b>佛教文化红线：</b>严禁将佛像、佛头、寺庙图腾印在下半身衣物或恶搞图案中；宋干节主推大象/水花/热带碎花速干款。</li>'
-      + '    <li><b>热销色系：</b>周色文化明显（周一黄/周二粉/周三绿/周五蓝/周六紫），日常百搭白/黑/水洗炭灰复购率最高。</li>'
-      + '  </ul>'
-      + '</div>'
-      + '<div style="background:rgba(56,189,248,0.07);border:1px solid rgba(56,189,248,0.28);border-radius:12px;padding:14px 16px;">'
-      + '  <div style="font-size:14px;font-weight:700;color:#7dd3fc;margin-bottom:8px;">🇲🇾 马来西亚市场 · 清真合规与多元习俗</div>'
-      + '  <ul style="margin:0;padding-left:18px;font-size:12.5px;color:#e2e8f0;line-height:1.7;">'
-      + '    <li><b>清真 Halal 红线：</b>面向马来主流市场严禁出现猪、酒杯、十字架、裸露或骷髅恶魔等元素；避免冒犯伊斯兰教义。</li>'
-      + '    <li><b>Muslimah 刚需版型：</b>马来女性偏好 <b>Labuh（遮臀长款）</b>、<b>Lengan Panjang（长袖）</b> 及高领不透肉纯棉/莫代尔面料。</li>'
-      + '    <li><b>多元节庆切换：</b>开斋节主推莫兰迪素色/几何纹样；华人春节主推正红/烫金；屠妖节主推亮彩孔雀/灯火图腾。</li>'
-      + '  </ul>'
-      + '</div>'
-      + '</div>';
+    function sec(title, items){
+      var h = '<div style="margin-bottom:12px;padding-bottom:10px;border-bottom:1px dashed rgba(255,255,255,0.08);">'
+        + '<div style="font-size:13px;font-weight:700;color:#e2e8f0;margin-bottom:5px;">'+title+'</div>'
+        + '<ul style="margin:0;padding-left:18px;font-size:12.5px;color:#cbd5e1;line-height:1.75;">';
+      items.forEach(function(x){ h += '<li style="margin-bottom:4px;">'+x+'</li>'; });
+      return h + '</ul></div>';
+    }
+    var th = '';
+    th += sec('⚖️ 法律与王室红线（最重，触犯是刑责不是差评）', [
+      '<b>冒犯君主罪（刑法第 112 条）</b>：国王、王后、王室成员、王室徽记（Garuda 迦楼罗/Chakri 纹章/王冠御印）一律不得用于商业印花、戏仿、讽刺、恶搞或博彩/成人语境——在泰国最高可判 3–15 年，境外卖家同样会被下架与追责。',
+      '<b>不要做「王室梗」</b>：纪念日、国王诞辰、病况、宫廷新闻都是高危题材；不要印卧佛/玉佛寺/王宫照片做游客款。',
+      '<b>国旗与国徽</b>：泰国国旗、国徽不得用于商业商品（泰国《国旗法》对国旗使用有限制），红白蓝条纹不要做「变形国旗」款；可改用抽象色带但不要冒用国旗。',
+      '<b>佛像与佛教</b>：佛像、佛头、寺庙、僧侣、经文不要印在下装（裤子/裙/内裤/袜子）、鞋垫、踏垫位置；不要印在性感、暴力、恶搞、夜店主题上；泰国宗教事务部门与平台对「Buddha image on clothing」审核严格，佛像只可正面、完整、庄重呈现且不建议商业化。'
+    ]);
+    th += sec('🛕 宗教与民俗禁忌', [
+      '佛教是国教（约九成人口），寺庙、僧侣、化缘、合十礼（Wai）都是尊重对象，不要做「僧人喝酒/破戒」这类幽默梗。',
+      '宋干节（4/13–15）是去寺庙、泼水、放生、给长辈洒水祝福的节庆——图案用水花、大象、热带花、莲花，不要用低俗泼水/湿身梗。',
+      '头部神圣、脚底不洁：踩踏、脚踢、鞋底朝人的构图（尤其涉及佛像/长辈）会被抵触。',
+      '不要用泰国国花/国树/国兽做贬损；大象是国兽/王室象征，可做正面形象，不做「大象被虐待/骑乘娱乐」的嘲讽图。',
+      '泰式鬼怪（Phi）、符咒（Yantra）虽流行，但王室/佛寺符咒不能商业印制；恐怖题材不要沾宗教圣地。'
+    ]);
+    th += sec('🎨 色彩文化：星期色 + 王室色 + 场合色', [
+      '<b>星期色（Thong Si Wan）</b>：周一黄 · 周二粉 · 周三绿 · 周四橙 · 周五天蓝 · 周六紫 · 周日红。泰国人生日/纪念日/应援会穿对应颜色——做「生日色款/周色系列」是最稳的本地化切口。',
+      '<b>王室色</b>：国王（Rama X）御用黄色、王后（Suthida）御用蓝色——重大王室纪念日（如 5/4 加冕日、7/28 国王诞辰、12/5 父亲节）街头大面积黄/蓝衫是「敬爱」表达；但图案必须是纯色/国花/抽象纹，<b>不要印花王室肖像</b>。',
+      '<b>丧期/禁忌色</b>：黑+白是丧礼色，纯黑底配红色文字易被联想到葬礼/咒术；红色名字书写（名字用红笔写）在泰国有「死」「黑魔法」的忌讳——避免「红字人名/红笔圈名」款。',
+      '<b>日常热销色</b>：白、黑、水洗炭灰、米白、鼠尾草绿；亮色（荧光绿/橙/紫）适合音乐节/万圣/宋干。'
+    ]);
+    th += sec('👕 版型、尺码与面料（本地穿着习惯）', [
+      '泰国体型偏小：男款 S–XL 为主，女款多短袖/短身；<b>TH 码比 US 码小约 1–2 码</b>，详情页必须给「泰码 cm / 建议身高体重」对照表，否则退货率高。',
+      '版型：修身（Slim）与 Boxy 落肩都卖；袖口不宜过紧（湿热）。GOTS/精梳棉建议 160–200g，也有 240g 重磅复古款；连续雨季主推速干/凉感面料。',
+      '不要印在「正装/校服/工作服」仿真款上（泰国校服/制服有学校徽记与法规，仿制会出事）。',
+      '泰文排版：泰文字体用 Looped（带环）体或本地设计师字体，<b>严禁机翻乱码、错声调、把脏话当萌词印</b>；最好让泰语母语者复核。'
+    ]);
+    th += sec('📅 泰国本地节庆与印花机会', [
+      '宋干节 4/13–15：水花、大象、莲花、热带花束、速干短袖；',
+      '水灯节/天灯节 11 月：蕉叶灯、河灯、天灯、月光线描；',
+      '万圣节 10/31、圣诞 12/25、跨年 12/31、新年 1/1：万圣萌鬼/圣诞老人/烟花倒数；',
+      '九皇斋节 10 月（普吉）：素食/黄旗/白色系，不做血腥/杀生图；',
+      '父亲节 12/5（国王诞辰）：黄色/国花，可做素色敬爱款而非肖像；母亲节 8/12（诗丽吉王太后诞辰）：蓝色/茉莉。'
+    ]);
+    th += sec('🚫 印花审核 5 秒踩刹车清单', [
+      '王室/佛寺/僧侣/佛像 + 下装、恶搞、性感、暴力 ≤ 任何一项同时出现 → 毙；',
+      '出现泰国国旗/国徽/官方徽章被改造成图案 → 毙；',
+      '用错国旗（把马来西亚国旗画成印尼、或把国旗当装饰色块乱用）→ 毙；',
+      '人物肖像（明星/王室/僧侣）未经授权 → 毙；',
+      '泰文由机器翻译、无法读通 → 返工。'
+    ]);
+
+    var my = '';
+    my += sec('🕌 伊斯兰与清真（Halal）红线：面向马来主流市场', [
+      '<b>绝对禁止</b>：猪、狗、酒瓶/酒杯/醉酒、赌博（扑克/骰子/筹码）、十字架/耶稣受难像、偶像崇拜、魔鬼/撒旦、骷髅头/恶魔、裸体或暴露构图、任何对伊斯兰教先知/古兰经经文的不敬或戏仿（先知形象在任何情况下都不可描绘）。',
+      '<b>「清真」标识别乱用</b>：Halal 认证针对食品/餐饮/部分日化，T 恤不是食品——不要自印「HALAL」标志误导消费者；可写「Muslim-friendly」「Syarak-compliant」等描述但不是认证。',
+      '宗教词语：不要用「Allah」「Subhanallah」「Alhamdulillah」「Bismillah」等阿拉伯语宗教词做装饰印花（尤其非穆斯林卖家的商业 T 恤，易被视为侮辱宗教）；古兰经文绝对不可印。',
+      '斋月（Ramadan）与开斋节（Hari Raya）：白天禁食不意味着「不能穿 T 恤」；主推素雅/几何/清真寺剪影（剪影要尊重）/ketupat 粽子/油灯/日期椰枣等节庆元素；避免食物（猪肉/酒精）图案。'
+    ]);
+    my += sec('🏳️ 政治、王室与种族（3R）敏感', [
+      '马来西亚多元种族/宗教：避免「马来人 vs 华人 vs 印度人」的刻板搞笑、种族歧视、宗教比较、肤色梗（3R = Race, Religion, Royalty，触犯属刑法与平台封号）。',
+      '王室/州旗：元首（Yang di-Pertuan Agong）与各州苏丹/州旗需尊重，不得商业戏仿；<b>黄色是马来王室/传统色</b>，做纯色款没问题，但别与「王室」字眼结合。',
+      '政党/选举：不要用政党标志、党旗、选举宣传语、政客肖像或漫画。',
+      '马来西亚国旗「辉煌条纹」、国徽、国花（朱槿/Hibiscus）：不要印在鞋底、地垫或做剥皮/变形的恶搞款；国旗可做正面的国庆款（Merdeka 8/31、Malaysia Day 9/16）但要完整庄重。',
+      '东马（沙巴/砂拉越）原住民纹样、清真寺、兴都庙、天主教堂：尊重，不戏仿；原住民图腾建议找本地创作者授权或做明显原创二创。'
+    ]);
+    my += sec('👗 版型、尺码与面料（Muslimah 是主刚需）', [
+      '<b>Labuh（遮臀长款）/ 长袖</b>：如 Baju Kurung T 恤、T-ishirt Labuh、Lengan Panjang 长袖；高领/圆领不露锁骨、袖长过肘、衣长盖臀。',
+      '面料要<b>不透肉</b>：190–220g 精梳棉、莫代尔/棉莫混、凉感锦纶都行；白色/浅色务必加内衬或做到不透。',
+      '尺码：马来女性与男性体型偏大，S–4XL/5XL 备货；家庭套 T 恤（Family Set）是客单引擎：爸爸+妈妈+孩子同款（亲子款做大小码），可加头巾配色。',
+      '男款：Oversized/Boxy 落肩、Baju Melayu T 恤（配 sampin 的简化版）流行；避免紧身/低领男款。',
+      '风格：Streetwear/韩系/Batik 印花/几何 Muslim 风；宗教装饰纹（Arabesque 几何）可用但不要冒充清真认证。'
+    ]);
+    my += sec('🎨 马来西亚色彩与多元节庆', [
+      '<b>开斋节 Hari Raya</b>：绿/薄荷绿/莫兰迪、金色几何、Ketupat/灯笼/清真寺剪影；<b>不要红配绿圣诞交叉误用</b>。',
+      '<b>农历新年（华人）</b>：正红、烫金、生肖（2027 羊年）、舞狮、年桔；可做「Baju CNY / Duit Raya 红包」。',
+      '<b>屠妖节 Deepavali</b>：孔雀蓝、橙、亮黄、莲灯/米粒画（Kolam）；不要用牛/猪肉图案。',
+      '<b>哈芝节/宰牲节</b>：素雅（白/大地色），不做动物血祭画面；<b>国庆 8/31、马来西亚日 9/16</b>：国旗色红白蓝黄月星（要完整）或抽象条纹。',
+      '<b>通用色</b>：白、黑、灰、藏青日常好卖；绿色/金色适合 Muslim 婚庆潮牌；亮粉/橙是年轻街头色。'
+    ]);
+    my += sec('📝 文案、语言与常见翻车', [
+      '马来文/英文并用是常态；对马来主流用马来语或英文；对华人用中文+英文；不要三语机翻混排句子。',
+      '爪夷文（Jawi）是艺术字体，用错字母会变成别词；没有本地校对不要玩「神秘阿拉伯文风」装饰，容易被当成经文。',
+      '不要把印尼 Batik/Balinese 神圣图案与马来 Batik 混为一谈；Batik 本身可商用，但传统王室纹（如 Parang/Ulir 王室专用纹）要谨慎。',
+      '「清真」食品/服饰不是同一个认证；不要写「Certified Halal」除非有 JAKIM 证书。',
+      '不要用「马来粽」与猪/酒同框；不要把「Baju Hijau」宗教服与普通 T 恤混淆，需尊重。'
+    ]);
+    my += sec('🚫 印花审核 5 秒踩刹车清单', [
+      '猪/狗/酒/赌/十字架/骷髅/恶魔/裸体/偶像拜物 → 任一出现即毙；',
+      '先知/古兰经经文/宗教咒文 → 毙；',
+      '种族/宗教/王室歧视或戏仿、政党标志、政客肖像 → 毙；',
+      '误用国旗（马来西亚/印尼/双角星）、国徽/州旗变形 → 毙；',
+      '机翻马来文/泰文、错字体、无法读通 → 返工；',
+      '用错节庆颜色（把圣诞红绿用在开斋节、把绿色宗教化）→ 返工。'
+    ]);
+
+    var foot = '<div style="margin-top:4px;padding:12px 16px;border-radius:12px;background:rgba(250,204,21,0.07);border:1px solid rgba(250,204,21,0.25);">'
+      + '<div style="font-size:13px;font-weight:700;color:#fde68a;margin-bottom:6px;">✅ 下单前 30 秒通用自检（泰 + 马）</div>'
+      + '<ol style="margin:0;padding-left:20px;font-size:12.5px;color:#e2e8f0;line-height:1.75;">'
+      + '<li>图案里有没有<b>王室/佛像/僧侣/先知经文/国家标志</b>？有 → 问自己是否商业、是否尊重、是否放错位置（下装/鞋垫）。</li>'
+      + '<li>图案里有没有<b>猪/狗/酒/赌/裸露/骷髅恶魔/十字架</b>？有 → 不要投马来西亚马来市场（可单独做泰国/非穆斯林款并分市场上架）。</li>'
+      + '<li>人群与场合：<b>Muslim 款</b>要长袖/盖臀/不透；<b>泰国款</b>要凉感速干/落肩；两者版型尺码不能共用一套模板。</li>'
+      + '<li>文字：泰文/马来文有母语者校对吗？没有 → 先只做英文或纯图形；机翻脏话/宗教词风险极高。</li>'
+      + '<li>颜色：符合节日/周色/王室色习惯吗？泰国佛事/丧期（黑+白）避免亮红；马来开斋节以绿/金/莫兰迪为主。</li>'
+      + '<li>最后：任何明星/角色/品牌/IP 一律确认授权，没授权就只做风格致敬 + 原创二创，不印真人脸与官方 Logo。</li>'
+      + '</ol></div>';
+
+    box.innerHTML = '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px;align-items:start;">'
+      + '<div style="background:rgba(16,185,129,0.06);border:1px solid rgba(16,185,129,0.28);border-radius:12px;padding:14px 16px;">'
+      + '<div style="font-size:16px;font-weight:800;color:#6ee7b7;margin-bottom:10px;">🇹🇭 泰国市场 · 文化习俗与印花红线（详版）</div>' + th + '</div>'
+      + '<div style="background:rgba(56,189,248,0.06);border:1px solid rgba(56,189,248,0.28);border-radius:12px;padding:14px 16px;">'
+      + '<div style="font-size:16px;font-weight:800;color:#7dd3fc;margin-bottom:10px;">🇲🇾 马来西亚市场 · 清真合规与多元习俗（详版）</div>' + my + '</div>'
+      + '</div><div style="margin-top:12px;">' + foot + '</div>';
+    var note = '<div style="margin-top:8px;font-size:11px;color:#94a3b8;">说明：本指南为选品/印花合规提示，不构成法律意见；泰国第 112 条、国旗法及马来西亚 3R 相关条文适用与处罚请以官方文本与当地律师为准；宗教细节因教派/地区有差异，以本地合作方复核为准。</div>';
+    box.insertAdjacentHTML('beforeend', note);
   }
 
   function renderCompetitorCards(){

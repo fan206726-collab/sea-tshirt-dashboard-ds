@@ -135,6 +135,57 @@ def update_calendar_and_countdown(data):
             except Exception:
                 pass
 
+    # 第二遍：days_to_end / weekday / 状态 统一按今天重算（此前 days_to_end 停在旧基准日，83 条偏差 +36 天）
+    for item in data.get('calendar', []):
+        try:
+            st = datetime.date.fromisoformat(str(item.get('start'))[:10])
+        except Exception:
+            continue
+        try:
+            en = datetime.date.fromisoformat(str(item.get('end') or item.get('start'))[:10])
+        except Exception:
+            en = st
+        item['weekday'] = '周' + '一二三四五六日'[st.weekday()]
+        item['days_to_end'] = (en - today).days
+        if en < today:
+            item['status'] = '已结束'
+            item['days_left'] = (st - today).days
+        elif st <= today:
+            item['status'] = '进行中'
+            item['days_left'] = 0
+        else:
+            item['status'] = '未开始'
+            item['days_left'] = (st - today).days
+
+def _fix_calendar_holiday_names(data):
+    """修正农历/公历混淆：12/31 是公历跨年夜（New Year's Eve），不是农历除夕；补上农历除夕（春节前一天）。"""
+    import copy
+    cal = data.get('calendar') or []
+    for it in cal:
+        nm = str(it.get('name', ''))
+        if '除夕' in nm and 'New Year' in nm and str(it.get('start', '')).endswith('12-31'):
+            it['name'] = "跨年夜 New Year's Eve（公历 12/31）"
+            it['tradition'] = '公历跨年夜（12/31）：泰国官方假日，跨年倒计时、烟花与出行高峰；不是农历除夕。'
+            it['theme'] = '跨年迎新'
+            it['query'] = 'เสื้อปีใหม่'
+            it['heat'] = '🔥🔥🔥'
+            it['opportunity'] = '跨年倒数/烟花/新年字样款'
+    has_cny_eve = any(('农历' in str(it.get('name', '')) and '除夕' in str(it.get('name', ''))) for it in cal)
+    if not has_cny_eve:
+        spring = next((it for it in cal if str(it.get('name', '')).startswith('春节')), None)
+        if spring:
+            eve = copy.deepcopy(spring)
+            _eve_d = datetime.date(2027, 2, 5)
+            _td = datetime.date.today()
+            eve.update({'name': '除夕（农历大年三十）', 'start': '2027-02-05', 'end': '2027-02-05',
+                        'date_text': '2/5', 'weekday': '周' + '一二三四五六日'[_eve_d.weekday()],
+                        'days_left': (_eve_d - _td).days, 'days_to_end': (_eve_d - _td).days,
+                        'status': '未开始' if _eve_d > _td else ('进行中' if _eve_d == _td else '已结束'),
+                        'tradition': '农历腊月最后一天，2027/2/5 除夕（次日 2/6 为农历正月初一春节）；华人团圆饭、守岁。'})
+            cal.append(eve)
+    return len(cal)
+
+
 def update_notes_and_freshness(data):
     print("[*] 正在动态校准各板块备忘文案与时效...")
     now = get_now_utc8()
@@ -193,6 +244,54 @@ def update_notes_and_freshness(data):
             "当日同步（%s）：各板块是否最新以 meta.freshness 为准；近期节点：%s。" % (today_str, up_str),
         ]
 
+
+def _archive_stale_bestsellers(data, now0, max_age_days=30):
+    """平台爆款榜没有新导入时：快照超过 max_age_days 的旧基线整体归档，不再把过季节日款当当前榜单展示。"""
+    if (data.get('meta') or {}).get('bestsellers_updated'):
+        return 0
+    bs = data.get('bestsellers') or {}
+    items = [x for p in bs.values() if isinstance(p, dict) for v in p.values() if isinstance(v, list) for x in v]
+    if not items:
+        return 0
+    dates = [str(x.get('snapshot_date') or x.get('t') or '')[:10] for x in items if x.get('snapshot_date') or x.get('t')]
+    oldest = min(dates) if dates else ''
+    if not oldest:
+        return 0
+    try:
+        age = (now0.date() - datetime.date.fromisoformat(oldest)).days
+    except Exception:
+        return 0
+    if age <= max_age_days:
+        return 0
+    data['bestsellers_archive'] = {'archived_at': now0.strftime('%Y-%m-%d %H:%M:%S'), 'snapshot_date': oldest, 'reason': '人工基线快照已 %d 天（> %d 天），且未导入新 CSV' % (age, max_age_days), 'data': bs}
+    data['bestsellers'] = {p: {c: [] for c in v} for p, v in bs.items() if isinstance(v, dict)}
+    data.setdefault('meta', {})['bestsellers_archive_note'] = '旧平台爆款榜（快照 %s，%d 条）已归档：含已过期的双11/万圣/九皇斋款，不再作为当前榜单展示；请用 data/incoming/bestsellers_YYYY-MM-DD.csv 导入新榜单。' % (oldest, len(items))
+    print('[bestsellers] 旧基线快照 %s 已 %d 天，%d 条归档；页面等待 CSV 导入' % (oldest, age, len(items)))
+    return len(items)
+
+
+def _archive_stale_search_rankings(data, now0, max_age_days=30):
+    """站内热搜榜（search_rankings）是 2026-10-16 人工基线（14 天曲线为写死数据），无真实来源更新时整体归档，不再展示假趋势。"""
+    if (data.get('meta') or {}).get('search_rankings_updated'):
+        return 0
+    sr = data.get('search_rankings')
+    if not isinstance(sr, dict) or not sr:
+        return 0
+    snm = ((data.get('meta') or {}).get('section_notes_meta') or {}).get('search_rankings') or {}
+    cd = str(snm.get('content_date') or '2026-10-16')[:10]
+    try:
+        age = (now0.date() - datetime.date.fromisoformat(cd)).days
+    except Exception:
+        age = 999
+    n = sum(len(v) for p in sr.values() if isinstance(p, dict) for v in p.values() if isinstance(v, list))
+    if age <= max_age_days or n == 0:
+        return 0
+    data['search_rankings_archive'] = {'archived_at': now0.strftime('%Y-%m-%d %H:%M:%S'), 'snapshot_date': cd, 'reason': '人工基线 %d 天未更新；原 14 天趋势曲线为写死数据' % age, 'data': sr}
+    data['search_rankings'] = {p: {c: [] for c in v} for p, v in sr.items() if isinstance(v, dict)}
+    data.setdefault('meta', {})['search_rankings_archive_note'] = '旧站内热搜榜（快照 %s，%d 条，含写死的 14 天趋势曲线）已归档，不再作为当前热搜/趋势展示；平台站内搜索词需登录态或第三方数据。' % (cd, n)
+    print('[search_rankings] 旧基线 %s 已 %d 天，%d 条归档；页面等待真实数据' % (cd, age, n))
+    return n
+
 def run_update():
     now0 = get_now_utc8()
     build_id = now0.strftime("%Y%m%d-%H%M")
@@ -215,6 +314,7 @@ def run_update():
     update_exchange_rates(data)
     update_weather(data)
     update_calendar_and_countdown(data)
+    _fix_calendar_holiday_names(data)
     update_notes_and_freshness(data)
 
     # 执行 14 路免登录全网实时活水抓取 (Google Trends / Apple电影&音乐 / Google实时联想词)
@@ -235,6 +335,7 @@ def run_update():
     try:
         import competitors_import
         competitors_import.import_latest(data, SCRATCH_DIR, now0)
+        competitors_import.import_bestsellers(data, SCRATCH_DIR, now0)
     except Exception as e:
         print(f"[-] 竞品 CSV 导入提示: {e}")
 
@@ -269,6 +370,8 @@ def run_update():
         _auto['schedule_source'] = 'GitHub Actions .github/workflows/auto_update.yml'
         _auto['interval_minutes'] = 240
         _auto['last_trigger'] = 'github-actions'
+    _archive_stale_bestsellers(data, now0)
+    _archive_stale_search_rankings(data, now0)
     fresh_report = freshness.apply(data, now0)
     print("[freshness] " + freshness.summary_line(fresh_report))
 
@@ -295,6 +398,19 @@ def run_update():
     }
     with open(VERSION_FILE, 'w', encoding='utf-8') as f:
         json.dump(ver_obj, f, ensure_ascii=False, indent=2)
+
+    # 把 index.html 里的 app.js?v=… 同步成同一个 build：
+    # 页面以它作为当前版本号，与 version.json 一致时「检测到新版本/加载新版本」才只在真的发新版时出现
+    try:
+        _idx = os.path.join(SCRATCH_DIR, 'index.html')
+        if os.path.exists(_idx):
+            _h = open(_idx, encoding='utf-8').read()
+            _h2, _n = re.subn(r'(app\.js\?v=)[^"\']+', lambda m: m.group(1) + build_id, _h, count=1)
+            if _n and _h2 != _h:
+                open(_idx, 'w', encoding='utf-8').write(_h2)
+                print("[+] index.html app.js?v 已同步为", build_id)
+    except Exception as _e:
+        print("[-] index.html 版本号同步失败:", _e)
 
     print(f"[+] 全站数据更新完成！新版本号: {build_id}")
 

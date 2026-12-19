@@ -63,15 +63,33 @@ def _clean(frag):
 GEO9 = ["TH", "MY", "SG", "ID", "PH", "US", "GB", "JP", "KR"]
 
 
+GLOBAL_GEOS = [("US", "🇺🇸 美国"), ("GB", "🇬🇧 英国"), ("JP", "🇯🇵 日本"), ("KR", "🇰🇷 韩国"),
+               ("SG", "🇸🇬 新加坡"), ("ID", "🇮🇩 印尼"), ("PH", "🇵🇭 菲律宾")]
+
+
+def _trend_row(geo, x, idx, now, label):
+    title = str(x.get("title", "")).strip()
+    traffic = str(x.get("traffic", "")).strip()
+    nt = str(x.get("news_title", "") or "").strip()
+    return {
+        "rank": idx, "title": title, "traffic": traffic, "market": label,
+        "date": now.strftime("%Y-%m-%d"), "url": x.get("search_url") or x.get("url", ""),
+        "ai_summary": "🤖 AI实时解读：[%s] 今日热搜词「%s」（搜索量 %s）。%s" % (
+            label, title, traffic, ("关联新闻：" + nt[:45]) if nt else "当地社媒高讨论度事件")
+            + "如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
+    }
+
+
 def refresh_live_trends(data, now):
     import live_engine
     lt = data.setdefault("live_trends", {})
-    ok, fail = 0, []
+    ok, fail, fetched = 0, [], {}
     for geo in GEO9:
         items = live_engine.fetch_google_trends_rss(geo, 10)
         if not items:
             fail.append(geo)
             continue
+        fetched[geo] = items
         lt[geo] = [{
             "rank": i + 1,
             "title": x.get("title", ""),
@@ -85,6 +103,33 @@ def refresh_live_trends(data, now):
         data.setdefault("meta", {})["live_trends_updated"] = _stamp(now)
     if fail:
         print("[auto_fetch] live_trends 失败市场:", ",".join(fail))
+
+    # 此时此刻实时飙升榜：泰国 / 马来西亚 / 全球 三栏分开，全球栏=其余 7 个市场聚合去重并标注来源市场
+    lrt = {}
+    for geo, key, label in (("TH", "th", "🇹🇭 泰国实时飙升"), ("MY", "my", "🇲🇾 马来西亚实时飙升")):
+        if fetched.get(geo):
+            lrt[key] = [_trend_row(geo, x, i + 1, now, label) for i, x in enumerate(fetched[geo][:10])]
+    seen, glob = set(), []
+    for geo, glabel in GLOBAL_GEOS:
+        for x in fetched.get(geo, [])[:10]:
+            t = str(x.get("title", "")).strip()
+            k = re.sub(r"[^0-9a-z\u0e00-\u0e7f\u4e00-\u9fff]+", "", t.lower())
+            if not t or not k or k in seen:
+                continue
+            seen.add(k)
+            glob.append(_trend_row(geo, x, 0, now, glabel))
+    glob = glob[:15]
+    for i, g in enumerate(glob, 1):
+        g["rank"] = i
+    if glob or lrt.get("th") or lrt.get("my"):
+        lrt["updated_at"] = now.strftime("%Y-%m-%d %H:%M:%S") + " UTC+8"
+        lrt["global"] = glob
+        _used = [glabel for geo, glabel in GLOBAL_GEOS if fetched.get(geo)]
+        lrt["global_note"] = ("全球栏 = 本次成功抓取的非泰马市场（" + "、".join(_used) + "）实时飙升，按标题去重后取前 " + str(len(glob))
+                              + " 条；每条前的国旗标签为来源市场。未抓取成功的市场不参与，不与泰国/马来西亚两栏混排。") if _used else "全球栏：本轮非泰马市场抓取失败，暂无数据。"
+        data["live_realtime_trends"] = lrt
+    print("[auto_fetch] live_realtime_trends: TH=%d MY=%d GLOBAL=%d" % (
+        len(lrt.get("th") or []), len(lrt.get("my") or []), len(glob)))
     return ok, fail
 
 
@@ -674,17 +719,116 @@ def refresh_netflix(data, now):
     return ok, len(TUDUM_PAGES)
 
 
+KIND_CN = {"Drama": "剧情", "Action & Adventure": "动作冒险", "Horror": "恐怖", "Sci-Fi & Fantasy": "科幻奇幻",
+           "Thriller": "惊悚", "Special Interest": "专题", "Comedy": "喜剧", "Documentary": "纪录片",
+           "Animation": "动画", "Romance": "爱情", "Crime": "犯罪", "Mystery": "悬疑", "Family": "家庭",
+           "Music": "音乐", "Fantasy": "奇幻", "Adventure": "冒险", "War": "战争", "Western": "西部", "History": "历史"}
+
+
+def refresh_anime_film(data, now):
+    """anime_film：Apple 泰马电影热榜(30) + 人工院线档期。
+    · Apple 行：kind 英译中；标 date_basis=original_release（release_date 是原始上映日，不是档期）；chart_date=榜单日期；
+    · 人工行：按今天重算 days_left/status；release_date 已过 → 归档到 anime_film_archive，不再显示“即将上映”；
+    · 写 meta.anime_trends_checked=now（此前停在 2026-10-22，且不在 freshness 里）。"""
+    af = data.get("anime_film") or []
+    today = now.date()
+    keep, arch = [], list(data.get("anime_film_archive") or [])
+    old_arch = len(arch)
+    for it in af:
+        if not isinstance(it, dict):
+            continue
+        k = str(it.get("kind") or "")
+        if k in KIND_CN and not it.get("kind_en"):
+            it["kind_en"] = k
+            it["kind"] = KIND_CN[k]
+        if it.get("rank") is not None:
+            it["date_basis"] = "original_release"
+            it["chart_date"] = it.get("date") or now.strftime("%Y-%m-%d")
+            it.setdefault("verified", "✓ Apple 官方实时榜")
+            keep.append(it)
+            continue
+        rd = str(it.get("release_date") or "")[:10]
+        m = re.match(r"(\d{4}-\d{2}-\d{2})", rd)
+        d = None
+        if m:
+            try:
+                d = datetime.date.fromisoformat(m.group(1))
+            except Exception:
+                d = None
+        if d:
+            dl = (d - today).days
+            it["days_left"] = dl
+            it["date_basis"] = "scheduled_release"
+            if dl < 0:
+                it["status"] = "已下映（归档）"
+                it["archived_at"] = _stamp(now)
+                arch.append(it)
+                continue
+            it["status"] = "今天上映" if dl == 0 else ("即将上映 · 倒计时 %d 天" % dl)
+        it.setdefault("evidence_status", "manual")
+        it.setdefault("verified", "人工整理（未复核）")
+        keep.append(it)
+    data["anime_film"] = keep
+    data["anime_film_archive"] = arch
+    data.setdefault("meta", {})["anime_trends_checked"] = _stamp(now)
+    print("[auto_fetch] anime_film: kept=%d archived=%d (archived_this_run=%d)" % (len(keep), len(arch), len(arch) - old_arch))
+    return len(keep)
+
+
+BRAND_RE = re.compile(
+    r"adidas|nike|puma|uniqlo|h&m|h&amp;m|lacoste|balenciaga|gucci|chanel|dior|zara|hm\b|arrow|levi'?s?|gap\b|"
+    r"louis vuitton|lv\b|hermes|burberry|prada|fendi|versace|armani|carhartt|supreme|stone island|ralph lauren|"
+    r"calvin klein|tommy hilfiger|new balance|asics|converse|vans|fila|reebok|under armour|champion|mango|bershka|"
+    r"pull&bear|stradivarius|bata|crocs|skechers|decathlon|uniqlo|gymshark|nike|jordan|yeezy|balenciaga|"
+    r"เสื้อ adidas|ยูนิโคล่|ไนกี้|อาดิดาส|ลาคอสต์|แบรนด์", re.I)
+
+
+def refresh_live_autocomplete_filter(data, now):
+    """live_autocomplete：去掉服饰品牌名/纯商标/过长过短噪音，避免给印花选品误导（品牌词不可印、也不是图案需求）。"""
+    ac = data.get("live_autocomplete")
+    if not isinstance(ac, dict):
+        return 0
+    removed = []
+    for k in ("th", "my"):
+        lst = ac.get(k) or []
+        keep = []
+        seen = set()
+        for it in lst:
+            if not isinstance(it, dict):
+                continue
+            kw = str(it.get("keyword", "")).strip()
+            if not kw or len(kw) < 3 or len(kw) > 48:
+                removed.append(kw); continue
+            if BRAND_RE.search(kw):
+                removed.append(kw); continue
+            nk = re.sub(r"\s+", " ", kw.lower())
+            if nk in seen:
+                removed.append(kw); continue
+            seen.add(nk)
+            it["rank"] = len(keep) + 1
+            keep.append(it)
+        ac[k] = keep[:40]
+    ac["filtered_out"] = len(removed)
+    ac["filter_rule"] = "已剔除服饰品牌/商标词（adidas/uniqlo/h&m/nike/lacoste/balenciaga 等）与过短过长项；仅保留图案/款式/场景类长尾词"
+    print("[auto_fetch] live_autocomplete filtered: TH=%d MY=%d removed=%d" % (len(ac.get("th") or []), len(ac.get("my") or []), len(removed)))
+    return len(removed)
+
+
 def refresh_all(data, now=None):
     now = now or _now()
     print("[auto_fetch] 开始补齐过期板块 @ %s" % _stamp(now))
     for name, fn in (("live_trends", refresh_live_trends), ("x_trends", refresh_x_trends),
                      ("netflix_top10", refresh_netflix), ("wiki_terms", refresh_wiki_terms),
                      ("ip_hotspots", refresh_ip_hotspots), ("content_live", refresh_content_live),
-                     ("entertainment_pulse", refresh_entertainment_pulse), ("entertainment", refresh_entertainment)):
+                     ("entertainment_pulse", refresh_entertainment_pulse), ("entertainment", refresh_entertainment), ("anime_film", refresh_anime_film)):
         try:
             fn(data, now)
         except Exception as e:
             print("[auto_fetch] %s 异常: %s" % (name, str(e)[:120]))
+    try:
+        refresh_live_autocomplete_filter(data, now)
+    except Exception as e:
+        print("[auto_fetch] autocomplete filter err", str(e)[:80])
     # x_trends：live_engine 本轮写的条目自带 fetched_at，同步 meta 时间戳
     xt = data.get("x_trends") or {}
     stamps = [it.get("fetched_at") for g in ("TH", "MY") for it in (xt.get(g) or [])

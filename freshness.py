@@ -29,11 +29,12 @@ AUTO_RULES = [
     ("ip_hotspots", "IP / 关键词热度", 24 * 7),
     ("live_trends", "实时热搜词", 24),
     ("global_trends", "全球内容趋势", 24),
+    ("anime_film", "电影/动漫热度榜", 24),
 ]
 
 MANUAL_BASELINE = [
     ("search_rankings", "搜索词排名"),
-    ("bestsellers", "平台爆款榜"),
+    ("bestsellers", "平台爆款榜（待 CSV 导入）"),
     ("store_status", "店铺运营总览"),
 ]
 
@@ -44,6 +45,7 @@ _META_TS_KEY = {
     "entertainment_pulse": "entertainment_pulse_updated",
     "wiki_terms": "wiki_terms_updated",
     "ip_hotspots": "ip_hotspots_updated",
+    "anime_film": "anime_trends_checked",
 }
 
 
@@ -94,6 +96,8 @@ def _ts_for(data, key):
         return parse_ts(meta.get(_META_TS_KEY[key]))
     if key == "competitors":
         return parse_ts(meta.get("competitors_updated"))
+    if key == "bestsellers":
+        return parse_ts(meta.get("bestsellers_updated"))
     if key == "entertainment":
         return parse_ts(meta.get("entertainment_updated"))
     return None
@@ -110,6 +114,7 @@ def _oldest_fresh_cand(now_naive, timestamps, ttl):
 # 只有存在对应 meta 时间戳时才纳入自动核验的板块（数据来自人工导入 / 票务抓取）
 OPTIONAL_AUTO = (
     ("competitors", "竞品爆款榜（CSV 导入）", 72, "competitors_updated"),
+    ("bestsellers", "平台爆款榜（CSV 导入）", 72, "bestsellers_updated"),
     ("entertainment", "娱乐档期", 72, "entertainment_updated"),
 )
 

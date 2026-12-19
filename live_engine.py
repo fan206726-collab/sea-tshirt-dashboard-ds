@@ -448,11 +448,11 @@ def enrich_dashboard_live(data):
                     "rank": rk,
                     "word": kw,
                     "cn": f"{c_tag}：{kw}",
-                    "signal": f"🔥 {ac_item.get('source', 'Google实时联想')} · 需求上升",
+                    "signal": f"🔎 {ac_item.get('source', 'Google实时联想')} · 实时联想词（无历史趋势）",
                     "gap": "泰马本土高需求长尾词（建议做差异化印花/重磅纯棉款切入）",
                     "tshirt_opportunity": f"围绕「{kw}」开发泰/马本地化图案与版型T恤",
                     "url": dom_prefix + urllib.parse.quote(kw),
-                    "heat_series": [48, 52, 55, 58, 62, 65, 69, 73, 76, 80, 83, 86, 90, 94],
+                    "heat_series": [],
                     "ai_summary": f"🤖 AI实时解读：[今日 {ac_item.get('source')} 真实联想词] 「{kw}」属于{c_key}买家主动搜索的高转化长尾词，建议标题直埋该原语种词抢占自然流量。",
                     "t": TODAY_STR
                 })
