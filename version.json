@@ -1,6 +1,6 @@
 {
-  "build": "20261223-1559",
-  "published_at": "2026-12-23 15:59:49",
+  "build": "20261224-0056",
+  "published_at": "2026-12-24 00:56:21",
   "channel": "production",
   "description": "Auto updated live data; per-section freshness in meta.freshness."
 }
