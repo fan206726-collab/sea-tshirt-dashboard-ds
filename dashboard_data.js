@@ -2,7 +2,7 @@ window.DASHBOARD_DATA = {
   "meta": {
     "date": "2026-12-24",
     "weekday": "星期四",
-    "updated_at": "2026-12-24 00:56:22",
+    "updated_at": "2026-12-24 16:00:11",
     "note": "本看板全系统架构已完成深度重构升级（2026-11-17 14:48:06）。已全面接入泰马院线真实排期、全品类IP热度矩阵（潮玩/品牌/影视）、TikTok官方创意中心与YouTube真实趋势，消灭双侧边栏与全部死渠道。",
     "market_watch": [
       {
@@ -143,7 +143,7 @@ window.DASHBOARD_DATA = {
         "checked_at": "2026-11-03 10:48"
       }
     ],
-    "live_trends_updated": "2026-12-24 00:56:21",
+    "live_trends_updated": "2026-12-24 16:00:10",
     "time_heat": {
       "base_date": "2026-11-13",
       "window_def": {
@@ -175,8 +175,8 @@ window.DASHBOARD_DATA = {
         "news_feed": 66
       }
     },
-    "anime_trends_checked": "2026-12-24 00:56:21",
-    "build": "20261224-0056",
+    "anime_trends_checked": "2026-12-24 16:00:10",
+    "build": "20261224-1600",
     "snapshot_note": "各板块的来源时间与逐源成功/失败见「更新状态」表。可实时抓取的板块标注采集时间；商品榜、搜索词、店铺经营数据依赖平台登录态，本轮未刷新，均按历史基线展示并标注证据等级。",
     "health": [
       {
@@ -353,8 +353,8 @@ window.DASHBOARD_DATA = {
       "schedule_status": "github_actions_cron",
       "schedule_source": "GitHub Actions .github/workflows/auto_update.yml",
       "last_trigger": "github-actions",
-      "last_attempt": "2026-12-24 00:56:21",
-      "last_success": "2026-12-24 00:56:21"
+      "last_attempt": "2026-12-24 16:00:10",
+      "last_success": "2026-12-24 16:00:10"
     },
     "holiday_sync": "2026-10-22 16:53:55",
     "sources_updated": "2026-10-22 17:05",
@@ -1044,11 +1044,11 @@ window.DASHBOARD_DATA = {
     },
     "live_trends_status": "ok",
     "live_trends_failed_geos": [],
-    "x_trends_updated": "2026-12-24 00:56:21",
+    "x_trends_updated": "2026-12-24 16:00:10",
     "x_trends_status": "ok",
-    "entertainment_updated": "2026-12-24 00:56:21",
+    "entertainment_updated": "2026-12-24 16:00:10",
     "entertainment_added": 4,
-    "ip_hotspots_updated": "2026-12-24 00:56:21",
+    "ip_hotspots_updated": "2026-12-24 16:00:10",
     "ip_hotspots_status": "live",
     "last_run": "2026-11-13 16:10:03",
     "run_ok_sources": 112,
@@ -1123,7 +1123,7 @@ window.DASHBOARD_DATA = {
     "netflix_updated": "2026-12-19 17:40:16",
     "netflix_ok": 4,
     "netflix_total": 4,
-    "content_live_updated": "2026-12-24 00:56:21",
+    "content_live_updated": "2026-12-24 16:00:10",
     "content_live_ok": 4,
     "content_live_total": 4,
     "entertainment_pulse_updated": "2026-12-24 00:56:21",
@@ -1228,7 +1228,7 @@ window.DASHBOARD_DATA = {
     "entertainment_pulse_attempted_at": "2026-11-13 16:10:03",
     "entertainment_pulse_status": "ok",
     "ip_hotspots_wiki_ok": 28,
-    "wiki_terms_updated": "2026-12-24 00:56:21",
+    "wiki_terms_updated": "2026-12-24 16:00:10",
     "wiki_terms_ok": 48,
     "wiki_terms_failed": 0,
     "wiki_terms_total": 48,
@@ -1283,9 +1283,9 @@ window.DASHBOARD_DATA = {
       "total": 142
     },
     "ai_brief": {
-      "text": "今日主推160-180g凉感精梳棉透气T恤。近期节点：曼谷艺术双年展 Bangkok Art Biennale、乌隆他尼世界园艺博览会、圣诞前夕（沙巴州属）、圣诞节；实时热词：ซาอุดิอาระเบีย ซูเปอร์ คัพ、อัลอะฮ์ลีอัสซะอูดี พบ อัล นาสร์ ริยา、อัลนาสเซอร์、เวียดนาม、หวยลาว23/12/69、al-nassr fc、christmas eve、cliff booth。防侵权底线：严禁直接搬运官方版权图，采用二创风格差异化。",
+      "text": "今日主推160-180g凉感精梳棉透气T恤。近期节点：曼谷艺术双年展 Bangkok Art Biennale、乌隆他尼世界园艺博览会、圣诞前夕（沙巴州属）、圣诞节；实时热词：happy new year、งบประมาณ、นิคเคอิ 225、พิธีกรพีเค、clippers vs warriors、jewel changi airport、ayob khan mydin pitchay、rhb。防侵权底线：严禁直接搬运官方版权图，采用二创风格差异化。",
       "model": "本地模板（未调用到 Gemini）",
-      "timestamp": "2026-12-24 00:57:40",
+      "timestamp": "2026-12-24 16:01:31",
       "status": "fallback"
     },
     "ai_audit_report": {
@@ -1293,7 +1293,7 @@ window.DASHBOARD_DATA = {
       "status_text": "✓ 自动抓取板块 14/14 在时效窗口内",
       "auditor": "freshness.py（逐板块时间戳审计）",
       "model_note": "Gemini 仅用于文案与字段核对，不作为「数据已核实」的依据",
-      "timestamp": "2026-12-24 00:57:40",
+      "timestamp": "2026-12-24 16:01:31",
       "metrics": {
         "calendar_checked": 98,
         "calendar_verified": 98,
@@ -1313,7 +1313,7 @@ window.DASHBOARD_DATA = {
     "lifecycle_governance": {
       "status": "ENFORCED",
       "policy": "14天周期全网信息治理 + Google Gemini 热度智能裁决",
-      "updated_at": "2026-12-24 00:57:40 UTC+8",
+      "updated_at": "2026-12-24 16:01:31 UTC+8",
       "rule_summary": "全看板信息以14天为期限。过期超过14天的信息由AI逐条核验长尾热度，无热度者安全清理，高热长尾者标记保留。",
       "metrics": {
         "calendar_retained": 98,
@@ -1321,25 +1321,25 @@ window.DASHBOARD_DATA = {
         "calendar_purged": 0,
         "news_active": 160,
         "news_purged": 0,
-        "entertainment_active": 59,
+        "entertainment_active": 64,
         "entertainment_purged": 0,
         "total_purged_cold_items": 0
       }
     },
     "quality_gate": {
       "status": "PASSED_FRESH",
-      "verified_at": "2026-12-24 00:57:40 UTC+8",
+      "verified_at": "2026-12-24 16:01:31 UTC+8",
       "calendar_accuracy": "倒计时按系统日期逐条重算（98 个节点）",
       "freshness": "14/14 个自动抓取板块在时效窗口内",
       "stale_sections": [],
       "manual_baseline": "搜索词排名(2026-10-16)、平台爆款榜（待 CSV 导入）(2026-11-13)、店铺运营总览(无日期)、竞品爆款榜（待 CSV 导入）(2026-10-16)",
-      "fx_credibility": "区间断言通过（USD/THB=34.07，USD/MYR=4.18）",
+      "fx_credibility": "区间断言通过（USD/THB=34.07，USD/MYR=4.17）",
       "tshirt_purity": "0 款商品通过类目断言",
       "verdict": "自动抓取板块全部在时效窗口内，允许发布上云。"
     },
     "date_source": "auto_updater",
     "freshness": {
-      "checked_at": "2026-12-24 00:56:21 UTC+8",
+      "checked_at": "2026-12-24 16:00:10 UTC+8",
       "overall": "fresh",
       "auto_total": 14,
       "auto_fresh": 14,
@@ -1351,7 +1351,7 @@ window.DASHBOARD_DATA = {
           "label": "汇率",
           "ttl_hours": 24,
           "ok": true,
-          "last_updated": "2026-12-24 00:56",
+          "last_updated": "2026-12-24 16:00",
           "age_hours": 0.0,
           "detail": ""
         },
@@ -1360,7 +1360,7 @@ window.DASHBOARD_DATA = {
           "label": "天气",
           "ttl_hours": 24,
           "ok": true,
-          "last_updated": "2026-12-24 00:56",
+          "last_updated": "2026-12-24 16:00",
           "age_hours": 0.0,
           "detail": ""
         },
@@ -1369,7 +1369,7 @@ window.DASHBOARD_DATA = {
           "label": "RSS 资讯流",
           "ttl_hours": 24,
           "ok": true,
-          "last_updated": "2026-12-24 00:56",
+          "last_updated": "2026-12-24 16:00",
           "age_hours": -0.0,
           "detail": ""
         },
@@ -1378,7 +1378,7 @@ window.DASHBOARD_DATA = {
           "label": "泰马实时热搜",
           "ttl_hours": 24,
           "ok": true,
-          "last_updated": "2026-12-24 00:56",
+          "last_updated": "2026-12-24 16:00",
           "age_hours": 0.0,
           "detail": ""
         },
@@ -1387,7 +1387,7 @@ window.DASHBOARD_DATA = {
           "label": "X 第三方聚合榜",
           "ttl_hours": 24,
           "ok": true,
-          "last_updated": "2026-12-24 00:56",
+          "last_updated": "2026-12-24 16:00",
           "age_hours": 0.0,
           "detail": ""
         },
@@ -1397,7 +1397,7 @@ window.DASHBOARD_DATA = {
           "ttl_hours": 168,
           "ok": true,
           "last_updated": "2026-12-19 17:40",
-          "age_hours": 103.3,
+          "age_hours": 118.3,
           "detail": ""
         },
         "content_live": {
@@ -1405,7 +1405,7 @@ window.DASHBOARD_DATA = {
           "label": "跨品类内容雷达",
           "ttl_hours": 168,
           "ok": true,
-          "last_updated": "2026-12-24 00:56",
+          "last_updated": "2026-12-24 16:00",
           "age_hours": 0.0,
           "detail": ""
         },
@@ -1415,7 +1415,7 @@ window.DASHBOARD_DATA = {
           "ttl_hours": 168,
           "ok": true,
           "last_updated": "2026-12-24 00:56",
-          "age_hours": 0.0,
+          "age_hours": 15.1,
           "detail": ""
         },
         "wiki_terms": {
@@ -1423,7 +1423,7 @@ window.DASHBOARD_DATA = {
           "label": "维基词条热度",
           "ttl_hours": 168,
           "ok": true,
-          "last_updated": "2026-12-24 00:56",
+          "last_updated": "2026-12-24 16:00",
           "age_hours": 0.0,
           "detail": ""
         },
@@ -1432,7 +1432,7 @@ window.DASHBOARD_DATA = {
           "label": "IP / 关键词热度",
           "ttl_hours": 168,
           "ok": true,
-          "last_updated": "2026-12-24 00:56",
+          "last_updated": "2026-12-24 16:00",
           "age_hours": 0.0,
           "detail": ""
         },
@@ -1441,52 +1441,52 @@ window.DASHBOARD_DATA = {
           "label": "实时热搜词",
           "ttl_hours": 24,
           "ok": true,
-          "last_updated": "2026-12-24 00:56",
+          "last_updated": "2026-12-24 16:00",
           "age_hours": 0.0,
           "detail": "",
           "geos": {
             "TH": {
-              "last_updated": "2026-12-24 00:56",
+              "last_updated": "2026-12-24 16:00",
               "age_hours": 0.0,
               "ok": true
             },
             "MY": {
-              "last_updated": "2026-12-24 00:56",
+              "last_updated": "2026-12-24 16:00",
               "age_hours": 0.0,
               "ok": true
             },
             "SG": {
-              "last_updated": "2026-12-24 00:56",
+              "last_updated": "2026-12-24 16:00",
               "age_hours": 0.0,
               "ok": true
             },
             "ID": {
-              "last_updated": "2026-12-24 00:56",
+              "last_updated": "2026-12-24 16:00",
               "age_hours": 0.0,
               "ok": true
             },
             "PH": {
-              "last_updated": "2026-12-24 00:56",
+              "last_updated": "2026-12-24 16:00",
               "age_hours": 0.0,
               "ok": true
             },
             "US": {
-              "last_updated": "2026-12-24 00:56",
+              "last_updated": "2026-12-24 16:00",
               "age_hours": 0.0,
               "ok": true
             },
             "GB": {
-              "last_updated": "2026-12-24 00:56",
+              "last_updated": "2026-12-24 16:00",
               "age_hours": 0.0,
               "ok": true
             },
             "JP": {
-              "last_updated": "2026-12-24 00:56",
+              "last_updated": "2026-12-24 16:00",
               "age_hours": 0.0,
               "ok": true
             },
             "KR": {
-              "last_updated": "2026-12-24 00:56",
+              "last_updated": "2026-12-24 16:00",
               "age_hours": 0.0,
               "ok": true
             }
@@ -1498,7 +1498,7 @@ window.DASHBOARD_DATA = {
           "ttl_hours": 24,
           "ok": true,
           "last_updated": "2026-12-24 00:00",
-          "age_hours": 0.9,
+          "age_hours": 16.0,
           "detail": ""
         },
         "anime_film": {
@@ -1506,7 +1506,7 @@ window.DASHBOARD_DATA = {
           "label": "电影/动漫热度榜",
           "ttl_hours": 24,
           "ok": true,
-          "last_updated": "2026-12-24 00:56",
+          "last_updated": "2026-12-24 16:00",
           "age_hours": 0.0,
           "detail": ""
         },
@@ -1515,7 +1515,7 @@ window.DASHBOARD_DATA = {
           "label": "娱乐档期",
           "ttl_hours": 72,
           "ok": true,
-          "last_updated": "2026-12-24 00:56",
+          "last_updated": "2026-12-24 16:00",
           "age_hours": 0.0,
           "detail": ""
         }
@@ -2341,7 +2341,7 @@ window.DASHBOARD_DATA = {
         "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TSzFGczA3VS1oOHkzOGVpbXdXM3VIa3NPbnRSQjhLYWNGZ1ZzdzdWc2JVWHJlN2o0bXhCR05jU1VEYjNua05BWmc1UXpjY1RrX1RBRVpZQ3paaGUxYTFZUS1kZTBiSVl1c08wVDdyYUQyT1RYeUhsejFpNThqems?oc=5",
         "ai_verified": true,
         "opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 2,
@@ -2355,7 +2355,7 @@ window.DASHBOARD_DATA = {
         "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdVI5ZE0tdWNENHQ0ZlpTTHNsSmkzTTFkYkRCWDJrcGxQXzBZM2hJTG5BeUJJZUljeVBNVzNXU253VVFXQWNKQVd2bTJCNVp6aGFYQkpWeVFrMVNkaUN6N29nRmtyT2ItZWxMZ3lxZ0xDVGhmMUNCRU5JUy1aX2NXd3RaX1c2Qi1PelpCbGFiYmJNX2Q0YTkwci1PX1N5M1JjcWZoZkxxcUJqOV8tb2JSZjZvONIBuAFBVV95cUxNaUgwcDNaNnNFWk5qMUNqWTRHeXdVVF9kUXdpZm9TcTRsQTBSd0luR084R3NQZm8tNlB4d1hCaDExZ3puVDFoLTZMdFdUaWN2QUJJX0xPYjRNT081Uk9CSDdZbkY3aS1MdjVJSEQzTlpqb3ZJeTZYUUhUcGxjdkJOUVhRdk1GY2xVMlZEanhFaDlMVVZwUkFEVkQ1OW02MHR5aEV0Y25LeDdQSFhjVm5GanJ3Y0lGdmt2?oc=5",
         "ai_verified": true,
         "opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 3,
@@ -2369,7 +2369,7 @@ window.DASHBOARD_DATA = {
         "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORmpWZzNWSHRhZ2tlLXBJenhQYmo3SnlNby05ZGNwd3Y5VUM3di1jSTVJZHh0OFhLXzBJcjVHMmg0OFhxczdjaWw5LWl2NDlKZ0hSRWNPU3dmUV85NkJrNUROQmVGUy1Yd2JlNzhJWmM3b1QwNFhnTm9Ebnd0QmRYdnk3b3JlLW1ZZGxybkNMem1CSDMySVVPSmg2QjM?oc=5",
         "ai_verified": true,
         "opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 4,
@@ -2383,7 +2383,7 @@ window.DASHBOARD_DATA = {
         "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaER0TERoSnMzSk95X3ByWTE3SDMwX0YtVkJXbjNwUXRWWWRReml1OEo3SEVWUU5hOXR3RWtpX2k1SVF2RjQ3T01udnhKZ2JVNERYYUxvemJBeUt5SFg4ZF9oN3lkRzdwWHNnaHlBUDVoa05yQ0lFT1ZUdXRiRzNYczVFTW54NjFEc0ZBVVY4Y2pjdGNHWlFmRV8tMjdrdUVjc2RFaFNQOXo?oc=5",
         "ai_verified": true,
         "opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 5,
@@ -2397,7 +2397,7 @@ window.DASHBOARD_DATA = {
         "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSGRYWHZ4MkVrUE1qTGJwX0g0MEhDS0k0Vm9oTTRDcDRvRWpXY2t2cnJrTlBmY1VCa3lLSkEyeWpaa296enhhLWF2X3Z4NG91TTFYZ0dva3ZrWk1OVmNiZ1VkU1JaT3I3VHlNcFNSNm1oYnVtYWpUbzd5RjNtWWhjNS04ZFp0RmFMQk5VWmRVcTk2NjZmQ0FseEN5UXFiQWRf0gGzAUFVX3lxTE94OGlOTkpMX1IxU3pvU0hydGZVSzJhUG5HWmZqb0tjWlA2a3R5TkFWNXNrZmFodlZfOUVQOHdCWTFxRDVqNkQ3VjVfWVBTaVlrNEcwSzM1a201RzVqSzBGbnZEanVwSTk0a1hUdm1aMFFhbklmOWZTV0dDaXFPWk5OckdxbzRUV0NvSVBHX19zcVloa3FoU0NqeU9jVTZJaXhvTE02RDgxQTlUX255WTljNjVZ?oc=5",
         "ai_verified": true,
         "opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 6,
@@ -2411,7 +2411,7 @@ window.DASHBOARD_DATA = {
         "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeHBRTDVyaDdYbHdFVk1HNUNWdTNJWnM0TTlEVmNjZ0RITG9zQnZMZDJMYm9ic2U4LWw5a2JySXZRQTA4OHNyOG5WSFE0UVBuSG4tZG5saXNUNXBfMzR4M2J3Q2hCUHlTVlB2YW43aDRLZmpWVnpGcFRLNjFmWFAtTGFKd0xjLWxncFlmNU5uWHBhN25Jd3RRRWF4eHF6bUtsMUtfMU9CVTlVcV83d3c?oc=5",
         "ai_verified": true,
         "opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 7,
@@ -2425,63 +2425,63 @@ window.DASHBOARD_DATA = {
         "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qZklPVnM4c3N6cVBzaHJETHI4clpBdlRqSUw1SHEwY2hWaEhBNE5XUm40eWdOemRSUHVEbGJpQUozT014a3hEaURTcU5LUmZxM19PNEl1VERPREdPRGpvSVRuQnNTcUdkM0ZtckwtNjHSAXBBVV95cUxOdU9fX1R2bUFMWHBuM3c4OUM1UENmUDZhd3ItU1MyczJaZzF1dGNMelY4eU9OZTUxV2JFZW5CRzBubGpkRnpBNks1S1Z3Yk1fOE5ya3hwaHJBdFMyTG0tNkFoM20wWlFfRlNST2owLTBz?oc=5",
         "ai_verified": true,
         "opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 8,
-        "title": "TikTok video gets sick grandfather medical help at last - Thaiger",
-        "content": "TikTok video gets sick grandfather medical help at last - Thaiger",
-        "heat": "🎵 🇹🇭 泰国 TikTok 今日热点",
-        "tshirt_opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国 TikTok 今日热点 #8] TikTok video gets sick grandfather medical help at last - Thaiger。属于今日真实发酵中的本土TikTok热点。",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeUllQVlvaDBYWW9NYlRseVNHR29WTktpZTh0X3FQdTFvejBGRllGOVdadllzNmZlSUlCc1paZkxYNmdzckU0UzdZM3UtT1hMNko2LU5oR2dEWTFMb3dEMFhDYzdqZ1dOcnlTdmdvNUJ0enNnTjlRM0JVbHJGR3hfaGhxMk9MTTROWlFVcG5mRkJlZ09Yc0hXWHI1bDJURDQ0OXpWUjh3?oc=5",
-        "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeUllQVlvaDBYWW9NYlRseVNHR29WTktpZTh0X3FQdTFvejBGRllGOVdadllzNmZlSUlCc1paZkxYNmdzckU0UzdZM3UtT1hMNko2LU5oR2dEWTFMb3dEMFhDYzdqZ1dOcnlTdmdvNUJ0enNnTjlRM0JVbHJGR3hfaGhxMk9MTTROWlFVcG5mRkJlZ09Yc0hXWHI1bDJURDQ0OXpWUjh3?oc=5",
-        "ai_verified": true,
-        "opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 9,
-        "title": "Ingu Skin Founder Chayadhorn “Ing” Kitiyadisai On Making Viral Skincare Products, TikTok Fame And T-Beauty - Harper's Bazaar Singapore",
-        "content": "Ingu Skin Founder Chayadhorn “Ing” Kitiyadisai On Making Viral Skincare Products, TikTok Fame And T-Beauty - Harper's Bazaar Singapore",
-        "heat": "🎵 🇹🇭 泰国 TikTok 今日热点",
-        "tshirt_opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国 TikTok 今日热点 #9] Ingu Skin Founder Chayadhorn “Ing” Kitiyadisai On Making Viral Skincare 。属于今日真实发酵中的本土TikTok热点。",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQXlyN3JUZFRTclZMdFVsUmJ5YUs1WEZHM0N4azU1MUlDOEZtdW5rdndoQmY1S1NQRFhCLTZCTU9Ody11MjhialdKbTZXWTJsMmx3d1VIak03ZWJvaXdPVFpmREFyRVROa1ItT1dzUUo5TmtTamNuQW9yTzJmS1hsdkE1bjA2QUQ3b2hmcA?oc=5",
-        "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQXlyN3JUZFRTclZMdFVsUmJ5YUs1WEZHM0N4azU1MUlDOEZtdW5rdndoQmY1S1NQRFhCLTZCTU9Ody11MjhialdKbTZXWTJsMmx3d1VIak03ZWJvaXdPVFpmREFyRVROa1ItT1dzUUo5TmtTamNuQW9yTzJmS1hsdkE1bjA2QUQ3b2hmcA?oc=5",
-        "ai_verified": true,
-        "opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 10,
-        "title": "7-Eleven sandwich goes viral among foreign tourists in Thailand - Khaosod English",
-        "content": "7-Eleven sandwich goes viral among foreign tourists in Thailand - Khaosod English",
-        "heat": "🎵 🇹🇭 泰国 TikTok 今日热点",
-        "tshirt_opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国 TikTok 今日热点 #10] 7-Eleven sandwich goes viral among foreign tourists in Thailand - Khaoso。属于今日真实发酵中的本土TikTok热点。",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUWFuMVZxd1p5bGZxd09SWUE0cDduaVMtbWVLT2pRd2hsRlkxelpJVjF2aEUtSmMwTU53aXlyUFhtSmZUWFBDWlVhTndjMjNHNjBaTDBISXdTcEE0c0VxbTNsRERFZmdMMVN5TXhWX0RzQ2hiSEtWeWZTVE1NazFFZ0pvSlhXQXEyQ053UDk3bjFfZUk1dWo2ZC1LUnhVVWVjS0wxUU5zUUNxTEtwMG4tMtIBtgFBVV95cUxOR2ZUcnVGem1zTEtKU1RKRnd5WGtNdzBLODVqM2tJR0c3SDljQ2czQVZkYU1IbUFuOF8wWUlKZXRJOFVLbFpOamtiREVhVWtqVzVUUUdTOVI5RDVWSjRtbWdlTUVocF9qTHVyWXZuVktSejZPVmZDd0tlOVk0ZnFpQzdRWkFMME9ISlJGNXM0cnU3OXV1aVJGMExoQThVYmZEWUFZSnFhSDVyVnhPSDVLUWluSXkwUQ?oc=5",
-        "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUWFuMVZxd1p5bGZxd09SWUE0cDduaVMtbWVLT2pRd2hsRlkxelpJVjF2aEUtSmMwTU53aXlyUFhtSmZUWFBDWlVhTndjMjNHNjBaTDBISXdTcEE0c0VxbTNsRERFZmdMMVN5TXhWX0RzQ2hiSEtWeWZTVE1NazFFZ0pvSlhXQXEyQ053UDk3bjFfZUk1dWo2ZC1LUnhVVWVjS0wxUU5zUUNxTEtwMG4tMtIBtgFBVV95cUxOR2ZUcnVGem1zTEtKU1RKRnd5WGtNdzBLODVqM2tJR0c3SDljQ2czQVZkYU1IbUFuOF8wWUlKZXRJOFVLbFpOamtiREVhVWtqVzVUUUdTOVI5RDVWSjRtbWdlTUVocF9qTHVyWXZuVktSejZPVmZDd0tlOVk0ZnFpQzdRWkFMME9ISlJGNXM0cnU3OXV1aVJGMExoQThVYmZEWUFZSnFhSDVyVnhPSDVLUWluSXkwUQ?oc=5",
-        "ai_verified": true,
-        "opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 11,
         "title": "Three Adults in Thailand Describe Their Relationship After a TikTok Post Drew Attention - Oddity Central",
         "content": "Three Adults in Thailand Describe Their Relationship After a TikTok Post Drew Attention - Oddity Central",
         "heat": "🎵 🇹🇭 泰国 TikTok 今日热点",
         "tshirt_opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国 TikTok 今日热点 #11] Three Adults in Thailand Describe Their Relationship After a TikTok Post。属于今日真实发酵中的本土TikTok热点。",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国 TikTok 今日热点 #8] Three Adults in Thailand Describe Their Relationship After a TikTok Post。属于今日真实发酵中的本土TikTok热点。",
         "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRDhFYjh6WDdBdnI5ZEZ0ZUMtSC1FV09EODhCTmRsc2s2dGw1R00xR2lzSDljVnczUXdrRmM1TXlSN2t6TXdoYUhqdFY1RjIwUWVULW5BQm5TVUhIUlIzbUo1NzhTTlc5T1IyYUw2RjVRdDU5NGVab3pZTVZSU1JsWW13eEhTNlhheE9iTjJjOEpyd0F0UVlNVXhGdDV4d00yUTk1cDhQMGItTnJORTg4QWlR?oc=5",
         "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRDhFYjh6WDdBdnI5ZEZ0ZUMtSC1FV09EODhCTmRsc2s2dGw1R00xR2lzSDljVnczUXdrRmM1TXlSN2t6TXdoYUhqdFY1RjIwUWVULW5BQm5TVUhIUlIzbUo1NzhTTlc5T1IyYUw2RjVRdDU5NGVab3pZTVZSU1JsWW13eEhTNlhheE9iTjJjOEpyd0F0UVlNVXhGdDV4d00yUTk1cDhQMGItTnJORTg4QWlR?oc=5",
         "ai_verified": true,
         "opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 9,
+        "title": "TikTok video gets sick grandfather medical help at last - Thaiger",
+        "content": "TikTok video gets sick grandfather medical help at last - Thaiger",
+        "heat": "🎵 🇹🇭 泰国 TikTok 今日热点",
+        "tshirt_opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国 TikTok 今日热点 #9] TikTok video gets sick grandfather medical help at last - Thaiger。属于今日真实发酵中的本土TikTok热点。",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeUllQVlvaDBYWW9NYlRseVNHR29WTktpZTh0X3FQdTFvejBGRllGOVdadllzNmZlSUlCc1paZkxYNmdzckU0UzdZM3UtT1hMNko2LU5oR2dEWTFMb3dEMFhDYzdqZ1dOcnlTdmdvNUJ0enNnTjlRM0JVbHJGR3hfaGhxMk9MTTROWlFVcG5mRkJlZ09Yc0hXWHI1bDJURDQ0OXpWUjh3?oc=5",
+        "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeUllQVlvaDBYWW9NYlRseVNHR29WTktpZTh0X3FQdTFvejBGRllGOVdadllzNmZlSUlCc1paZkxYNmdzckU0UzdZM3UtT1hMNko2LU5oR2dEWTFMb3dEMFhDYzdqZ1dOcnlTdmdvNUJ0enNnTjlRM0JVbHJGR3hfaGhxMk9MTTROWlFVcG5mRkJlZ09Yc0hXWHI1bDJURDQ0OXpWUjh3?oc=5",
+        "ai_verified": true,
+        "opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 10,
+        "title": "Ingu Skin Founder Chayadhorn “Ing” Kitiyadisai On Making Viral Skincare Products, TikTok Fame And T-Beauty - Harper's Bazaar Singapore",
+        "content": "Ingu Skin Founder Chayadhorn “Ing” Kitiyadisai On Making Viral Skincare Products, TikTok Fame And T-Beauty - Harper's Bazaar Singapore",
+        "heat": "🎵 🇹🇭 泰国 TikTok 今日热点",
+        "tshirt_opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国 TikTok 今日热点 #10] Ingu Skin Founder Chayadhorn “Ing” Kitiyadisai On Making Viral Skincare 。属于今日真实发酵中的本土TikTok热点。",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQXlyN3JUZFRTclZMdFVsUmJ5YUs1WEZHM0N4azU1MUlDOEZtdW5rdndoQmY1S1NQRFhCLTZCTU9Ody11MjhialdKbTZXWTJsMmx3d1VIak03ZWJvaXdPVFpmREFyRVROa1ItT1dzUUo5TmtTamNuQW9yTzJmS1hsdkE1bjA2QUQ3b2hmcA?oc=5",
+        "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQXlyN3JUZFRTclZMdFVsUmJ5YUs1WEZHM0N4azU1MUlDOEZtdW5rdndoQmY1S1NQRFhCLTZCTU9Ody11MjhialdKbTZXWTJsMmx3d1VIak03ZWJvaXdPVFpmREFyRVROa1ItT1dzUUo5TmtTamNuQW9yTzJmS1hsdkE1bjA2QUQ3b2hmcA?oc=5",
+        "ai_verified": true,
+        "opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 11,
+        "title": "7-Eleven sandwich goes viral among foreign tourists in Thailand - Khaosod English",
+        "content": "7-Eleven sandwich goes viral among foreign tourists in Thailand - Khaosod English",
+        "heat": "🎵 🇹🇭 泰国 TikTok 今日热点",
+        "tshirt_opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国 TikTok 今日热点 #11] 7-Eleven sandwich goes viral among foreign tourists in Thailand - Khaoso。属于今日真实发酵中的本土TikTok热点。",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUWFuMVZxd1p5bGZxd09SWUE0cDduaVMtbWVLT2pRd2hsRlkxelpJVjF2aEUtSmMwTU53aXlyUFhtSmZUWFBDWlVhTndjMjNHNjBaTDBISXdTcEE0c0VxbTNsRERFZmdMMVN5TXhWX0RzQ2hiSEtWeWZTVE1NazFFZ0pvSlhXQXEyQ053UDk3bjFfZUk1dWo2ZC1LUnhVVWVjS0wxUU5zUUNxTEtwMG4tMtIBtgFBVV95cUxOR2ZUcnVGem1zTEtKU1RKRnd5WGtNdzBLODVqM2tJR0c3SDljQ2czQVZkYU1IbUFuOF8wWUlKZXRJOFVLbFpOamtiREVhVWtqVzVUUUdTOVI5RDVWSjRtbWdlTUVocF9qTHVyWXZuVktSejZPVmZDd0tlOVk0ZnFpQzdRWkFMME9ISlJGNXM0cnU3OXV1aVJGMExoQThVYmZEWUFZSnFhSDVyVnhPSDVLUWluSXkwUQ?oc=5",
+        "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUWFuMVZxd1p5bGZxd09SWUE0cDduaVMtbWVLT2pRd2hsRlkxelpJVjF2aEUtSmMwTU53aXlyUFhtSmZUWFBDWlVhTndjMjNHNjBaTDBISXdTcEE0c0VxbTNsRERFZmdMMVN5TXhWX0RzQ2hiSEtWeWZTVE1NazFFZ0pvSlhXQXEyQ053UDk3bjFfZUk1dWo2ZC1LUnhVVWVjS0wxUU5zUUNxTEtwMG4tMtIBtgFBVV95cUxOR2ZUcnVGem1zTEtKU1RKRnd5WGtNdzBLODVqM2tJR0c3SDljQ2czQVZkYU1IbUFuOF8wWUlKZXRJOFVLbFpOamtiREVhVWtqVzVUUUdTOVI5RDVWSjRtbWdlTUVocF9qTHVyWXZuVktSejZPVmZDd0tlOVk0ZnFpQzdRWkFMME9ISlJGNXM0cnU3OXV1aVJGMExoQThVYmZEWUFZSnFhSDVyVnhPSDVLUWluSXkwUQ?oc=5",
+        "ai_verified": true,
+        "opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 12,
@@ -2495,7 +2495,7 @@ window.DASHBOARD_DATA = {
         "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWDF1MVVTOTdiX1VHZ0xzUGEwMWdCajJ2eHhTV0ZJOGV3SUw1VmZ0dWdRNXdka0F3OGladWtNd3pqaU5TSVE1WnlfVmtrdkxOcWVrSlo3LWxvN1BiV3dzZmI1ZUR5bzhMT0F6VTRRanNCbXpndDB3MXVuUGVaaFJRUExvVWhVZlItV2lqZXpCS3NIRkVud3paLUNhOUI5em5ua01JSy1NSGhTbmdBM1ZKbDVHU0dTSDA3clpoc3hJa1BLYjJucFp2cTlwbk1pdTF3V2paR1lSbWt3d1l0TVHSAd4BQVVfeXFMTVQ3cm9rR05HeDlzSDZsYUFyQk1YRlRjc1BWMUI0NzJHU2lVUkQ5VENHZ2x2LWZDOXhELTVtc0ZndFVkVkNRaFBBNDRURGRnTFFkeUstTmNsQ0VEbTJrUURveTBNZllJZjM5NHZyczU5U0xDQjl3TWxETENKNlhMUjdmcVVZMjN3dTVZcDFnbnFzOGtvTnpfenVMbXc4am5pLWxHUXJzejF3VkRGSEhxVzgtVjA1ZFhJMHR6a1FCUUpKYTlteDFFVFUzZzRVTVpUNXVfclE3SmhpdllGcjBB?oc=5",
         "ai_verified": true,
         "opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 13,
@@ -2509,119 +2509,119 @@ window.DASHBOARD_DATA = {
         "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOGM3Ukh1aUNGUFlEaFFqX1ZraG1oX08wYUJ3SUdKVVAzWWkxaHAxaW8yMmdURF85V045OWFNNlp6VENScE1DY25Ka3NMT0tISzhDMXl1LWdFQWI3NVZEcWRYMEE0ODAwMEJSUlBNUVU5UHBxNzB6YWdUU3pvMllCNzlaR0RjZw?oc=5",
         "ai_verified": true,
         "opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 14,
-        "title": "From TikTok Viral to Haircare Must-Have: Color Wow Lands in Malaysia and Singapore - The Malaysian Reserve",
-        "content": "From TikTok Viral to Haircare Must-Have: Color Wow Lands in Malaysia and Singapore - The Malaysian Reserve",
-        "heat": "🎵 🇲🇾 马来 TikTok 今日热点",
-        "tshirt_opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 TikTok 今日热点 #14] From TikTok Viral to Haircare Must-Have: Color Wow Lands in Malaysia and。属于今日真实发酵中的本土TikTok热点。",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSGtSTDc0NjdJcWFtQk5LSDAzbnB5STlMMmh5NUNkOGxxeV9qUjBPdm1sYUhCbG53NXdLVlZ6b0xFaTFoa3I2R2FQTHlyTGdLRlNMMWZMZEdsM1pjSk8zN0tfYWloQXRqay1CSk5GS1A1a3pXbzZidUlUWFpWQ3JRTEhaMFBNeDRTWC1MMUhqc2NmdWpTMDVueUQ5VUd3SXlfa2E1blhMS0I3MFVjTmZtMlRMSzZGdE1KNnRyX2VyNTB4N1FmWS1oZg?oc=5",
-        "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSGtSTDc0NjdJcWFtQk5LSDAzbnB5STlMMmh5NUNkOGxxeV9qUjBPdm1sYUhCbG53NXdLVlZ6b0xFaTFoa3I2R2FQTHlyTGdLRlNMMWZMZEdsM1pjSk8zN0tfYWloQXRqay1CSk5GS1A1a3pXbzZidUlUWFpWQ3JRTEhaMFBNeDRTWC1MMUhqc2NmdWpTMDVueUQ5VUd3SXlfa2E1blhMS0I3MFVjTmZtMlRMSzZGdE1KNnRyX2VyNTB4N1FmWS1oZg?oc=5",
-        "ai_verified": true,
-        "opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 15,
         "title": "Top TikTok Trends in 2027: 18 Ideas To Go Viral - Shopify",
         "content": "Top TikTok Trends in 2027: 18 Ideas To Go Viral - Shopify",
         "heat": "🎵 🇲🇾 马来 TikTok 今日热点",
         "tshirt_opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 TikTok 今日热点 #15] Top TikTok Trends in 2027: 18 Ideas To Go Viral - Shopify。属于今日真实发酵中的本土TikTok热点。",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 TikTok 今日热点 #14] Top TikTok Trends in 2027: 18 Ideas To Go Viral - Shopify。属于今日真实发酵中的本土TikTok热点。",
         "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JQVU4WExOSWJ2aGZKb1k3dDhKUGlrZzhaV3hqeU1BTFp3c2VCYWx5NVp6aTBKdVlFRGl4QmZ5UVJnZnV1ci1QU1JmX2hhUWdoNzZFQVNGeXI?oc=5",
         "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JQVU4WExOSWJ2aGZKb1k3dDhKUGlrZzhaV3hqeU1BTFp3c2VCYWx5NVp6aTBKdVlFRGl4QmZ5UVJnZnV1ci1QU1JmX2hhUWdoNzZFQVNGeXI?oc=5",
         "ai_verified": true,
         "opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 15,
+        "title": "From TikTok Viral to Haircare Must-Have: Color Wow Lands in Malaysia and Singapore - Macau Business",
+        "content": "From TikTok Viral to Haircare Must-Have: Color Wow Lands in Malaysia and Singapore - Macau Business",
+        "heat": "🎵 🇲🇾 马来 TikTok 今日热点",
+        "tshirt_opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 TikTok 今日热点 #15] From TikTok Viral to Haircare Must-Have: Color Wow Lands in Malaysia and。属于今日真实发酵中的本土TikTok热点。",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZzRmYl91dG5BMnZ5LWQzcnNISEpsemFUUzhIczNBRGE4UnlIZDZfaFRsWjhTeFp4WlJ4RzYwdVZGVTJURFRMMjRKWlZPN1lTZ0h6VkxKeERQT0s3Y0FhQmpIM25kOFVHemItUktkd1RQT1dlWklSTnFOeVJtNzVzMXZadDRaR3l3SDNtd1U5WC14N09HWFNMRnNGNFJENE44anF3V0pTYkl6MlZH?oc=5",
+        "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZzRmYl91dG5BMnZ5LWQzcnNISEpsemFUUzhIczNBRGE4UnlIZDZfaFRsWjhTeFp4WlJ4RzYwdVZGVTJURFRMMjRKWlZPN1lTZ0h6VkxKeERQT0s3Y0FhQmpIM25kOFVHemItUktkd1RQT1dlWklSTnFOeVJtNzVzMXZadDRaR3l3SDNtd1U5WC14N09HWFNMRnNGNFJENE44anF3V0pTYkl6MlZH?oc=5",
+        "ai_verified": true,
+        "opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 16,
-        "title": "Going Viral, Making Money: TikTok’s RM20 Billion Impact On Malaysia’s Economy - TRP | The Rakyat Post",
-        "content": "Going Viral, Making Money: TikTok’s RM20 Billion Impact On Malaysia’s Economy - TRP | The Rakyat Post",
-        "heat": "🎵 🇲🇾 马来 TikTok 今日热点",
-        "tshirt_opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 TikTok 今日热点 #16] Going Viral, Making Money: TikTok’s RM20 Billion Impact On Malaysia’s Ec。属于今日真实发酵中的本土TikTok热点。",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR19aU05MM2pCVnhnbmQtVlJfWGdyNGtONmc1ZnRQWlN1a2psVlotcXJfalVCWkV0RmhUV1RiaGFJM2dVWm1kczlPeGEybi1DSVEtbE8xRXdhRDc1bUdUN29BcWxxd1hndjliOGR5TXZuYnBUNnA2anZCSzAwSUtXcG1sbnBwak0zdHpzNkhQaDZ3WkdvVTk4S1R2UFJFY0pwanRQQXMycmhXR25QTm0xQV9LZURTMnpSQ21IeA?oc=5",
-        "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR19aU05MM2pCVnhnbmQtVlJfWGdyNGtONmc1ZnRQWlN1a2psVlotcXJfalVCWkV0RmhUV1RiaGFJM2dVWm1kczlPeGEybi1DSVEtbE8xRXdhRDc1bUdUN29BcWxxd1hndjliOGR5TXZuYnBUNnA2anZCSzAwSUtXcG1sbnBwak0zdHpzNkhQaDZ3WkdvVTk4S1R2UFJFY0pwanRQQXMycmhXR25QTm0xQV9LZURTMnpSQ21IeA?oc=5",
-        "ai_verified": true,
-        "opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 17,
-        "title": "Ampang Jaya police probe viral TikTok assault and multi-car collision - Malay Mail",
-        "content": "Ampang Jaya police probe viral TikTok assault and multi-car collision - Malay Mail",
-        "heat": "🎵 🇲🇾 马来 TikTok 今日热点",
-        "tshirt_opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 TikTok 今日热点 #17] Ampang Jaya police probe viral TikTok assault and multi-car collision - 。属于今日真实发酵中的本土TikTok热点。",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRFZNcnMtUWFwMlZjYzhkUkgwLWVzaERabWFpNVkxTWx2ZGVyc3A5cWpNYzdtZmNqU1BxQnRUSXZzcnBCVHNONFM5VVVxbi01SG5jSW9UdkN1N0k3SGw3VHNCaVI0SDNZNklIY0UwZFhYQ01zeGFKOWQxcnU2aUxpdGNLSUp6R2hQTXkwU253YTB3TGZFVEp5N0xhTjZocGtUY3RVdkp5ZmUxVzUwbXRHUHpmMENoTnNVeUVmS2M2RnlaVkxqUUHSAcsBQVVfeXFMUEhEVG51cnZYVHJQZml5eFpxdWpBYVJiUUZHTVVSR2dtQ1dIQ1VkMkRDUjQxWlB5WVZQckJtYzNmam1aclhSdkVVWl9ONUUwWnFleUxZTm9UV0xmaExPUDY2WE1lN25vTVNjOTFIWUtvbzRyOWNxb2RhemQtQ3RudG43dVpxNFZ4Q0o4andEQXJWS2VLNTgyYWJURlNPbjBSNEJ0MEhsNHc0V095OFVfbS1Qd05HWnNaM1hnejFNRVRQdVlNbktnV2ZMZGs?oc=5",
-        "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRFZNcnMtUWFwMlZjYzhkUkgwLWVzaERabWFpNVkxTWx2ZGVyc3A5cWpNYzdtZmNqU1BxQnRUSXZzcnBCVHNONFM5VVVxbi01SG5jSW9UdkN1N0k3SGw3VHNCaVI0SDNZNklIY0UwZFhYQ01zeGFKOWQxcnU2aUxpdGNLSUp6R2hQTXkwU253YTB3TGZFVEp5N0xhTjZocGtUY3RVdkp5ZmUxVzUwbXRHUHpmMENoTnNVeUVmS2M2RnlaVkxqUUHSAcsBQVVfeXFMUEhEVG51cnZYVHJQZml5eFpxdWpBYVJiUUZHTVVSR2dtQ1dIQ1VkMkRDUjQxWlB5WVZQckJtYzNmam1aclhSdkVVWl9ONUUwWnFleUxZTm9UV0xmaExPUDY2WE1lN25vTVNjOTFIWUtvbzRyOWNxb2RhemQtQ3RudG43dVpxNFZ4Q0o4andEQXJWS2VLNTgyYWJURlNPbjBSNEJ0MEhsNHc0V095OFVfbS1Qd05HWnNaM1hnejFNRVRQdVlNbktnV2ZMZGs?oc=5",
-        "ai_verified": true,
-        "opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 18,
-        "title": "Drenched, injured monkey’s highway rescue in Malaysia goes viral - The Straits Times",
-        "content": "Drenched, injured monkey’s highway rescue in Malaysia goes viral - The Straits Times",
-        "heat": "🎵 🇲🇾 马来 TikTok 今日热点",
-        "tshirt_opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 TikTok 今日热点 #18] Drenched, injured monkey’s highway rescue in Malaysia goes viral - The S。属于今日真实发酵中的本土TikTok热点。",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTnFzajRtRHFQdmVmVl91QkhWNGdMZUVTRERhSURWOFZkTUNwUWJ4QUhENlRLX3RfaVZNT1JrZk42MnhFdTJQWGFpZ09XRTRwWkVKVkY3MnJvcGh5Z1lRMUdxVG4tM29CQTVFY1lhUWFvajNMYjlxYUhZdVV0ZGo1NnkzdW8wY2pmZ2IwT2pZeUhhY2l3S1RQcjE1LW9JM1NEREFSX2ctTQ?oc=5",
-        "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTnFzajRtRHFQdmVmVl91QkhWNGdMZUVTRERhSURWOFZkTUNwUWJ4QUhENlRLX3RfaVZNT1JrZk42MnhFdTJQWGFpZ09XRTRwWkVKVkY3MnJvcGh5Z1lRMUdxVG4tM29CQTVFY1lhUWFvajNMYjlxYUhZdVV0ZGo1NnkzdW8wY2pmZ2IwT2pZeUhhY2l3S1RQcjE1LW9JM1NEREFSX2ctTQ?oc=5",
-        "ai_verified": true,
-        "opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 19,
-        "title": "Mechanic’s late-night kindness goes viral on TikTok - Free Malaysia Today",
-        "content": "Mechanic’s late-night kindness goes viral on TikTok - Free Malaysia Today",
-        "heat": "🎵 🇲🇾 马来 TikTok 今日热点",
-        "tshirt_opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 TikTok 今日热点 #19] Mechanic’s late-night kindness goes viral on TikTok - Free Malaysia Toda。属于今日真实发酵中的本土TikTok热点。",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcngydE41UloyUWpxdHdZVkxaZGgwbjNhOHdERnk5ai1NcGx5a2p0ZWY5QVJ3RjZkdXh2cm9rZzF2M3Q4QVpvM25PRE9ORW8tXzJlcDZBb3NGcnIxaldoTTRDZVl1emM4ajQ1U200alBBOXNLeFJrMW42dDhmVHdlcEdWMkdnTTEwWFhmWjN1MHR2cklLNERvWDkyNktOb200bnpxeTliUkdsNUZJN3hydQ?oc=5",
-        "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcngydE41UloyUWpxdHdZVkxaZGgwbjNhOHdERnk5ai1NcGx5a2p0ZWY5QVJ3RjZkdXh2cm9rZzF2M3Q4QVpvM25PRE9ORW8tXzJlcDZBb3NGcnIxaldoTTRDZVl1emM4ajQ1U200alBBOXNLeFJrMW42dDhmVHdlcEdWMkdnTTEwWFhmWjN1MHR2cklLNERvWDkyNktOb200bnpxeTliUkdsNUZJN3hydQ?oc=5",
-        "ai_verified": true,
-        "opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 20,
-        "title": "MCBA confirms viral TikTok video featuring director is a deepfake - The Vibes",
-        "content": "MCBA confirms viral TikTok video featuring director is a deepfake - The Vibes",
-        "heat": "🎵 🇲🇾 马来 TikTok 今日热点",
-        "tshirt_opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 TikTok 今日热点 #20] MCBA confirms viral TikTok video featuring director is a deepfake - The 。属于今日真实发酵中的本土TikTok热点。",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYlBjVF92bm9jVFNaZDI4OFRmRUNMdlA1ZlhneGhkUzNwcEpuWWMzMFdoMnYySV9jbUI4dXBOalIzOWJqbGo1aDBfVFVxVmFXR0Zqa0FVank5Y1VIMjV2MWJEeExydkxrSC0wdWQ3REJIQ19tNmpLLWVrb2tUZHNVcVBTS0VLaGQwNms5TGpvMFBJNTIxNnpNOWN1UERRdlJWMGZJN3hMbE5OclpjZnlibg?oc=5",
-        "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYlBjVF92bm9jVFNaZDI4OFRmRUNMdlA1ZlhneGhkUzNwcEpuWWMzMFdoMnYySV9jbUI4dXBOalIzOWJqbGo1aDBfVFVxVmFXR0Zqa0FVank5Y1VIMjV2MWJEeExydkxrSC0wdWQ3REJIQ19tNmpLLWVrb2tUZHNVcVBTS0VLaGQwNms5TGpvMFBJNTIxNnpNOWN1UERRdlJWMGZJN3hMbE5OclpjZnlibg?oc=5",
-        "ai_verified": true,
-        "opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 21,
         "title": "Live commerce moves beyond viral sales as SMEs chase sustainable growth - The Malaysian Reserve",
         "content": "Live commerce moves beyond viral sales as SMEs chase sustainable growth - The Malaysian Reserve",
         "heat": "🎵 🇲🇾 马来 TikTok 今日热点",
         "tshirt_opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 TikTok 今日热点 #21] Live commerce moves beyond viral sales as SMEs chase sustainable growth 。属于今日真实发酵中的本土TikTok热点。",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 TikTok 今日热点 #16] Live commerce moves beyond viral sales as SMEs chase sustainable growth 。属于今日真实发酵中的本土TikTok热点。",
         "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRzBCOGVDVTN5NF9Ta0txVFdRMnNhVkJ6NFpFcWZCQ0t6M3U1QnlVcU9mNi1LSmNGeDF5RFJuMjZtQkhva1VXWHc3WFo3Y1dLRGQtTkhEZ1c0M0w5Sks0TW1rc2pBSFotQ21rLURrd1RueXJNczRsNF9mTENBRlB3T0NBdFZXNWNvRlA1N2F2S01pR1dsNC1Lb0tYazNxSUxGZnJHdnBNWkNJX3BMUXZzbW9yYlF6Zw?oc=5",
         "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRzBCOGVDVTN5NF9Ta0txVFdRMnNhVkJ6NFpFcWZCQ0t6M3U1QnlVcU9mNi1LSmNGeDF5RFJuMjZtQkhva1VXWHc3WFo3Y1dLRGQtTkhEZ1c0M0w5Sks0TW1rc2pBSFotQ21rLURrd1RueXJNczRsNF9mTENBRlB3T0NBdFZXNWNvRlA1N2F2S01pR1dsNC1Lb0tYazNxSUxGZnJHdnBNWkNJX3BMUXZzbW9yYlF6Zw?oc=5",
         "ai_verified": true,
         "opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 17,
+        "title": "Going Viral, Making Money: TikTok’s RM20 Billion Impact On Malaysia’s Economy - TRP | The Rakyat Post",
+        "content": "Going Viral, Making Money: TikTok’s RM20 Billion Impact On Malaysia’s Economy - TRP | The Rakyat Post",
+        "heat": "🎵 🇲🇾 马来 TikTok 今日热点",
+        "tshirt_opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 TikTok 今日热点 #17] Going Viral, Making Money: TikTok’s RM20 Billion Impact On Malaysia’s Ec。属于今日真实发酵中的本土TikTok热点。",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR19aU05MM2pCVnhnbmQtVlJfWGdyNGtONmc1ZnRQWlN1a2psVlotcXJfalVCWkV0RmhUV1RiaGFJM2dVWm1kczlPeGEybi1DSVEtbE8xRXdhRDc1bUdUN29BcWxxd1hndjliOGR5TXZuYnBUNnA2anZCSzAwSUtXcG1sbnBwak0zdHpzNkhQaDZ3WkdvVTk4S1R2UFJFY0pwanRQQXMycmhXR25QTm0xQV9LZURTMnpSQ21IeA?oc=5",
+        "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR19aU05MM2pCVnhnbmQtVlJfWGdyNGtONmc1ZnRQWlN1a2psVlotcXJfalVCWkV0RmhUV1RiaGFJM2dVWm1kczlPeGEybi1DSVEtbE8xRXdhRDc1bUdUN29BcWxxd1hndjliOGR5TXZuYnBUNnA2anZCSzAwSUtXcG1sbnBwak0zdHpzNkhQaDZ3WkdvVTk4S1R2UFJFY0pwanRQQXMycmhXR25QTm0xQV9LZURTMnpSQ21IeA?oc=5",
+        "ai_verified": true,
+        "opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 18,
+        "title": "Ampang Jaya police probe viral TikTok assault and multi-car collision - Malay Mail",
+        "content": "Ampang Jaya police probe viral TikTok assault and multi-car collision - Malay Mail",
+        "heat": "🎵 🇲🇾 马来 TikTok 今日热点",
+        "tshirt_opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 TikTok 今日热点 #18] Ampang Jaya police probe viral TikTok assault and multi-car collision - 。属于今日真实发酵中的本土TikTok热点。",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRFZNcnMtUWFwMlZjYzhkUkgwLWVzaERabWFpNVkxTWx2ZGVyc3A5cWpNYzdtZmNqU1BxQnRUSXZzcnBCVHNONFM5VVVxbi01SG5jSW9UdkN1N0k3SGw3VHNCaVI0SDNZNklIY0UwZFhYQ01zeGFKOWQxcnU2aUxpdGNLSUp6R2hQTXkwU253YTB3TGZFVEp5N0xhTjZocGtUY3RVdkp5ZmUxVzUwbXRHUHpmMENoTnNVeUVmS2M2RnlaVkxqUUHSAcsBQVVfeXFMUEhEVG51cnZYVHJQZml5eFpxdWpBYVJiUUZHTVVSR2dtQ1dIQ1VkMkRDUjQxWlB5WVZQckJtYzNmam1aclhSdkVVWl9ONUUwWnFleUxZTm9UV0xmaExPUDY2WE1lN25vTVNjOTFIWUtvbzRyOWNxb2RhemQtQ3RudG43dVpxNFZ4Q0o4andEQXJWS2VLNTgyYWJURlNPbjBSNEJ0MEhsNHc0V095OFVfbS1Qd05HWnNaM1hnejFNRVRQdVlNbktnV2ZMZGs?oc=5",
+        "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRFZNcnMtUWFwMlZjYzhkUkgwLWVzaERabWFpNVkxTWx2ZGVyc3A5cWpNYzdtZmNqU1BxQnRUSXZzcnBCVHNONFM5VVVxbi01SG5jSW9UdkN1N0k3SGw3VHNCaVI0SDNZNklIY0UwZFhYQ01zeGFKOWQxcnU2aUxpdGNLSUp6R2hQTXkwU253YTB3TGZFVEp5N0xhTjZocGtUY3RVdkp5ZmUxVzUwbXRHUHpmMENoTnNVeUVmS2M2RnlaVkxqUUHSAcsBQVVfeXFMUEhEVG51cnZYVHJQZml5eFpxdWpBYVJiUUZHTVVSR2dtQ1dIQ1VkMkRDUjQxWlB5WVZQckJtYzNmam1aclhSdkVVWl9ONUUwWnFleUxZTm9UV0xmaExPUDY2WE1lN25vTVNjOTFIWUtvbzRyOWNxb2RhemQtQ3RudG43dVpxNFZ4Q0o4andEQXJWS2VLNTgyYWJURlNPbjBSNEJ0MEhsNHc0V095OFVfbS1Qd05HWnNaM1hnejFNRVRQdVlNbktnV2ZMZGs?oc=5",
+        "ai_verified": true,
+        "opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 19,
+        "title": "Drenched, injured monkey’s highway rescue in Malaysia goes viral - The Straits Times",
+        "content": "Drenched, injured monkey’s highway rescue in Malaysia goes viral - The Straits Times",
+        "heat": "🎵 🇲🇾 马来 TikTok 今日热点",
+        "tshirt_opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 TikTok 今日热点 #19] Drenched, injured monkey’s highway rescue in Malaysia goes viral - The S。属于今日真实发酵中的本土TikTok热点。",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTnFzajRtRHFQdmVmVl91QkhWNGdMZUVTRERhSURWOFZkTUNwUWJ4QUhENlRLX3RfaVZNT1JrZk42MnhFdTJQWGFpZ09XRTRwWkVKVkY3MnJvcGh5Z1lRMUdxVG4tM29CQTVFY1lhUWFvajNMYjlxYUhZdVV0ZGo1NnkzdW8wY2pmZ2IwT2pZeUhhY2l3S1RQcjE1LW9JM1NEREFSX2ctTQ?oc=5",
+        "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTnFzajRtRHFQdmVmVl91QkhWNGdMZUVTRERhSURWOFZkTUNwUWJ4QUhENlRLX3RfaVZNT1JrZk42MnhFdTJQWGFpZ09XRTRwWkVKVkY3MnJvcGh5Z1lRMUdxVG4tM29CQTVFY1lhUWFvajNMYjlxYUhZdVV0ZGo1NnkzdW8wY2pmZ2IwT2pZeUhhY2l3S1RQcjE1LW9JM1NEREFSX2ctTQ?oc=5",
+        "ai_verified": true,
+        "opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 20,
+        "title": "Mechanic’s late-night kindness goes viral on TikTok - Free Malaysia Today",
+        "content": "Mechanic’s late-night kindness goes viral on TikTok - Free Malaysia Today",
+        "heat": "🎵 🇲🇾 马来 TikTok 今日热点",
+        "tshirt_opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 TikTok 今日热点 #20] Mechanic’s late-night kindness goes viral on TikTok - Free Malaysia Toda。属于今日真实发酵中的本土TikTok热点。",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcngydE41UloyUWpxdHdZVkxaZGgwbjNhOHdERnk5ai1NcGx5a2p0ZWY5QVJ3RjZkdXh2cm9rZzF2M3Q4QVpvM25PRE9ORW8tXzJlcDZBb3NGcnIxaldoTTRDZVl1emM4ajQ1U200alBBOXNLeFJrMW42dDhmVHdlcEdWMkdnTTEwWFhmWjN1MHR2cklLNERvWDkyNktOb200bnpxeTliUkdsNUZJN3hydQ?oc=5",
+        "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcngydE41UloyUWpxdHdZVkxaZGgwbjNhOHdERnk5ai1NcGx5a2p0ZWY5QVJ3RjZkdXh2cm9rZzF2M3Q4QVpvM25PRE9ORW8tXzJlcDZBb3NGcnIxaldoTTRDZVl1emM4ajQ1U200alBBOXNLeFJrMW42dDhmVHdlcEdWMkdnTTEwWFhmWjN1MHR2cklLNERvWDkyNktOb200bnpxeTliUkdsNUZJN3hydQ?oc=5",
+        "ai_verified": true,
+        "opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 21,
+        "title": "MCBA confirms viral TikTok video featuring director is a deepfake - The Vibes",
+        "content": "MCBA confirms viral TikTok video featuring director is a deepfake - The Vibes",
+        "heat": "🎵 🇲🇾 马来 TikTok 今日热点",
+        "tshirt_opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 TikTok 今日热点 #21] MCBA confirms viral TikTok video featuring director is a deepfake - The 。属于今日真实发酵中的本土TikTok热点。",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYlBjVF92bm9jVFNaZDI4OFRmRUNMdlA1ZlhneGhkUzNwcEpuWWMzMFdoMnYySV9jbUI4dXBOalIzOWJqbGo1aDBfVFVxVmFXR0Zqa0FVank5Y1VIMjV2MWJEeExydkxrSC0wdWQ3REJIQ19tNmpLLWVrb2tUZHNVcVBTS0VLaGQwNms5TGpvMFBJNTIxNnpNOWN1UERRdlJWMGZJN3hMbE5OclpjZnlibg?oc=5",
+        "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYlBjVF92bm9jVFNaZDI4OFRmRUNMdlA1ZlhneGhkUzNwcEpuWWMzMFdoMnYySV9jbUI4dXBOalIzOWJqbGo1aDBfVFVxVmFXR0Zqa0FVank5Y1VIMjV2MWJEeExydkxrSC0wdWQ3REJIQ19tNmpLLWVrb2tUZHNVcVBTS0VLaGQwNms5TGpvMFBJNTIxNnpNOWN1UERRdlJWMGZJN3hMbE5OclpjZnlibg?oc=5",
+        "ai_verified": true,
+        "opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 22,
@@ -2635,7 +2635,7 @@ window.DASHBOARD_DATA = {
         "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZ21odS14M3l0RTJmVGduN3lNQktuZjd3dGkzNlBINjlqaE01YnVXdXBLNE1qX2VNMDlRMzVXTmRtZ2ZQU2lDa1FKMk5icXUycHdOcDlDbGllQmNPSGRCTzZMd0FLdjZMcklBVFNWUFVzTjRlbFNhX1lkdnpFYkZpSUR0XzduWEg2MTVEaXVMd1VLcHprRm1hT29jNEZrZzNSUW1qXzVkNEZWSS1nTTU3elJuMVVxbHpMa1hWQXZGRk93c0Fsd1JHeWlhbw?oc=5",
         "ai_verified": true,
         "opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 23,
@@ -2649,7 +2649,7 @@ window.DASHBOARD_DATA = {
         "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kVVFNWnpKRDhsLWkxbUs1RFd1RUVLNENDOW1JcmNkZllrNVV2Y21WTjVvTm9VeWNIeG5kQ3RLRFRiZjhIN3VqY2JkRGhySjNNUE95aVZLakRYOUp0SkQ2cU1wY285dW1FSFVQY3FrUndOQWFx?oc=5",
         "ai_verified": true,
         "opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 24,
@@ -2663,35 +2663,35 @@ window.DASHBOARD_DATA = {
         "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN2txcnB5dGJ3dW84ZHNkNmFaWDQ2THpOQXdnMVNjUkVHYUdvNnZ6UzRzVDhIMWh6SzlfaElsMmJyM2dWdHBiNlA5RVVJaTV5LUFIdjZCNm1VTzlvT1BpU1pTR292X01uR2VYUGdwZ0NQQXRlY3R5Ym1sd1NnWm00SzhDT3VnR2VaY1Vj?oc=5",
         "ai_verified": true,
         "opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 25,
+        "title": "QuickCheck: Is TikTok being asked to shut down in Malaysia? - The Star",
+        "content": "QuickCheck: Is TikTok being asked to shut down in Malaysia? - The Star",
+        "heat": "🎵 🇲🇾 马来 TikTok 今日热点",
+        "tshirt_opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 TikTok 今日热点 #25] QuickCheck: Is TikTok being asked to shut down in Malaysia? - The Star。属于今日真实发酵中的本土TikTok热点。",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcjJmRHJ4aXFkVHVtUlRRZGk1bWdQbGU2VExlTWhIcmdiQVZmNXV1ZHB6aXpwUXlaUG1wcF82VUFncnBPRzVZTVlCTkszVzhKa2JtWjlRWmZqN09uUUZaMWRDbXQwR1l1WkVuWXpEclNJRjhRbmduNk9LTFByX2IxSHNmU215SWVEVTZHdktIaE9WYUR0V1Fmd1BXa2lmTDZXMm1uWDBwS2xaZHZfamlDYXNB?oc=5",
+        "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcjJmRHJ4aXFkVHVtUlRRZGk1bWdQbGU2VExlTWhIcmdiQVZmNXV1ZHB6aXpwUXlaUG1wcF82VUFncnBPRzVZTVlCTkszVzhKa2JtWjlRWmZqN09uUUZaMWRDbXQwR1l1WkVuWXpEclNJRjhRbmduNk9LTFByX2IxSHNmU215SWVEVTZHdktIaE9WYUR0V1Fmd1BXa2lmTDZXMm1uWDBwS2xaZHZfamlDYXNB?oc=5",
+        "ai_verified": true,
+        "opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 26,
         "title": "Suhakam concerned by viral video normalising child marriages - Free Malaysia Today",
         "content": "Suhakam concerned by viral video normalising child marriages - Free Malaysia Today",
         "heat": "🎵 🇲🇾 马来 TikTok 今日热点",
         "tshirt_opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 TikTok 今日热点 #25] Suhakam concerned by viral video normalising child marriages - Free Mala。属于今日真实发酵中的本土TikTok热点。",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 TikTok 今日热点 #26] Suhakam concerned by viral video normalising child marriages - Free Mala。属于今日真实发酵中的本土TikTok热点。",
         "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa1JPUXhobGk0Q3pvaE52elF0SVpzN2NOT2w1Q0lzeTdEb2V2Y0pOaDI1TFh2aHlKa2VCZUxoTXZONmxOS1dVQzhvcHZtLVNFTjhacEtJQzBLdXV6S0lUWno1bFJwSlhBM0FlSzFXQTBSdm5mV2lyUWZ0d0pnb0VtNG9Bdy1YNkppTjNzOE1IWXZiMHg2WUU1T0RUNDgzNUV2aVRod1NLQ2dPdEx6MmNFYlo2Y1BZNlV3MFlJdnVB?oc=5",
         "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa1JPUXhobGk0Q3pvaE52elF0SVpzN2NOT2w1Q0lzeTdEb2V2Y0pOaDI1TFh2aHlKa2VCZUxoTXZONmxOS1dVQzhvcHZtLVNFTjhacEtJQzBLdXV6S0lUWno1bFJwSlhBM0FlSzFXQTBSdm5mV2lyUWZ0d0pnb0VtNG9Bdy1YNkppTjNzOE1IWXZiMHg2WUU1T0RUNDgzNUV2aVRod1NLQ2dPdEx6MmNFYlo2Y1BZNlV3MFlJdnVB?oc=5",
         "ai_verified": true,
         "opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 26,
-        "title": "Police deny bribery claim in viral Bukit Jalil TikTok video - The Vibes",
-        "content": "Police deny bribery claim in viral Bukit Jalil TikTok video - The Vibes",
-        "heat": "🎵 🇲🇾 马来 TikTok 今日热点",
-        "tshirt_opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 TikTok 今日热点 #26] Police deny bribery claim in viral Bukit Jalil TikTok video - The Vibes。属于今日真实发酵中的本土TikTok热点。",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUnZBd3JvVkNaNDRWOWExLUR0czdqVHJsNEZTWWYyV3JINndaeGhQV0FlaTFtSjFJRWI2c3JBQU05c3J3ZVpJWFRCbVRkRE5fTm9WYzI0UHFIWThPRnBzYlk0RkZpV0FISjRWY0VORmYwNkY4MkhnUmNiWlJXUDN0RjN5OGJaRlA5ZWx6eXJCVGtsT1dYNHFjUTZuVDdKRU9GVllzYmdvazQ?oc=5",
-        "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUnZBd3JvVkNaNDRWOWExLUR0czdqVHJsNEZTWWYyV3JINndaeGhQV0FlaTFtSjFJRWI2c3JBQU05c3J3ZVpJWFRCbVRkRE5fTm9WYzI0UHFIWThPRnBzYlk0RkZpV0FISjRWY0VORmYwNkY4MkhnUmNiWlJXUDN0RjN5OGJaRlA5ZWx6eXJCVGtsT1dYNHFjUTZuVDdKRU9GVllzYmdvazQ?oc=5",
-        "ai_verified": true,
-        "opportunity": "提取今日TikTok爆火话题中的幽默梗、流行词或情绪符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       }
     ],
     "YouTube": [
@@ -2707,7 +2707,7 @@ window.DASHBOARD_DATA = {
         "link": "https://www.youtube.com/results?search_query=JOEY%20PHUWASIT%20-%20%E0%B9%80%E0%B8%94%E0%B9%8B%E0%B8%AD&gl=TH",
         "source_url": "https://www.youtube.com/results?search_query=JOEY%20PHUWASIT%20-%20%E0%B9%80%E0%B8%94%E0%B9%8B%E0%B8%AD&gl=TH",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 2,
@@ -2721,7 +2721,7 @@ window.DASHBOARD_DATA = {
         "link": "https://www.youtube.com/results?search_query=GAVIND%20-%20%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%A1%E0%B8%B2%E0%B8%81%E0%B8%81%E0%B8%A7%E0%B9%88%E0%B8%B2%E0%B8%89%E0%B8%B1%E0%B8%99%E0%B8%81%E0%B9%87%E0%B8%9E%E0%B8%AD%20%28Jealous%29&gl=TH",
         "source_url": "https://www.youtube.com/results?search_query=GAVIND%20-%20%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%A1%E0%B8%B2%E0%B8%81%E0%B8%81%E0%B8%A7%E0%B9%88%E0%B8%B2%E0%B8%89%E0%B8%B1%E0%B8%99%E0%B8%81%E0%B9%87%E0%B8%9E%E0%B8%AD%20%28Jealous%29&gl=TH",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 3,
@@ -2735,7 +2735,7 @@ window.DASHBOARD_DATA = {
         "link": "https://www.youtube.com/results?search_query=PORZAX%20-%20%E0%B8%A2%E0%B8%B4%E0%B9%89%E0%B8%A1%E0%B8%AD%E0%B8%B1%E0%B8%99%E0%B8%95%E0%B8%A3%E0%B8%B2%E0%B8%A2&gl=TH",
         "source_url": "https://www.youtube.com/results?search_query=PORZAX%20-%20%E0%B8%A2%E0%B8%B4%E0%B9%89%E0%B8%A1%E0%B8%AD%E0%B8%B1%E0%B8%99%E0%B8%95%E0%B8%A3%E0%B8%B2%E0%B8%A2&gl=TH",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 4,
@@ -2749,7 +2749,7 @@ window.DASHBOARD_DATA = {
         "link": "https://www.youtube.com/results?search_query=PORZAX%20-%20%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B9%80%E0%B8%A5%E0%B8%A7%E0%B8%82%E0%B8%99%E0%B8%B2%E0%B8%94%E0%B8%99%E0%B8%B1%E0%B9%89%E0%B8%99&gl=TH",
         "source_url": "https://www.youtube.com/results?search_query=PORZAX%20-%20%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B9%80%E0%B8%A5%E0%B8%A7%E0%B8%82%E0%B8%99%E0%B8%B2%E0%B8%94%E0%B8%99%E0%B8%B1%E0%B9%89%E0%B8%99&gl=TH",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 5,
@@ -2763,7 +2763,7 @@ window.DASHBOARD_DATA = {
         "link": "https://www.youtube.com/results?search_query=GAVIND%20-%20%E0%B9%84%E0%B8%94%E0%B9%89%E0%B9%81%E0%B8%84%E0%B9%88%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%A1%E0%B8%B2%E0%B8%AA%E0%B9%88%E0%B8%87%20%28The%20Last%20Walk%29%20%28feat.%20BLVCKHEART%29&gl=TH",
         "source_url": "https://www.youtube.com/results?search_query=GAVIND%20-%20%E0%B9%84%E0%B8%94%E0%B9%89%E0%B9%81%E0%B8%84%E0%B9%88%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%A1%E0%B8%B2%E0%B8%AA%E0%B9%88%E0%B8%87%20%28The%20Last%20Walk%29%20%28feat.%20BLVCKHEART%29&gl=TH",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 6,
@@ -2777,7 +2777,7 @@ window.DASHBOARD_DATA = {
         "link": "https://www.youtube.com/results?search_query=PUN%20-%20%E0%B9%80%E0%B8%82%E0%B8%B5%E0%B8%A2%E0%B8%A7%20%E0%B9%80%E0%B8%AB%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%87%20%E0%B9%81%E0%B8%94%E0%B8%87%20%28Get%20high%29&gl=TH",
         "source_url": "https://www.youtube.com/results?search_query=PUN%20-%20%E0%B9%80%E0%B8%82%E0%B8%B5%E0%B8%A2%E0%B8%A7%20%E0%B9%80%E0%B8%AB%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%87%20%E0%B9%81%E0%B8%94%E0%B8%87%20%28Get%20high%29&gl=TH",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 7,
@@ -2791,7 +2791,7 @@ window.DASHBOARD_DATA = {
         "link": "https://www.youtube.com/results?search_query=DICEBLUE%20-%20%E0%B8%A3%E0%B8%AD%20SIS%20%28TER%29&gl=TH",
         "source_url": "https://www.youtube.com/results?search_query=DICEBLUE%20-%20%E0%B8%A3%E0%B8%AD%20SIS%20%28TER%29&gl=TH",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 8,
@@ -2805,7 +2805,7 @@ window.DASHBOARD_DATA = {
         "link": "https://www.youtube.com/results?search_query=Mirrr%20-%20%E0%B8%82%E0%B8%B6%E0%B9%89%E0%B8%99%E0%B9%83%E0%B8%88%20%283am%20call%29%20%28feat.%20BLVCKHEART%29&gl=TH",
         "source_url": "https://www.youtube.com/results?search_query=Mirrr%20-%20%E0%B8%82%E0%B8%B6%E0%B9%89%E0%B8%99%E0%B9%83%E0%B8%88%20%283am%20call%29%20%28feat.%20BLVCKHEART%29&gl=TH",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 9,
@@ -2819,7 +2819,7 @@ window.DASHBOARD_DATA = {
         "link": "https://www.youtube.com/results?search_query=%E0%B8%AB%E0%B8%99%E0%B8%B6%E0%B9%88%E0%B8%87%20%E0%B8%9A%E0%B8%B5%E0%B9%80%E0%B8%84%E0%B9%81%E0%B8%9A%E0%B8%99%E0%B8%94%E0%B9%8C%20-%20%E0%B9%80%E0%B8%9E%E0%B8%A3%E0%B8%B2%E0%B8%B0%E0%B8%9E%E0%B8%B5%E0%B9%88%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%88%E0%B8%A3%E0%B8%B4%E0%B8%87&gl=TH",
         "source_url": "https://www.youtube.com/results?search_query=%E0%B8%AB%E0%B8%99%E0%B8%B6%E0%B9%88%E0%B8%87%20%E0%B8%9A%E0%B8%B5%E0%B9%80%E0%B8%84%E0%B9%81%E0%B8%9A%E0%B8%99%E0%B8%94%E0%B9%8C%20-%20%E0%B9%80%E0%B8%9E%E0%B8%A3%E0%B8%B2%E0%B8%B0%E0%B8%9E%E0%B8%B5%E0%B9%88%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%88%E0%B8%A3%E0%B8%B4%E0%B8%87&gl=TH",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 10,
@@ -2833,7 +2833,7 @@ window.DASHBOARD_DATA = {
         "link": "https://www.youtube.com/results?search_query=PURPEECH%20-%20%E0%B8%81%E0%B8%A5%E0%B8%B1%E0%B8%A7%E0%B8%A7%E0%B9%88%E0%B8%B2%E0%B8%89%E0%B8%B1%E0%B8%99%E0%B8%88%E0%B8%B0%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2%E0%B9%83%E0%B8%88%20%28Fear%29&gl=TH",
         "source_url": "https://www.youtube.com/results?search_query=PURPEECH%20-%20%E0%B8%81%E0%B8%A5%E0%B8%B1%E0%B8%A7%E0%B8%A7%E0%B9%88%E0%B8%B2%E0%B8%89%E0%B8%B1%E0%B8%99%E0%B8%88%E0%B8%B0%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2%E0%B9%83%E0%B8%88%20%28Fear%29&gl=TH",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 11,
@@ -2847,7 +2847,7 @@ window.DASHBOARD_DATA = {
         "link": "https://www.youtube.com/results?search_query=BOWKYLION%20-%20%E0%B8%99%E0%B8%B2%E0%B8%AC%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%97%E0%B8%A3%E0%B8%B2%E0%B8%A2%20%28sign%29%20%28feat.%20JOEY%20PHUWASIT%29&gl=TH",
         "source_url": "https://www.youtube.com/results?search_query=BOWKYLION%20-%20%E0%B8%99%E0%B8%B2%E0%B8%AC%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%97%E0%B8%A3%E0%B8%B2%E0%B8%A2%20%28sign%29%20%28feat.%20JOEY%20PHUWASIT%29&gl=TH",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 12,
@@ -2861,7 +2861,7 @@ window.DASHBOARD_DATA = {
         "link": "https://www.youtube.com/results?search_query=Z9%20-%20%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%AD%E0%B8%A2%E0%B8%B2%E0%B8%81%E0%B8%88%E0%B8%B0%E0%B9%80%E0%B8%A5%E0%B8%A7%20%28Not%20Bad%29&gl=TH",
         "source_url": "https://www.youtube.com/results?search_query=Z9%20-%20%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%AD%E0%B8%A2%E0%B8%B2%E0%B8%81%E0%B8%88%E0%B8%B0%E0%B9%80%E0%B8%A5%E0%B8%A7%20%28Not%20Bad%29&gl=TH",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 13,
@@ -2875,7 +2875,7 @@ window.DASHBOARD_DATA = {
         "link": "https://www.youtube.com/results?search_query=%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84%20%E0%B8%A8%E0%B8%B8%E0%B8%A0%E0%B8%81%E0%B8%B2%E0%B8%8D%E0%B8%88%E0%B8%99%E0%B9%8C%20-%20%E0%B8%A1%E0%B8%B2%E0%B9%80%E0%B8%9F%E0%B8%B5%E0%B8%A2%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%99%E0%B8%AD%E0%B8%81&gl=TH",
         "source_url": "https://www.youtube.com/results?search_query=%E0%B8%9A%E0%B8%B8%E0%B9%8A%E0%B8%84%20%E0%B8%A8%E0%B8%B8%E0%B8%A0%E0%B8%81%E0%B8%B2%E0%B8%8D%E0%B8%88%E0%B8%99%E0%B9%8C%20-%20%E0%B8%A1%E0%B8%B2%E0%B9%80%E0%B8%9F%E0%B8%B5%E0%B8%A2%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%99%E0%B8%AD%E0%B8%81&gl=TH",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 14,
@@ -2889,7 +2889,7 @@ window.DASHBOARD_DATA = {
         "link": "https://www.youtube.com/results?search_query=FULL%20-%20%E0%B9%80%E0%B8%81%E0%B9%87%E0%B8%9A%E0%B8%97%E0%B8%A3%E0%B8%87&gl=TH",
         "source_url": "https://www.youtube.com/results?search_query=FULL%20-%20%E0%B9%80%E0%B8%81%E0%B9%87%E0%B8%9A%E0%B8%97%E0%B8%A3%E0%B8%87&gl=TH",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 15,
@@ -2903,7 +2903,7 @@ window.DASHBOARD_DATA = {
         "link": "https://www.youtube.com/results?search_query=BLVCKHEART%20-%20Airdrop&gl=TH",
         "source_url": "https://www.youtube.com/results?search_query=BLVCKHEART%20-%20Airdrop&gl=TH",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 16,
@@ -2917,7 +2917,7 @@ window.DASHBOARD_DATA = {
         "link": "https://www.youtube.com/results?search_query=PROXIE%20-%20%E0%B8%82%E0%B8%B5%E0%B9%89%E0%B9%81%E0%B8%87%20%28Boys%20Don%27t%20Cry%29&gl=TH",
         "source_url": "https://www.youtube.com/results?search_query=PROXIE%20-%20%E0%B8%82%E0%B8%B5%E0%B9%89%E0%B9%81%E0%B8%87%20%28Boys%20Don%27t%20Cry%29&gl=TH",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 17,
@@ -2931,7 +2931,7 @@ window.DASHBOARD_DATA = {
         "link": "https://www.youtube.com/results?search_query=SIENNA%20SPIRO%20-%20The%20End%20Of%20The%20World&gl=MY",
         "source_url": "https://www.youtube.com/results?search_query=SIENNA%20SPIRO%20-%20The%20End%20Of%20The%20World&gl=MY",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 18,
@@ -2945,7 +2945,7 @@ window.DASHBOARD_DATA = {
         "link": "https://www.youtube.com/results?search_query=Hazama%20-%20Sampai%20Mati&gl=MY",
         "source_url": "https://www.youtube.com/results?search_query=Hazama%20-%20Sampai%20Mati&gl=MY",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 19,
@@ -2959,7 +2959,7 @@ window.DASHBOARD_DATA = {
         "link": "https://www.youtube.com/results?search_query=SIENNA%20SPIRO%20-%20Great%20Expectation&gl=MY",
         "source_url": "https://www.youtube.com/results?search_query=SIENNA%20SPIRO%20-%20Great%20Expectation&gl=MY",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 20,
@@ -2973,63 +2973,63 @@ window.DASHBOARD_DATA = {
         "link": "https://www.youtube.com/results?search_query=Al-Ghazali%20-%20Amnesia&gl=MY",
         "source_url": "https://www.youtube.com/results?search_query=Al-Ghazali%20-%20Amnesia&gl=MY",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 21,
-        "title": "eńau - Sesi Potret (w/ Ari Lesmana)",
-        "content": "eńau - Sesi Potret (w/ Ari Lesmana)",
-        "heat": "🔥 🇲🇾 马来流行热榜 #5",
-        "tshirt_opportunity": "提取「eńau - Sesi Potret (」音乐情绪/歌词字样做原创复古潮流印花（严禁印真人肖像）",
-        "opportunity": "提取「eńau - Sesi Potret (」音乐情绪/歌词字样做原创复古潮流印花（严禁印真人肖像）",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来流行热榜 今日实盘榜 #5] 《eńau - Sesi Potret (w/ Ari Lesmana)》正在当地高频播放，适合提取歌词排版、音符几何元素二创。",
-        "link": "https://www.youtube.com/results?search_query=e%C5%84au%20-%20Sesi%20Potret%20%28w/%20Ari%20Lesmana%29&gl=MY",
-        "source_url": "https://www.youtube.com/results?search_query=e%C5%84au%20-%20Sesi%20Potret%20%28w/%20Ari%20Lesmana%29&gl=MY",
-        "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 22,
-        "title": "Gloria Jessica - Terbelah Jadi Dua (w/ Ade Govinda)",
-        "content": "Gloria Jessica - Terbelah Jadi Dua (w/ Ade Govinda)",
-        "heat": "🔥 🇲🇾 马来流行热榜 #6",
-        "tshirt_opportunity": "提取「Gloria Jessica - Ter」音乐情绪/歌词字样做原创复古潮流印花（严禁印真人肖像）",
-        "opportunity": "提取「Gloria Jessica - Ter」音乐情绪/歌词字样做原创复古潮流印花（严禁印真人肖像）",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来流行热榜 今日实盘榜 #6] 《Gloria Jessica - Terbelah Jadi Dua (w/ Ade Govinda)》正在当地高频播放，适合提取歌词排版、音符几何元素二创。",
-        "link": "https://www.youtube.com/results?search_query=Gloria%20Jessica%20-%20Terbelah%20Jadi%20Dua%20%28w/%20Ade%20Govinda%29&gl=MY",
-        "source_url": "https://www.youtube.com/results?search_query=Gloria%20Jessica%20-%20Terbelah%20Jadi%20Dua%20%28w/%20Ade%20Govinda%29&gl=MY",
-        "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 23,
-        "title": "Raim Laode - Iqro'",
-        "content": "Raim Laode - Iqro'",
-        "heat": "🔥 🇲🇾 马来流行热榜 #7",
-        "tshirt_opportunity": "提取「Raim Laode - Iqro'」音乐情绪/歌词字样做原创复古潮流印花（严禁印真人肖像）",
-        "opportunity": "提取「Raim Laode - Iqro'」音乐情绪/歌词字样做原创复古潮流印花（严禁印真人肖像）",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来流行热榜 今日实盘榜 #7] 《Raim Laode - Iqro'》正在当地高频播放，适合提取歌词排版、音符几何元素二创。",
-        "link": "https://www.youtube.com/results?search_query=Raim%20Laode%20-%20Iqro%27&gl=MY",
-        "source_url": "https://www.youtube.com/results?search_query=Raim%20Laode%20-%20Iqro%27&gl=MY",
-        "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 24,
         "title": "Faouzia - UNETHICAL",
         "content": "Faouzia - UNETHICAL",
-        "heat": "🔥 🇲🇾 马来流行热榜 #8",
+        "heat": "🔥 🇲🇾 马来流行热榜 #5",
         "tshirt_opportunity": "提取「Faouzia - UNETHICAL」音乐情绪/歌词字样做原创复古潮流印花（严禁印真人肖像）",
         "opportunity": "提取「Faouzia - UNETHICAL」音乐情绪/歌词字样做原创复古潮流印花（严禁印真人肖像）",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来流行热榜 今日实盘榜 #8] 《Faouzia - UNETHICAL》正在当地高频播放，适合提取歌词排版、音符几何元素二创。",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来流行热榜 今日实盘榜 #5] 《Faouzia - UNETHICAL》正在当地高频播放，适合提取歌词排版、音符几何元素二创。",
         "link": "https://www.youtube.com/results?search_query=Faouzia%20-%20UNETHICAL&gl=MY",
         "source_url": "https://www.youtube.com/results?search_query=Faouzia%20-%20UNETHICAL&gl=MY",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 22,
+        "title": "eńau - Sesi Potret (w/ Ari Lesmana)",
+        "content": "eńau - Sesi Potret (w/ Ari Lesmana)",
+        "heat": "🔥 🇲🇾 马来流行热榜 #6",
+        "tshirt_opportunity": "提取「eńau - Sesi Potret (」音乐情绪/歌词字样做原创复古潮流印花（严禁印真人肖像）",
+        "opportunity": "提取「eńau - Sesi Potret (」音乐情绪/歌词字样做原创复古潮流印花（严禁印真人肖像）",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来流行热榜 今日实盘榜 #6] 《eńau - Sesi Potret (w/ Ari Lesmana)》正在当地高频播放，适合提取歌词排版、音符几何元素二创。",
+        "link": "https://www.youtube.com/results?search_query=e%C5%84au%20-%20Sesi%20Potret%20%28w/%20Ari%20Lesmana%29&gl=MY",
+        "source_url": "https://www.youtube.com/results?search_query=e%C5%84au%20-%20Sesi%20Potret%20%28w/%20Ari%20Lesmana%29&gl=MY",
+        "ai_verified": true,
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 23,
+        "title": "Gloria Jessica - Terbelah Jadi Dua (w/ Ade Govinda)",
+        "content": "Gloria Jessica - Terbelah Jadi Dua (w/ Ade Govinda)",
+        "heat": "🔥 🇲🇾 马来流行热榜 #7",
+        "tshirt_opportunity": "提取「Gloria Jessica - Ter」音乐情绪/歌词字样做原创复古潮流印花（严禁印真人肖像）",
+        "opportunity": "提取「Gloria Jessica - Ter」音乐情绪/歌词字样做原创复古潮流印花（严禁印真人肖像）",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来流行热榜 今日实盘榜 #7] 《Gloria Jessica - Terbelah Jadi Dua (w/ Ade Govinda)》正在当地高频播放，适合提取歌词排版、音符几何元素二创。",
+        "link": "https://www.youtube.com/results?search_query=Gloria%20Jessica%20-%20Terbelah%20Jadi%20Dua%20%28w/%20Ade%20Govinda%29&gl=MY",
+        "source_url": "https://www.youtube.com/results?search_query=Gloria%20Jessica%20-%20Terbelah%20Jadi%20Dua%20%28w/%20Ade%20Govinda%29&gl=MY",
+        "ai_verified": true,
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 24,
+        "title": "Raim Laode - Iqro'",
+        "content": "Raim Laode - Iqro'",
+        "heat": "🔥 🇲🇾 马来流行热榜 #8",
+        "tshirt_opportunity": "提取「Raim Laode - Iqro'」音乐情绪/歌词字样做原创复古潮流印花（严禁印真人肖像）",
+        "opportunity": "提取「Raim Laode - Iqro'」音乐情绪/歌词字样做原创复古潮流印花（严禁印真人肖像）",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来流行热榜 今日实盘榜 #8] 《Raim Laode - Iqro'》正在当地高频播放，适合提取歌词排版、音符几何元素二创。",
+        "link": "https://www.youtube.com/results?search_query=Raim%20Laode%20-%20Iqro%27&gl=MY",
+        "source_url": "https://www.youtube.com/results?search_query=Raim%20Laode%20-%20Iqro%27&gl=MY",
+        "ai_verified": true,
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 25,
@@ -3043,21 +3043,21 @@ window.DASHBOARD_DATA = {
         "link": "https://www.youtube.com/results?search_query=Tulus%20-%20Teh%20Hijau&gl=MY",
         "source_url": "https://www.youtube.com/results?search_query=Tulus%20-%20Teh%20Hijau&gl=MY",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 26,
-        "title": "Katy Perry - The One That Got Away",
-        "content": "Katy Perry - The One That Got Away",
+        "title": "Olivia Rodrigo - the cure",
+        "content": "Olivia Rodrigo - the cure",
         "heat": "🔥 🇲🇾 马来流行热榜 #10",
-        "tshirt_opportunity": "提取「Katy Perry - The One」音乐情绪/歌词字样做原创复古潮流印花（严禁印真人肖像）",
-        "opportunity": "提取「Katy Perry - The One」音乐情绪/歌词字样做原创复古潮流印花（严禁印真人肖像）",
+        "tshirt_opportunity": "提取「Olivia Rodrigo - the」音乐情绪/歌词字样做原创复古潮流印花（严禁印真人肖像）",
+        "opportunity": "提取「Olivia Rodrigo - the」音乐情绪/歌词字样做原创复古潮流印花（严禁印真人肖像）",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来流行热榜 今日实盘榜 #10] 《Katy Perry - The One That Got Away》正在当地高频播放，适合提取歌词排版、音符几何元素二创。",
-        "link": "https://www.youtube.com/results?search_query=Katy%20Perry%20-%20The%20One%20That%20Got%20Away&gl=MY",
-        "source_url": "https://www.youtube.com/results?search_query=Katy%20Perry%20-%20The%20One%20That%20Got%20Away&gl=MY",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来流行热榜 今日实盘榜 #10] 《Olivia Rodrigo - the cure》正在当地高频播放，适合提取歌词排版、音符几何元素二创。",
+        "link": "https://www.youtube.com/results?search_query=Olivia%20Rodrigo%20-%20the%20cure&gl=MY",
+        "source_url": "https://www.youtube.com/results?search_query=Olivia%20Rodrigo%20-%20the%20cure&gl=MY",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       }
     ],
     "Netflix": [
@@ -3073,35 +3073,35 @@ window.DASHBOARD_DATA = {
         "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOc2hlZE0wQ1lvS2FLSi00Ty1XVzdnX1ppSkM1WGhiS0lRSENTRVJDTXFJR3dxZFRvNDBHQkI0TksyMXZyMWc3SUNjaGM2TkdJS2txWWhOOTI0bENQNHQ4OXh4aDRvc3pzR1ctN3Ryb0Q3Z2J2UlBZOEFlSWNna19PTy15aDJ6RTFiOGs4YW04S25nUW5FMlpaV2lQMU5HV29iVTE1Tl9DNHh3ZkFNanZj?oc=5",
         "ai_verified": true,
         "opportunity": "结合热播影视配色/复古剧集字体设计致敬款（严禁角色肖像与官方Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 2,
-        "title": "‘Khadam’ makes a killing: How the Malaysian horror hit conquered Netflix charts and swept FFM35 - Malay Mail",
-        "content": "‘Khadam’ makes a killing: How the Malaysian horror hit conquered Netflix charts and swept FFM35 - Malay Mail",
-        "heat": "🎬 泰马流媒体今日动态",
-        "tshirt_opportunity": "结合热播影视配色/复古剧集字体设计致敬款（严禁角色肖像与官方Logo）",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[泰马流媒体今日热议 #2] ‘Khadam’ makes a killing: How the Malaysian horror hit conquered Netflix。",
-        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdF9BRmlDWTBzRnloQjhycTFpNGVPT3E4RlAtX1NqOWM0bzdYd3F6YjlNQlFhZjBPNDVNOTNFeWV5Q2xLQmZUMkdsWFN2bXNGOG1NaE9XcC1QLS1tdVBtTnBFTktsSjkzRHBxRzFnMXI3NFdmTHVBVUs5QmQzNmltVXdIZm5BNGJ6NS05dlJjbm9CUXBrSF9sUDRtN0VucmlvQ0pGTEdrQ0xhLU8tRjBaZ19ZRElLYXVvOXNNMlc5ODFMNlRQeGxkdjFkT1dHUzJLM20wWHVXUWJ4Q2pFdEdTbjVFTdIB6AFBVV95cUxNOVBFY1UzRlJiRlo2cXViSzdGRXRybTEtNEhPX3dsaVVISnFpWGZxbDVzRndzRzVZMVA2c20xYzd4QXJ0d3FKWldOQXJNUGlEWXBZbnhJQ2VjcDRJVy1Ucjh5UU1tOWd6YU9EQzhvNkIwdmp0cXBpRTdxZlRrc1NOZjdWYk9KUHJIQW1OOEs3MDFGR1JqcE9iUmI1LVNnZ0gzSTlPb2gxQVlsVXdQZVZlcDhqQTlYUEVucl9GRTU1LWlxaXNEdDFmRjlNTHBia2hXbHVTc3JTSFNWSGxjcmZ3eDQ4MEhQTTg1?oc=5",
-        "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdF9BRmlDWTBzRnloQjhycTFpNGVPT3E4RlAtX1NqOWM0bzdYd3F6YjlNQlFhZjBPNDVNOTNFeWV5Q2xLQmZUMkdsWFN2bXNGOG1NaE9XcC1QLS1tdVBtTnBFTktsSjkzRHBxRzFnMXI3NFdmTHVBVUs5QmQzNmltVXdIZm5BNGJ6NS05dlJjbm9CUXBrSF9sUDRtN0VucmlvQ0pGTEdrQ0xhLU8tRjBaZ19ZRElLYXVvOXNNMlc5ODFMNlRQeGxkdjFkT1dHUzJLM20wWHVXUWJ4Q2pFdEdTbjVFTdIB6AFBVV95cUxNOVBFY1UzRlJiRlo2cXViSzdGRXRybTEtNEhPX3dsaVVISnFpWGZxbDVzRndzRzVZMVA2c20xYzd4QXJ0d3FKWldOQXJNUGlEWXBZbnhJQ2VjcDRJVy1Ucjh5UU1tOWd6YU9EQzhvNkIwdmp0cXBpRTdxZlRrc1NOZjdWYk9KUHJIQW1OOEs3MDFGR1JqcE9iUmI1LVNnZ0gzSTlPb2gxQVlsVXdQZVZlcDhqQTlYUEVucl9GRTU1LWlxaXNEdDFmRjlNTHBia2hXbHVTc3JTSFNWSGxjcmZ3eDQ4MEhQTTg1?oc=5",
-        "ai_verified": true,
-        "opportunity": "结合热播影视配色/复古剧集字体设计致敬款（严禁角色肖像与官方Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 3,
         "title": "Malay Mail’s Top 10 picks: ‘Chelot’ keeps box office crown, ‘Kudrat 1968’ shoots to Netflix No. 1 - Yahoo",
         "content": "Malay Mail’s Top 10 picks: ‘Chelot’ keeps box office crown, ‘Kudrat 1968’ shoots to Netflix No. 1 - Yahoo",
         "heat": "🎬 泰马流媒体今日动态",
         "tshirt_opportunity": "结合热播影视配色/复古剧集字体设计致敬款（严禁角色肖像与官方Logo）",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[泰马流媒体今日热议 #3] Malay Mail’s Top 10 picks: ‘Chelot’ keeps box office crown, ‘Kudrat 1968。",
+        "ai_summary": "🤖 AI实时解读：[泰马流媒体今日热议 #2] Malay Mail’s Top 10 picks: ‘Chelot’ keeps box office crown, ‘Kudrat 1968。",
         "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5sUUpEd0ZqNVhaNDV6T2kzeV9KeHlwbHFGZ2RxR1ZCWF9fdFYyZkFtdEc4TUNYVVdDOXVXbU1aSG8yNFdHZjJzQndWMFdFREpjMFBRLUtveU9xVUUwU1JxeE1jVURwS1F0dVk1LXJiMUUyakZCM2tzU3ln?oc=5",
         "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5sUUpEd0ZqNVhaNDV6T2kzeV9KeHlwbHFGZ2RxR1ZCWF9fdFYyZkFtdEc4TUNYVVdDOXVXbU1aSG8yNFdHZjJzQndWMFdFREpjMFBRLUtveU9xVUUwU1JxeE1jVURwS1F0dVk1LXJiMUUyakZCM2tzU3ln?oc=5",
         "ai_verified": true,
         "opportunity": "结合热播影视配色/复古剧集字体设计致敬款（严禁角色肖像与官方Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 3,
+        "title": "‘Khadam’ makes a killing: How the Malaysian horror hit conquered Netflix charts and swept FFM35 - Malay Mail",
+        "content": "‘Khadam’ makes a killing: How the Malaysian horror hit conquered Netflix charts and swept FFM35 - Malay Mail",
+        "heat": "🎬 泰马流媒体今日动态",
+        "tshirt_opportunity": "结合热播影视配色/复古剧集字体设计致敬款（严禁角色肖像与官方Logo）",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[泰马流媒体今日热议 #3] ‘Khadam’ makes a killing: How the Malaysian horror hit conquered Netflix。",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdF9BRmlDWTBzRnloQjhycTFpNGVPT3E4RlAtX1NqOWM0bzdYd3F6YjlNQlFhZjBPNDVNOTNFeWV5Q2xLQmZUMkdsWFN2bXNGOG1NaE9XcC1QLS1tdVBtTnBFTktsSjkzRHBxRzFnMXI3NFdmTHVBVUs5QmQzNmltVXdIZm5BNGJ6NS05dlJjbm9CUXBrSF9sUDRtN0VucmlvQ0pGTEdrQ0xhLU8tRjBaZ19ZRElLYXVvOXNNMlc5ODFMNlRQeGxkdjFkT1dHUzJLM20wWHVXUWJ4Q2pFdEdTbjVFTdIB6AFBVV95cUxNOVBFY1UzRlJiRlo2cXViSzdGRXRybTEtNEhPX3dsaVVISnFpWGZxbDVzRndzRzVZMVA2c20xYzd4QXJ0d3FKWldOQXJNUGlEWXBZbnhJQ2VjcDRJVy1Ucjh5UU1tOWd6YU9EQzhvNkIwdmp0cXBpRTdxZlRrc1NOZjdWYk9KUHJIQW1OOEs3MDFGR1JqcE9iUmI1LVNnZ0gzSTlPb2gxQVlsVXdQZVZlcDhqQTlYUEVucl9GRTU1LWlxaXNEdDFmRjlNTHBia2hXbHVTc3JTSFNWSGxjcmZ3eDQ4MEhQTTg1?oc=5",
+        "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdF9BRmlDWTBzRnloQjhycTFpNGVPT3E4RlAtX1NqOWM0bzdYd3F6YjlNQlFhZjBPNDVNOTNFeWV5Q2xLQmZUMkdsWFN2bXNGOG1NaE9XcC1QLS1tdVBtTnBFTktsSjkzRHBxRzFnMXI3NFdmTHVBVUs5QmQzNmltVXdIZm5BNGJ6NS05dlJjbm9CUXBrSF9sUDRtN0VucmlvQ0pGTEdrQ0xhLU8tRjBaZ19ZRElLYXVvOXNNMlc5ODFMNlRQeGxkdjFkT1dHUzJLM20wWHVXUWJ4Q2pFdEdTbjVFTdIB6AFBVV95cUxNOVBFY1UzRlJiRlo2cXViSzdGRXRybTEtNEhPX3dsaVVISnFpWGZxbDVzRndzRzVZMVA2c20xYzd4QXJ0d3FKWldOQXJNUGlEWXBZbnhJQ2VjcDRJVy1Ucjh5UU1tOWd6YU9EQzhvNkIwdmp0cXBpRTdxZlRrc1NOZjdWYk9KUHJIQW1OOEs3MDFGR1JqcE9iUmI1LVNnZ0gzSTlPb2gxQVlsVXdQZVZlcDhqQTlYUEVucl9GRTU1LWlxaXNEdDFmRjlNTHBia2hXbHVTc3JTSFNWSGxjcmZ3eDQ4MEhQTTg1?oc=5",
+        "ai_verified": true,
+        "opportunity": "结合热播影视配色/复古剧集字体设计致敬款（严禁角色肖像与官方Logo）",
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 4,
@@ -3115,63 +3115,63 @@ window.DASHBOARD_DATA = {
         "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUEZDMS1PODh4dWxLU0pwOFFkandpaXVWTXpVSzdqYTR6TU1VaElYN0ZpQ2o4RXRmUFd0SWZjWmNWNTAyQjFEUTRWWmpPOU4tVGdibXhVcmt3NzU2UFpBT2RMRTM5dFNfMk51OVZTbFAtMmtkbUhuU3pfRk83bC1wVDVn?oc=5",
         "ai_verified": true,
         "opportunity": "结合热播影视配色/复古剧集字体设计致敬款（严禁角色肖像与官方Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 5,
-        "title": "The 56 Best Movies on Netflix Right Now (December 2026) - TVGuide.com",
-        "content": "The 56 Best Movies on Netflix Right Now (December 2026) - TVGuide.com",
-        "heat": "🎬 泰马流媒体今日动态",
-        "tshirt_opportunity": "结合热播影视配色/复古剧集字体设计致敬款（严禁角色肖像与官方Logo）",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[泰马流媒体今日热议 #5] The 56 Best Movies on Netflix Right Now (December 2026) - TVGuide.com。",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZekV3amRRM1hZWm5xZXF5TWhuSWJ2US1lT0ZobHBPWHlHZnplaHBXa1BVSU9nREwwOFdYTG5OZHlYT2d5eUlrTG5NSVhYcmJqOUl2Qld2OXM3N0h6WWVmVzJR?oc=5",
-        "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZekV3amRRM1hZWm5xZXF5TWhuSWJ2US1lT0ZobHBPWHlHZnplaHBXa1BVSU9nREwwOFdYTG5OZHlYT2d5eUlrTG5NSVhYcmJqOUl2Qld2OXM3N0h6WWVmVzJR?oc=5",
-        "ai_verified": true,
-        "opportunity": "结合热播影视配色/复古剧集字体设计致敬款（严禁角色肖像与官方Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 6,
         "title": "Netflix's new Thai courtroom drama ‘The Evil Lawyer’ hits top 10 in 34 countries - Time Out Worldwide",
         "content": "Netflix's new Thai courtroom drama ‘The Evil Lawyer’ hits top 10 in 34 countries - Time Out Worldwide",
         "heat": "🎬 泰马流媒体今日动态",
         "tshirt_opportunity": "结合热播影视配色/复古剧集字体设计致敬款（严禁角色肖像与官方Logo）",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[泰马流媒体今日热议 #6] Netflix's new Thai courtroom drama ‘The Evil Lawyer’ hits top 10 in 34 c。",
+        "ai_summary": "🤖 AI实时解读：[泰马流媒体今日热议 #5] Netflix's new Thai courtroom drama ‘The Evil Lawyer’ hits top 10 in 34 c。",
         "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPajF6UkRnMV9TR1lGNTdrQ2NXZTBiWVpXVXBscVdkdHdmdEwxWFBSTnl4WW5QekI4R3hQTl9LcmR1c2lIZ19zX1VDdHJvYWNLenEyNGpodE9EZmZWeFgwbUZlS2NQQWpfNEY4S2hBejZJRU9DWjZUQU5sbUNJSk0ydkhSRDNrblg1dFE?oc=5",
         "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPajF6UkRnMV9TR1lGNTdrQ2NXZTBiWVpXVXBscVdkdHdmdEwxWFBSTnl4WW5QekI4R3hQTl9LcmR1c2lIZ19zX1VDdHJvYWNLenEyNGpodE9EZmZWeFgwbUZlS2NQQWpfNEY4S2hBejZJRU9DWjZUQU5sbUNJSk0ydkhSRDNrblg1dFE?oc=5",
         "ai_verified": true,
         "opportunity": "结合热播影视配色/复古剧集字体设计致敬款（严禁角色肖像与官方Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
-        "rank": 7,
+        "rank": 6,
         "title": "10 Best Horror Movies on Netflix You Should Watch - TechBarrista",
         "content": "10 Best Horror Movies on Netflix You Should Watch - TechBarrista",
         "heat": "🎬 泰马流媒体今日动态",
         "tshirt_opportunity": "结合热播影视配色/复古剧集字体设计致敬款（严禁角色肖像与官方Logo）",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[泰马流媒体今日热议 #7] 10 Best Horror Movies on Netflix You Should Watch - TechBarrista。",
+        "ai_summary": "🤖 AI实时解读：[泰马流媒体今日热议 #6] 10 Best Horror Movies on Netflix You Should Watch - TechBarrista。",
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fdVlodF93eW5hNW9PVUZXcEJqRFNCYzJDVEdCTEp3cGpZUDVhcjl6eUpRRV9iQk9DM1hhTTZZWUE2cE5ZYm1xNHUzVkhFOWNZOVNsMmFNT3JiS0NrdmNBRThsYkx6SjJJVGxr?oc=5",
         "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fdVlodF93eW5hNW9PVUZXcEJqRFNCYzJDVEdCTEp3cGpZUDVhcjl6eUpRRV9iQk9DM1hhTTZZWUE2cE5ZYm1xNHUzVkhFOWNZOVNsMmFNT3JiS0NrdmNBRThsYkx6SjJJVGxr?oc=5",
         "ai_verified": true,
         "opportunity": "结合热播影视配色/复古剧集字体设计致敬款（严禁角色肖像与官方Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
-        "rank": 8,
+        "rank": 7,
         "title": "Empress of Flames put THB 240m into Thailand's economy, Netflix says - PPC Land",
         "content": "Empress of Flames put THB 240m into Thailand's economy, Netflix says - PPC Land",
         "heat": "🎬 泰马流媒体今日动态",
         "tshirt_opportunity": "结合热播影视配色/复古剧集字体设计致敬款（严禁角色肖像与官方Logo）",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[泰马流媒体今日热议 #8] Empress of Flames put THB 240m into Thailand's economy, Netflix says - P。",
+        "ai_summary": "🤖 AI实时解读：[泰马流媒体今日热议 #7] Empress of Flames put THB 240m into Thailand's economy, Netflix says - P。",
         "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNnNCbm02OTdaMmZMMTJFYWNXZVBhSUhlSzN3RTI1YkFuempJcUx2M05TS2dKYVI0WHVoZ3FuYlBLUTB0bFNJbzd1ZDBjNGtscXVQUFpPRGtPX202d1FBVUc3Q2hvMTBhR0IwanlPemlfdjI0TXdXLXRNSmVlZVdGU205QktYanNMUndXTQ?oc=5",
         "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNnNCbm02OTdaMmZMMTJFYWNXZVBhSUhlSzN3RTI1YkFuempJcUx2M05TS2dKYVI0WHVoZ3FuYlBLUTB0bFNJbzd1ZDBjNGtscXVQUFpPRGtPX202d1FBVUc3Q2hvMTBhR0IwanlPemlfdjI0TXdXLXRNSmVlZVdGU205QktYanNMUndXTQ?oc=5",
         "ai_verified": true,
         "opportunity": "结合热播影视配色/复古剧集字体设计致敬款（严禁角色肖像与官方Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 8,
+        "title": "The 56 Best Movies on Netflix Right Now (December 2026) - TVGuide.com",
+        "content": "The 56 Best Movies on Netflix Right Now (December 2026) - TVGuide.com",
+        "heat": "🎬 泰马流媒体今日动态",
+        "tshirt_opportunity": "结合热播影视配色/复古剧集字体设计致敬款（严禁角色肖像与官方Logo）",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[泰马流媒体今日热议 #8] The 56 Best Movies on Netflix Right Now (December 2026) - TVGuide.com。",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZekV3amRRM1hZWm5xZXF5TWhuSWJ2US1lT0ZobHBPWHlHZnplaHBXa1BVSU9nREwwOFdYTG5OZHlYT2d5eUlrTG5NSVhYcmJqOUl2Qld2OXM3N0h6WWVmVzJR?oc=5",
+        "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZekV3amRRM1hZWm5xZXF5TWhuSWJ2US1lT0ZobHBPWHlHZnplaHBXa1BVSU9nREwwOFdYTG5OZHlYT2d5eUlrTG5NSVhYcmJqOUl2Qld2OXM3N0h6WWVmVzJR?oc=5",
+        "ai_verified": true,
+        "opportunity": "结合热播影视配色/复古剧集字体设计致敬款（严禁角色肖像与官方Logo）",
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 9,
@@ -3185,7 +3185,7 @@ window.DASHBOARD_DATA = {
         "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5wYlpURkY1NnhsaFA1VGQ3VERnZXptZHR0ZHlaVXRvUUlGN3dlWlM1alRhZUN4c3VhWkFVb2FnckQ2WGQtc1RKOU53dVFTWEI3b3hEVXFzUUFtUFdOeW9uSXlPX2t1dHVuQU0yWHNTSHVKUTlXeGoydmx3?oc=5",
         "ai_verified": true,
         "opportunity": "结合热播影视配色/复古剧集字体设计致敬款（严禁角色肖像与官方Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 10,
@@ -3199,7 +3199,7 @@ window.DASHBOARD_DATA = {
         "source_url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPVFVWZ3QtMXBtSy1WQVM0SkdUOU94UXVOQ1dRYUlFVGl2VUhxaGk5ZTBwX2RYeTRLM2t3SG1PSThGRUZ3c08wb1dTeTJVWm5MS2F4ZUY3Z2xuMWh3QXRzYlRkcWZQNGdBTE1UVUg3amVaMTBCTlRhR2owRjNoX25RVkxCYWpCV3ZZR0xEWldKalFuc2xteERsY2xCelVtSEhjZzNsR19vNy1JdUNxUGlGZFRCOFFMS29PalFJcncwVnhUNmx0dDBMdjlJTERrRExBNm1yVWVmTTlCNVpoRTZLWkpTNVZIWWdqenVsZl9nLWt0ZXJLWS1icDJFVE00c3ZuVnRIQW5pbUU5Q09xMDhv0gGUAkFVX3lxTE9UX1plNkl2NE5WOHVWTU1icGc1Und4TXJNQVNsQnlDVUE3elk2cnprSWdMdVNtYmM1bWR1WndTYmVnT3dxbVRSOVlJRzFfVVA3bk9jNmdRQTlSRmNmY0JvUEtBd0h0NExGRGw5U3hGQmZhNnJNcVpFZ2Q3S3BaVVU4R1lQSmJHSFFrV1h6UUp1MTRLSGRILWM3a0g0M1VVSEhSWUxMd002aktJM1BvanFud1MzZGFJNGllU1JXMXV1b0VzQTBpd2RoOFM4cGVydGU3VGF4YUtfSnJNT2NQVzRhaGlBSk9RbWJ1cXFINm1pM0dzZ1NhdWRnOFFac21mZDBrakRvMFU5LWpFVk1feXo2ZWU3ag?oc=5",
         "ai_verified": true,
         "opportunity": "结合热播影视配色/复古剧集字体设计致敬款（严禁角色肖像与官方Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 11,
@@ -3213,7 +3213,7 @@ window.DASHBOARD_DATA = {
         "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1yWGplSFVvMVVKYWh0YnNaVmE5akpSX2pXVUc3cE4zT3B1dzlfRHBQbzJneEYyZEJXQnBSX2ZqT3hobF8xeDJXWEN6ckdLd2lxNjZIUjdjYjRITm5VeUYtMkNJTVI0WVo5VUE?oc=5",
         "ai_verified": true,
         "opportunity": "结合热播影视配色/复古剧集字体设计致敬款（严禁角色肖像与官方Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 12,
@@ -3227,7 +3227,7 @@ window.DASHBOARD_DATA = {
         "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa3Z2Ung3Z3ItN2I0QmpjMHIyNTk3M0d6MEdrZmlZSWs2eVBGand6NEdTcDZuanNmdXBWMmxqQUZtclFpcU56LWpaRld1WWF4amhPUTgyZ3BWaDZ6bnZhSklNNzQ5b3ZRX2JSUGZ4ZzBrM1ZwcVRUX2Ytd0RtZE5qc2VMc2dERkVfX21tVVRqb3ZqUHFvQ0JxWktvUkNFOTh2SW1UcC1xVXBRaUdDYzZNczlEUVFQQQ?oc=5",
         "ai_verified": true,
         "opportunity": "结合热播影视配色/复古剧集字体设计致敬款（严禁角色肖像与官方Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 13,
@@ -3241,91 +3241,91 @@ window.DASHBOARD_DATA = {
         "source_url": "https://itunes.apple.com/th/movie/dune-part-two/id1725365997?uo=2",
         "ai_verified": true,
         "opportunity": "提取「Dune: Part Two」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 14,
-        "title": "[🇹🇭 泰国站] The Odyssey (2026)",
-        "content": "[🇹🇭 泰国站] The Odyssey (2026)",
-        "heat": "🎞️ 🇹🇭 泰国站 今日影视 #2",
-        "tshirt_opportunity": "提取「The Odyssey (2026)」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #2] 「The Odyssey (2026)」（Action & Adventure），发行/更新 2026-07-17。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-        "link": "https://itunes.apple.com/th/movie/the-odyssey-2026/id6822007631?uo=2",
-        "source_url": "https://itunes.apple.com/th/movie/the-odyssey-2026/id6822007631?uo=2",
-        "ai_verified": true,
-        "opportunity": "提取「The Odyssey (2026)」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 15,
         "title": "[🇹🇭 泰国站] Skyfall",
         "content": "[🇹🇭 泰国站] Skyfall",
-        "heat": "🎞️ 🇹🇭 泰国站 今日影视 #3",
+        "heat": "🎞️ 🇹🇭 泰国站 今日影视 #2",
         "tshirt_opportunity": "提取「Skyfall」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #3] 「Skyfall」（Action & Adventure），发行/更新 2012-10-23。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #2] 「Skyfall」（Action & Adventure），发行/更新 2012-10-23。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
         "link": "https://itunes.apple.com/th/movie/skyfall/id598856950?uo=2",
         "source_url": "https://itunes.apple.com/th/movie/skyfall/id598856950?uo=2",
         "ai_verified": true,
         "opportunity": "提取「Skyfall」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
-        "rank": 16,
+        "rank": 15,
         "title": "[🇹🇭 泰国站] The Shawshank Redemption",
         "content": "[🇹🇭 泰国站] The Shawshank Redemption",
-        "heat": "🎞️ 🇹🇭 泰国站 今日影视 #4",
+        "heat": "🎞️ 🇹🇭 泰国站 今日影视 #3",
         "tshirt_opportunity": "提取「The Shawshank Rede」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #4] 「The Shawshank Redemption」（Drama），发行/更新 1994-09-23。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #3] 「The Shawshank Redemption」（Drama），发行/更新 1994-09-23。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
         "link": "https://itunes.apple.com/th/movie/the-shawshank-redemption/id282875479?uo=2",
         "source_url": "https://itunes.apple.com/th/movie/the-shawshank-redemption/id282875479?uo=2",
         "ai_verified": true,
         "opportunity": "提取「The Shawshank Rede」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 16,
+        "title": "[🇹🇭 泰国站] The Odyssey (2026)",
+        "content": "[🇹🇭 泰国站] The Odyssey (2026)",
+        "heat": "🎞️ 🇹🇭 泰国站 今日影视 #4",
+        "tshirt_opportunity": "提取「The Odyssey (2026)」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #4] 「The Odyssey (2026)」（Action & Adventure），发行/更新 2026-07-17。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+        "link": "https://itunes.apple.com/th/movie/the-odyssey-2026/id6822007631?uo=2",
+        "source_url": "https://itunes.apple.com/th/movie/the-odyssey-2026/id6822007631?uo=2",
+        "ai_verified": true,
+        "opportunity": "提取「The Odyssey (2026)」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 17,
-        "title": "[🇹🇭 泰国站] Challengers",
-        "content": "[🇹🇭 泰国站] Challengers",
-        "heat": "🎞️ 🇹🇭 泰国站 今日影视 #5",
-        "tshirt_opportunity": "提取「Challengers」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #5] 「Challengers」（Drama），发行/更新 2024-06-20。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-        "link": "https://itunes.apple.com/th/movie/challengers/id1738954838?uo=2",
-        "source_url": "https://itunes.apple.com/th/movie/challengers/id1738954838?uo=2",
-        "ai_verified": true,
-        "opportunity": "提取「Challengers」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 18,
-        "title": "[🇹🇭 泰国站] The Green Mile",
-        "content": "[🇹🇭 泰国站] The Green Mile",
-        "heat": "🎞️ 🇹🇭 泰国站 今日影视 #6",
-        "tshirt_opportunity": "提取「The Green Mile」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #6] 「The Green Mile」（Drama），发行/更新 1999-12-10。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-        "link": "https://itunes.apple.com/th/movie/the-green-mile/id1598232840?uo=2",
-        "source_url": "https://itunes.apple.com/th/movie/the-green-mile/id1598232840?uo=2",
-        "ai_verified": true,
-        "opportunity": "提取「The Green Mile」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 19,
         "title": "[🇹🇭 泰国站] Unforgiven",
         "content": "[🇹🇭 泰国站] Unforgiven",
-        "heat": "🎞️ 🇹🇭 泰国站 今日影视 #7",
+        "heat": "🎞️ 🇹🇭 泰国站 今日影视 #5",
         "tshirt_opportunity": "提取「Unforgiven」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #7] 「Unforgiven」（Western），发行/更新 1993-04-24。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #5] 「Unforgiven」（Western），发行/更新 1993-04-24。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
         "link": "https://itunes.apple.com/th/movie/unforgiven/id516227533?uo=2",
         "source_url": "https://itunes.apple.com/th/movie/unforgiven/id516227533?uo=2",
         "ai_verified": true,
         "opportunity": "提取「Unforgiven」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 18,
+        "title": "[🇹🇭 泰国站] Challengers",
+        "content": "[🇹🇭 泰国站] Challengers",
+        "heat": "🎞️ 🇹🇭 泰国站 今日影视 #6",
+        "tshirt_opportunity": "提取「Challengers」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #6] 「Challengers」（Drama），发行/更新 2024-06-20。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+        "link": "https://itunes.apple.com/th/movie/challengers/id1738954838?uo=2",
+        "source_url": "https://itunes.apple.com/th/movie/challengers/id1738954838?uo=2",
+        "ai_verified": true,
+        "opportunity": "提取「Challengers」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 19,
+        "title": "[🇹🇭 泰国站] Tropic Thunder",
+        "content": "[🇹🇭 泰国站] Tropic Thunder",
+        "heat": "🎞️ 🇹🇭 泰国站 今日影视 #7",
+        "tshirt_opportunity": "提取「Tropic Thunder」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #7] 「Tropic Thunder」（Comedy），发行/更新 2008-08-13。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+        "link": "https://itunes.apple.com/th/movie/tropic-thunder/id291563909?uo=2",
+        "source_url": "https://itunes.apple.com/th/movie/tropic-thunder/id291563909?uo=2",
+        "ai_verified": true,
+        "opportunity": "提取「Tropic Thunder」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 20,
@@ -3339,7 +3339,7 @@ window.DASHBOARD_DATA = {
         "source_url": "https://itunes.apple.com/my/movie/dune-part-two/id1725365997?uo=2",
         "ai_verified": true,
         "opportunity": "提取「Dune: Part Two」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 21,
@@ -3353,7 +3353,7 @@ window.DASHBOARD_DATA = {
         "source_url": "https://itunes.apple.com/my/movie/the-odyssey-2026/id6822148079?uo=2",
         "ai_verified": true,
         "opportunity": "提取「The Odyssey (2026)」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 22,
@@ -3367,247 +3367,247 @@ window.DASHBOARD_DATA = {
         "source_url": "https://itunes.apple.com/my/movie/dune/id1585877256?uo=2",
         "ai_verified": true,
         "opportunity": "提取「Dune」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 23,
-        "title": "[🇲🇾 马来西亚站] Obsession (2026)",
-        "content": "[🇲🇾 马来西亚站] Obsession (2026)",
-        "heat": "🎞️ 🇲🇾 马来西亚站 今日影视 #4",
-        "tshirt_opportunity": "提取「Obsession (2026)」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #4] 「Obsession (2026)」（Horror），发行/更新 2026-05-15。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-        "link": "https://itunes.apple.com/my/movie/obsession-2026/id6795652739?uo=2",
-        "source_url": "https://itunes.apple.com/my/movie/obsession-2026/id6795652739?uo=2",
-        "ai_verified": true,
-        "opportunity": "提取「Obsession (2026)」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 24,
-        "title": "[🇲🇾 马来西亚站] Skyfall",
-        "content": "[🇲🇾 马来西亚站] Skyfall",
-        "heat": "🎞️ 🇲🇾 马来西亚站 今日影视 #5",
-        "tshirt_opportunity": "提取「Skyfall」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #5] 「Skyfall」（Action & Adventure），发行/更新 2012-10-23。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-        "link": "https://itunes.apple.com/my/movie/skyfall/id598856950?uo=2",
-        "source_url": "https://itunes.apple.com/my/movie/skyfall/id598856950?uo=2",
-        "ai_verified": true,
-        "opportunity": "提取「Skyfall」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 25,
         "title": "[🇲🇾 马来西亚站] Jumanji: The Next Level",
         "content": "[🇲🇾 马来西亚站] Jumanji: The Next Level",
-        "heat": "🎞️ 🇲🇾 马来西亚站 今日影视 #6",
+        "heat": "🎞️ 🇲🇾 马来西亚站 今日影视 #4",
         "tshirt_opportunity": "提取「Jumanji: The Next 」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #6] 「Jumanji: The Next Level」（Action & Adventure），发行/更新 2019-12-05。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #4] 「Jumanji: The Next Level」（Action & Adventure），发行/更新 2019-12-05。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
         "link": "https://itunes.apple.com/my/movie/jumanji-the-next-level/id1497830292?uo=2",
         "source_url": "https://itunes.apple.com/my/movie/jumanji-the-next-level/id1497830292?uo=2",
         "ai_verified": true,
         "opportunity": "提取「Jumanji: The Next 」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 24,
+        "title": "[🇲🇾 马来西亚站] Resident Evil (2026)",
+        "content": "[🇲🇾 马来西亚站] Resident Evil (2026)",
+        "heat": "🎞️ 🇲🇾 马来西亚站 今日影视 #5",
+        "tshirt_opportunity": "提取「Resident Evil (202」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #5] 「Resident Evil (2026)」（Horror），发行/更新 2026-09-16。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+        "link": "https://itunes.apple.com/my/movie/resident-evil-2026/id6822733532?uo=2",
+        "source_url": "https://itunes.apple.com/my/movie/resident-evil-2026/id6822733532?uo=2",
+        "ai_verified": true,
+        "opportunity": "提取「Resident Evil (202」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 25,
+        "title": "[🇲🇾 马来西亚站] Tropic Thunder",
+        "content": "[🇲🇾 马来西亚站] Tropic Thunder",
+        "heat": "🎞️ 🇲🇾 马来西亚站 今日影视 #6",
+        "tshirt_opportunity": "提取「Tropic Thunder」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #6] 「Tropic Thunder」（Comedy），发行/更新 2008-10-23。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+        "link": "https://itunes.apple.com/my/movie/tropic-thunder/id291563909?uo=2",
+        "source_url": "https://itunes.apple.com/my/movie/tropic-thunder/id291563909?uo=2",
+        "ai_verified": true,
+        "opportunity": "提取「Tropic Thunder」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 26,
-        "title": "[🇲🇾 马来西亚站] The Hunger Games: The Ballad of Songbirds & Snakes",
-        "content": "[🇲🇾 马来西亚站] The Hunger Games: The Ballad of Songbirds & Snakes",
+        "title": "[🇲🇾 马来西亚站] Obsession (2026)",
+        "content": "[🇲🇾 马来西亚站] Obsession (2026)",
         "heat": "🎞️ 🇲🇾 马来西亚站 今日影视 #7",
-        "tshirt_opportunity": "提取「The Hunger Games: 」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "tshirt_opportunity": "提取「Obsession (2026)」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #7] 「The Hunger Games: The Ballad of Songbirds & Snakes」（Action & Adventure），发行/更新 2023-11-15。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-        "link": "https://itunes.apple.com/my/movie/the-hunger-games-the-ballad-of-songbirds-snakes/id1740919148?uo=2",
-        "source_url": "https://itunes.apple.com/my/movie/the-hunger-games-the-ballad-of-songbirds-snakes/id1740919148?uo=2",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #7] 「Obsession (2026)」（Horror），发行/更新 2026-05-15。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+        "link": "https://itunes.apple.com/my/movie/obsession-2026/id6795652739?uo=2",
+        "source_url": "https://itunes.apple.com/my/movie/obsession-2026/id6795652739?uo=2",
         "ai_verified": true,
-        "opportunity": "提取「The Hunger Games: 」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "opportunity": "提取「Obsession (2026)」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "normalized_at": "2026-12-24 16:01:31"
       }
     ],
     "X (Twitter)": [
       {
         "rank": 1,
-        "title": "[🇹🇭 泰国] #คนไทยเป็นอะไรกับคนเก่า",
-        "content": "[🇹🇭 泰国] #คนไทยเป็นอะไรกับคนเก่า",
+        "title": "[🇹🇭 泰国] #LenskartTH",
+        "content": "[🇹🇭 泰国] #LenskartTH",
         "heat": "🐦 🇹🇭 泰国 X 实时 #1",
         "tshirt_opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国 X/Twitter 此时此刻热搜 #1] 话题「#คนไทยเป็นอะไรกับคนเก่า」正在当地社交圈高频讨论，可快速评估借势。",
-        "link": "https://www.google.com/search?q=site%3Ax.com%20%23%E0%B8%84%E0%B8%99%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%AD%E0%B8%B0%E0%B9%84%E0%B8%A3%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B8%84%E0%B8%99%E0%B9%80%E0%B8%81%E0%B9%88%E0%B8%B2&gl=th",
-        "source_url": "https://www.google.com/search?q=site%3Ax.com%20%23%E0%B8%84%E0%B8%99%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%AD%E0%B8%B0%E0%B9%84%E0%B8%A3%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B8%84%E0%B8%99%E0%B9%80%E0%B8%81%E0%B9%88%E0%B8%B2&gl=th",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国 X/Twitter 此时此刻热搜 #1] 话题「#LenskartTH」正在当地社交圈高频讨论，可快速评估借势。",
+        "link": "https://www.google.com/search?q=site%3Ax.com%20%23LenskartTH&gl=th",
+        "source_url": "https://www.google.com/search?q=site%3Ax.com%20%23LenskartTH&gl=th",
         "ai_verified": true,
         "opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 2,
-        "title": "[🇹🇭 泰国] DEXX 4TH SINGLE EX",
-        "content": "[🇹🇭 泰国] DEXX 4TH SINGLE EX",
+        "title": "[🇹🇭 泰国] #FriendsOfLenskart",
+        "content": "[🇹🇭 泰国] #FriendsOfLenskart",
         "heat": "🐦 🇹🇭 泰国 X 实时 #2",
         "tshirt_opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国 X/Twitter 此时此刻热搜 #2] 话题「DEXX 4TH SINGLE EX」正在当地社交圈高频讨论，可快速评估借势。",
-        "link": "https://www.google.com/search?q=site%3Ax.com%20DEXX%204TH%20SINGLE%20EX&gl=th",
-        "source_url": "https://www.google.com/search?q=site%3Ax.com%20DEXX%204TH%20SINGLE%20EX&gl=th",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国 X/Twitter 此时此刻热搜 #2] 话题「#FriendsOfLenskart」正在当地社交圈高频讨论，可快速评估借势。",
+        "link": "https://www.google.com/search?q=site%3Ax.com%20%23FriendsOfLenskart&gl=th",
+        "source_url": "https://www.google.com/search?q=site%3Ax.com%20%23FriendsOfLenskart&gl=th",
         "ai_verified": true,
         "opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 3,
-        "title": "[🇹🇭 泰国] #OopsBrosChristmasLive",
-        "content": "[🇹🇭 泰国] #OopsBrosChristmasLive",
+        "title": "[🇹🇭 泰国] #KeepTheWonder",
+        "content": "[🇹🇭 泰国] #KeepTheWonder",
         "heat": "🐦 🇹🇭 泰国 X 实时 #3",
         "tshirt_opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国 X/Twitter 此时此刻热搜 #3] 话题「#OopsBrosChristmasLive」正在当地社交圈高频讨论，可快速评估借势。",
-        "link": "https://www.google.com/search?q=site%3Ax.com%20%23OopsBrosChristmasLive&gl=th",
-        "source_url": "https://www.google.com/search?q=site%3Ax.com%20%23OopsBrosChristmasLive&gl=th",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国 X/Twitter 此时此刻热搜 #3] 话题「#KeepTheWonder」正在当地社交圈高频讨论，可快速评估借势。",
+        "link": "https://www.google.com/search?q=site%3Ax.com%20%23KeepTheWonder&gl=th",
+        "source_url": "https://www.google.com/search?q=site%3Ax.com%20%23KeepTheWonder&gl=th",
         "ai_verified": true,
         "opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 4,
-        "title": "[🇹🇭 泰国] #ScarletHeartUllaveeEP14",
-        "content": "[🇹🇭 泰国] #ScarletHeartUllaveeEP14",
+        "title": "[🇹🇭 泰国] #ISUZUxSFxSKY",
+        "content": "[🇹🇭 泰国] #ISUZUxSFxSKY",
         "heat": "🐦 🇹🇭 泰国 X 实时 #4",
         "tshirt_opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国 X/Twitter 此时此刻热搜 #4] 话题「#ScarletHeartUllaveeEP14」正在当地社交圈高频讨论，可快速评估借势。",
-        "link": "https://www.google.com/search?q=site%3Ax.com%20%23ScarletHeartUllaveeEP14&gl=th",
-        "source_url": "https://www.google.com/search?q=site%3Ax.com%20%23ScarletHeartUllaveeEP14&gl=th",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国 X/Twitter 此时此刻热搜 #4] 话题「#ISUZUxSFxSKY」正在当地社交圈高频讨论，可快速评估借势。",
+        "link": "https://www.google.com/search?q=site%3Ax.com%20%23ISUZUxSFxSKY&gl=th",
+        "source_url": "https://www.google.com/search?q=site%3Ax.com%20%23ISUZUxSFxSKY&gl=th",
         "ai_verified": true,
         "opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 5,
-        "title": "[🇹🇭 泰国] #เก็บแผ่นดินตอนจบ",
-        "content": "[🇹🇭 泰国] #เก็บแผ่นดินตอนจบ",
+        "title": "[🇹🇭 泰国] ISUZU SF SOUNDCHECK X SKY",
+        "content": "[🇹🇭 泰国] ISUZU SF SOUNDCHECK X SKY",
         "heat": "🐦 🇹🇭 泰国 X 实时 #5",
         "tshirt_opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国 X/Twitter 此时此刻热搜 #5] 话题「#เก็บแผ่นดินตอนจบ」正在当地社交圈高频讨论，可快速评估借势。",
-        "link": "https://www.google.com/search?q=site%3Ax.com%20%23%E0%B9%80%E0%B8%81%E0%B9%87%E0%B8%9A%E0%B9%81%E0%B8%9C%E0%B9%88%E0%B8%99%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%95%E0%B8%AD%E0%B8%99%E0%B8%88%E0%B8%9A&gl=th",
-        "source_url": "https://www.google.com/search?q=site%3Ax.com%20%23%E0%B9%80%E0%B8%81%E0%B9%87%E0%B8%9A%E0%B9%81%E0%B8%9C%E0%B9%88%E0%B8%99%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%95%E0%B8%AD%E0%B8%99%E0%B8%88%E0%B8%9A&gl=th",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国 X/Twitter 此时此刻热搜 #5] 话题「ISUZU SF SOUNDCHECK X SKY」正在当地社交圈高频讨论，可快速评估借势。",
+        "link": "https://www.google.com/search?q=site%3Ax.com%20ISUZU%20SF%20SOUNDCHECK%20X%20SKY&gl=th",
+        "source_url": "https://www.google.com/search?q=site%3Ax.com%20ISUZU%20SF%20SOUNDCHECK%20X%20SKY&gl=th",
         "ai_verified": true,
         "opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 6,
-        "title": "[🇹🇭 泰国] YOURTUBER Q17",
-        "content": "[🇹🇭 泰国] YOURTUBER Q17",
+        "title": "[🇹🇭 泰国] #BabyLetsCruise",
+        "content": "[🇹🇭 泰国] #BabyLetsCruise",
         "heat": "🐦 🇹🇭 泰国 X 实时 #6",
         "tshirt_opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国 X/Twitter 此时此刻热搜 #6] 话题「YOURTUBER Q17」正在当地社交圈高频讨论，可快速评估借势。",
-        "link": "https://www.google.com/search?q=site%3Ax.com%20YOURTUBER%20Q17&gl=th",
-        "source_url": "https://www.google.com/search?q=site%3Ax.com%20YOURTUBER%20Q17&gl=th",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国 X/Twitter 此时此刻热搜 #6] 话题「#BabyLetsCruise」正在当地社交圈高频讨论，可快速评估借势。",
+        "link": "https://www.google.com/search?q=site%3Ax.com%20%23BabyLetsCruise&gl=th",
+        "source_url": "https://www.google.com/search?q=site%3Ax.com%20%23BabyLetsCruise&gl=th",
         "ai_verified": true,
         "opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 7,
-        "title": "[🇹🇭 泰国] #ยัวร์ทูบเบอร์Q17",
-        "content": "[🇹🇭 泰国] #ยัวร์ทูบเบอร์Q17",
+        "title": "[🇹🇭 泰国] DEXX EX PRESS INTERVIEW",
+        "content": "[🇹🇭 泰国] DEXX EX PRESS INTERVIEW",
         "heat": "🐦 🇹🇭 泰国 X 实时 #7",
         "tshirt_opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国 X/Twitter 此时此刻热搜 #7] 话题「#ยัวร์ทูบเบอร์Q17」正在当地社交圈高频讨论，可快速评估借势。",
-        "link": "https://www.google.com/search?q=site%3Ax.com%20%23%E0%B8%A2%E0%B8%B1%E0%B8%A7%E0%B8%A3%E0%B9%8C%E0%B8%97%E0%B8%B9%E0%B8%9A%E0%B9%80%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8CQ17&gl=th",
-        "source_url": "https://www.google.com/search?q=site%3Ax.com%20%23%E0%B8%A2%E0%B8%B1%E0%B8%A7%E0%B8%A3%E0%B9%8C%E0%B8%97%E0%B8%B9%E0%B8%9A%E0%B9%80%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8CQ17&gl=th",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国 X/Twitter 此时此刻热搜 #7] 话题「DEXX EX PRESS INTERVIEW」正在当地社交圈高频讨论，可快速评估借势。",
+        "link": "https://www.google.com/search?q=site%3Ax.com%20DEXX%20EX%20PRESS%20INTERVIEW&gl=th",
+        "source_url": "https://www.google.com/search?q=site%3Ax.com%20DEXX%20EX%20PRESS%20INTERVIEW&gl=th",
         "ai_verified": true,
         "opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 8,
-        "title": "[🇹🇭 泰国] MOTHERLAND FINAL EP",
-        "content": "[🇹🇭 泰国] MOTHERLAND FINAL EP",
+        "title": "[🇹🇭 泰国] SECOND JUB PRESS TOUR",
+        "content": "[🇹🇭 泰国] SECOND JUB PRESS TOUR",
         "heat": "🐦 🇹🇭 泰国 X 实时 #8",
         "tshirt_opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国 X/Twitter 此时此刻热搜 #8] 话题「MOTHERLAND FINAL EP」正在当地社交圈高频讨论，可快速评估借势。",
-        "link": "https://www.google.com/search?q=site%3Ax.com%20MOTHERLAND%20FINAL%20EP&gl=th",
-        "source_url": "https://www.google.com/search?q=site%3Ax.com%20MOTHERLAND%20FINAL%20EP&gl=th",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国 X/Twitter 此时此刻热搜 #8] 话题「SECOND JUB PRESS TOUR」正在当地社交圈高频讨论，可快速评估借势。",
+        "link": "https://www.google.com/search?q=site%3Ax.com%20SECOND%20JUB%20PRESS%20TOUR&gl=th",
+        "source_url": "https://www.google.com/search?q=site%3Ax.com%20SECOND%20JUB%20PRESS%20TOUR&gl=th",
         "ai_verified": true,
         "opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 9,
-        "title": "[🇹🇭 泰国] MAJOR X TMK DOOMSDAY",
-        "content": "[🇹🇭 泰国] MAJOR X TMK DOOMSDAY",
+        "title": "[🇹🇭 泰国] REMAIN SERIES Q7",
+        "content": "[🇹🇭 泰国] REMAIN SERIES Q7",
         "heat": "🐦 🇹🇭 泰国 X 实时 #9",
         "tshirt_opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国 X/Twitter 此时此刻热搜 #9] 话题「MAJOR X TMK DOOMSDAY」正在当地社交圈高频讨论，可快速评估借势。",
-        "link": "https://www.google.com/search?q=site%3Ax.com%20MAJOR%20X%20TMK%20DOOMSDAY&gl=th",
-        "source_url": "https://www.google.com/search?q=site%3Ax.com%20MAJOR%20X%20TMK%20DOOMSDAY&gl=th",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国 X/Twitter 此时此刻热搜 #9] 话题「REMAIN SERIES Q7」正在当地社交圈高频讨论，可快速评估借势。",
+        "link": "https://www.google.com/search?q=site%3Ax.com%20REMAIN%20SERIES%20Q7&gl=th",
+        "source_url": "https://www.google.com/search?q=site%3Ax.com%20REMAIN%20SERIES%20Q7&gl=th",
         "ai_verified": true,
         "opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 10,
-        "title": "[🇹🇭 泰国] FB 11TH DESTINY CLINIC",
-        "content": "[🇹🇭 泰国] FB 11TH DESTINY CLINIC",
+        "title": "[🇹🇭 泰国] christmas",
+        "content": "[🇹🇭 泰国] christmas",
         "heat": "🐦 🇹🇭 泰国 X 实时 #10",
         "tshirt_opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国 X/Twitter 此时此刻热搜 #10] 话题「FB 11TH DESTINY CLINIC」正在当地社交圈高频讨论，可快速评估借势。",
-        "link": "https://www.google.com/search?q=site%3Ax.com%20FB%2011TH%20DESTINY%20CLINIC&gl=th",
-        "source_url": "https://www.google.com/search?q=site%3Ax.com%20FB%2011TH%20DESTINY%20CLINIC&gl=th",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国 X/Twitter 此时此刻热搜 #10] 话题「christmas」正在当地社交圈高频讨论，可快速评估借势。",
+        "link": "https://www.google.com/search?q=site%3Ax.com%20christmas&gl=th",
+        "source_url": "https://www.google.com/search?q=site%3Ax.com%20christmas&gl=th",
         "ai_verified": true,
         "opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 11,
-        "title": "[🇹🇭 泰国] PERTH KONGTAI ONCE ULLAVEE",
-        "content": "[🇹🇭 泰国] PERTH KONGTAI ONCE ULLAVEE",
+        "title": "[🇹🇭 泰国] NAMTAN NESVITA DAY",
+        "content": "[🇹🇭 泰国] NAMTAN NESVITA DAY",
         "heat": "🐦 🇹🇭 泰国 X 实时 #11",
         "tshirt_opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国 X/Twitter 此时此刻热搜 #11] 话题「PERTH KONGTAI ONCE ULLAVEE」正在当地社交圈高频讨论，可快速评估借势。",
-        "link": "https://www.google.com/search?q=site%3Ax.com%20PERTH%20KONGTAI%20ONCE%20ULLAVEE&gl=th",
-        "source_url": "https://www.google.com/search?q=site%3Ax.com%20PERTH%20KONGTAI%20ONCE%20ULLAVEE&gl=th",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国 X/Twitter 此时此刻热搜 #11] 话题「NAMTAN NESVITA DAY」正在当地社交圈高频讨论，可快速评估借势。",
+        "link": "https://www.google.com/search?q=site%3Ax.com%20NAMTAN%20NESVITA%20DAY&gl=th",
+        "source_url": "https://www.google.com/search?q=site%3Ax.com%20NAMTAN%20NESVITA%20DAY&gl=th",
         "ai_verified": true,
         "opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 12,
-        "title": "[🇹🇭 泰国] EST CHRISTMAS MAGIC",
-        "content": "[🇹🇭 泰国] EST CHRISTMAS MAGIC",
+        "title": "[🇹🇭 泰国] 1M TLE PRETEND",
+        "content": "[🇹🇭 泰国] 1M TLE PRETEND",
         "heat": "🐦 🇹🇭 泰国 X 实时 #12",
         "tshirt_opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国 X/Twitter 此时此刻热搜 #12] 话题「EST CHRISTMAS MAGIC」正在当地社交圈高频讨论，可快速评估借势。",
-        "link": "https://www.google.com/search?q=site%3Ax.com%20EST%20CHRISTMAS%20MAGIC&gl=th",
-        "source_url": "https://www.google.com/search?q=site%3Ax.com%20EST%20CHRISTMAS%20MAGIC&gl=th",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国 X/Twitter 此时此刻热搜 #12] 话题「1M TLE PRETEND」正在当地社交圈高频讨论，可快速评估借势。",
+        "link": "https://www.google.com/search?q=site%3Ax.com%201M%20TLE%20PRETEND&gl=th",
+        "source_url": "https://www.google.com/search?q=site%3Ax.com%201M%20TLE%20PRETEND&gl=th",
         "ai_verified": true,
         "opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 13,
-        "title": "[🇹🇭 泰国] AASMP XMAS ICONSIAM",
-        "content": "[🇹🇭 泰国] AASMP XMAS ICONSIAM",
+        "title": "[🇹🇭 泰国] K-ETA",
+        "content": "[🇹🇭 泰国] K-ETA",
         "heat": "🐦 🇹🇭 泰国 X 实时 #13",
         "tshirt_opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国 X/Twitter 此时此刻热搜 #13] 话题「AASMP XMAS ICONSIAM」正在当地社交圈高频讨论，可快速评估借势。",
-        "link": "https://www.google.com/search?q=site%3Ax.com%20AASMP%20XMAS%20ICONSIAM&gl=th",
-        "source_url": "https://www.google.com/search?q=site%3Ax.com%20AASMP%20XMAS%20ICONSIAM&gl=th",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国 X/Twitter 此时此刻热搜 #13] 话题「K-ETA」正在当地社交圈高频讨论，可快速评估借势。",
+        "link": "https://www.google.com/search?q=site%3Ax.com%20K-ETA&gl=th",
+        "source_url": "https://www.google.com/search?q=site%3Ax.com%20K-ETA&gl=th",
         "ai_verified": true,
         "opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 14,
@@ -3621,147 +3621,147 @@ window.DASHBOARD_DATA = {
         "source_url": "https://www.google.com/search?q=site%3Ax.com%20christmas&gl=my",
         "ai_verified": true,
         "opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 15,
-        "title": "[🇲🇾 马来] #LilybyredxEst",
-        "content": "[🇲🇾 马来] #LilybyredxEst",
+        "title": "[🇲🇾 马来] YUJIN QUEEN OF GAYO DAEJEON",
+        "content": "[🇲🇾 马来] YUJIN QUEEN OF GAYO DAEJEON",
         "heat": "🐦 🇲🇾 马来 X 实时 #2",
         "tshirt_opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 X/Twitter 此时此刻热搜 #2] 话题「#LilybyredxEst」正在当地社交圈高频讨论，可快速评估借势。",
-        "link": "https://www.google.com/search?q=site%3Ax.com%20%23LilybyredxEst&gl=my",
-        "source_url": "https://www.google.com/search?q=site%3Ax.com%20%23LilybyredxEst&gl=my",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 X/Twitter 此时此刻热搜 #2] 话题「YUJIN QUEEN OF GAYO DAEJEON」正在当地社交圈高频讨论，可快速评估借势。",
+        "link": "https://www.google.com/search?q=site%3Ax.com%20YUJIN%20QUEEN%20OF%20GAYO%20DAEJEON&gl=my",
+        "source_url": "https://www.google.com/search?q=site%3Ax.com%20YUJIN%20QUEEN%20OF%20GAYO%20DAEJEON&gl=my",
         "ai_verified": true,
         "opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 16,
-        "title": "[🇲🇾 马来] #คนไทยเป็นอะไรกับคนเก่า",
-        "content": "[🇲🇾 马来] #คนไทยเป็นอะไรกับคนเก่า",
+        "title": "[🇲🇾 马来] #LenskartTH",
+        "content": "[🇲🇾 马来] #LenskartTH",
         "heat": "🐦 🇲🇾 马来 X 实时 #3",
         "tshirt_opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 X/Twitter 此时此刻热搜 #3] 话题「#คนไทยเป็นอะไรกับคนเก่า」正在当地社交圈高频讨论，可快速评估借势。",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 X/Twitter 此时此刻热搜 #3] 话题「#LenskartTH」正在当地社交圈高频讨论，可快速评估借势。",
+        "link": "https://www.google.com/search?q=site%3Ax.com%20%23LenskartTH&gl=my",
+        "source_url": "https://www.google.com/search?q=site%3Ax.com%20%23LenskartTH&gl=my",
+        "ai_verified": true,
+        "opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 17,
+        "title": "[🇲🇾 马来] #คนไทยเป็นอะไรกับคนเก่า",
+        "content": "[🇲🇾 马来] #คนไทยเป็นอะไรกับคนเก่า",
+        "heat": "🐦 🇲🇾 马来 X 实时 #4",
+        "tshirt_opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 X/Twitter 此时此刻热搜 #4] 话题「#คนไทยเป็นอะไรกับคนเก่า」正在当地社交圈高频讨论，可快速评估借势。",
         "link": "https://www.google.com/search?q=site%3Ax.com%20%23%E0%B8%84%E0%B8%99%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%AD%E0%B8%B0%E0%B9%84%E0%B8%A3%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B8%84%E0%B8%99%E0%B9%80%E0%B8%81%E0%B9%88%E0%B8%B2&gl=my",
         "source_url": "https://www.google.com/search?q=site%3Ax.com%20%23%E0%B8%84%E0%B8%99%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%AD%E0%B8%B0%E0%B9%84%E0%B8%A3%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B8%84%E0%B8%99%E0%B9%80%E0%B8%81%E0%B9%88%E0%B8%B2&gl=my",
         "ai_verified": true,
         "opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
-        "rank": 17,
-        "title": "[🇲🇾 马来] DEXX 4TH SINGLE EX",
-        "content": "[🇲🇾 马来] DEXX 4TH SINGLE EX",
-        "heat": "🐦 🇲🇾 马来 X 实时 #4",
+        "rank": 18,
+        "title": "[🇲🇾 马来] #btsbestband",
+        "content": "[🇲🇾 马来] #btsbestband",
+        "heat": "🐦 🇲🇾 马来 X 实时 #5",
         "tshirt_opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 X/Twitter 此时此刻热搜 #4] 话题「DEXX 4TH SINGLE EX」正在当地社交圈高频讨论，可快速评估借势。",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 X/Twitter 此时此刻热搜 #5] 话题「#btsbestband」正在当地社交圈高频讨论，可快速评估借势。",
+        "link": "https://www.google.com/search?q=site%3Ax.com%20%23btsbestband&gl=my",
+        "source_url": "https://www.google.com/search?q=site%3Ax.com%20%23btsbestband&gl=my",
+        "ai_verified": true,
+        "opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 19,
+        "title": "[🇲🇾 马来] #ThaiSELECTxPondPhuwin",
+        "content": "[🇲🇾 马来] #ThaiSELECTxPondPhuwin",
+        "heat": "🐦 🇲🇾 马来 X 实时 #6",
+        "tshirt_opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 X/Twitter 此时此刻热搜 #6] 话题「#ThaiSELECTxPondPhuwin」正在当地社交圈高频讨论，可快速评估借势。",
+        "link": "https://www.google.com/search?q=site%3Ax.com%20%23ThaiSELECTxPondPhuwin&gl=my",
+        "source_url": "https://www.google.com/search?q=site%3Ax.com%20%23ThaiSELECTxPondPhuwin&gl=my",
+        "ai_verified": true,
+        "opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 20,
+        "title": "[🇲🇾 马来] DEXX 4TH SINGLE EX",
+        "content": "[🇲🇾 马来] DEXX 4TH SINGLE EX",
+        "heat": "🐦 🇲🇾 马来 X 实时 #7",
+        "tshirt_opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 X/Twitter 此时此刻热搜 #7] 话题「DEXX 4TH SINGLE EX」正在当地社交圈高频讨论，可快速评估借势。",
         "link": "https://www.google.com/search?q=site%3Ax.com%20DEXX%204TH%20SINGLE%20EX&gl=my",
         "source_url": "https://www.google.com/search?q=site%3Ax.com%20DEXX%204TH%20SINGLE%20EX&gl=my",
         "ai_verified": true,
         "opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 18,
-        "title": "[🇲🇾 马来] #ScarletHeartUllaveeEP14",
-        "content": "[🇲🇾 马来] #ScarletHeartUllaveeEP14",
-        "heat": "🐦 🇲🇾 马来 X 实时 #5",
-        "tshirt_opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 X/Twitter 此时此刻热搜 #5] 话题「#ScarletHeartUllaveeEP14」正在当地社交圈高频讨论，可快速评估借势。",
-        "link": "https://www.google.com/search?q=site%3Ax.com%20%23ScarletHeartUllaveeEP14&gl=my",
-        "source_url": "https://www.google.com/search?q=site%3Ax.com%20%23ScarletHeartUllaveeEP14&gl=my",
-        "ai_verified": true,
-        "opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 19,
-        "title": "[🇲🇾 马来] #LADS3rdAnniversaryWedding",
-        "content": "[🇲🇾 马来] #LADS3rdAnniversaryWedding",
-        "heat": "🐦 🇲🇾 马来 X 实时 #6",
-        "tshirt_opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 X/Twitter 此时此刻热搜 #6] 话题「#LADS3rdAnniversaryWedding」正在当地社交圈高频讨论，可快速评估借势。",
-        "link": "https://www.google.com/search?q=site%3Ax.com%20%23LADS3rdAnniversaryWedding&gl=my",
-        "source_url": "https://www.google.com/search?q=site%3Ax.com%20%23LADS3rdAnniversaryWedding&gl=my",
-        "ai_verified": true,
-        "opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 20,
-        "title": "[🇲🇾 马来] Clint Eastwood",
-        "content": "[🇲🇾 马来] Clint Eastwood",
-        "heat": "🐦 🇲🇾 马来 X 实时 #7",
-        "tshirt_opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 X/Twitter 此时此刻热搜 #7] 话题「Clint Eastwood」正在当地社交圈高频讨论，可快速评估借势。",
-        "link": "https://www.google.com/search?q=site%3Ax.com%20Clint%20Eastwood&gl=my",
-        "source_url": "https://www.google.com/search?q=site%3Ax.com%20Clint%20Eastwood&gl=my",
-        "ai_verified": true,
-        "opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 21,
-        "title": "[🇲🇾 马来] IN2IT X FREEN",
-        "content": "[🇲🇾 马来] IN2IT X FREEN",
+        "title": "[🇲🇾 马来] FB 11TH DESTINY CLINIC",
+        "content": "[🇲🇾 马来] FB 11TH DESTINY CLINIC",
         "heat": "🐦 🇲🇾 马来 X 实时 #8",
         "tshirt_opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 X/Twitter 此时此刻热搜 #8] 话题「IN2IT X FREEN」正在当地社交圈高频讨论，可快速评估借势。",
-        "link": "https://www.google.com/search?q=site%3Ax.com%20IN2IT%20X%20FREEN&gl=my",
-        "source_url": "https://www.google.com/search?q=site%3Ax.com%20IN2IT%20X%20FREEN&gl=my",
-        "ai_verified": true,
-        "opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 22,
-        "title": "[🇲🇾 马来] #LoveandDeepspace",
-        "content": "[🇲🇾 马来] #LoveandDeepspace",
-        "heat": "🐦 🇲🇾 马来 X 实时 #9",
-        "tshirt_opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 X/Twitter 此时此刻热搜 #9] 话题「#LoveandDeepspace」正在当地社交圈高频讨论，可快速评估借势。",
-        "link": "https://www.google.com/search?q=site%3Ax.com%20%23LoveandDeepspace&gl=my",
-        "source_url": "https://www.google.com/search?q=site%3Ax.com%20%23LoveandDeepspace&gl=my",
-        "ai_verified": true,
-        "opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 23,
-        "title": "[🇲🇾 马来] FB 11TH DESTINY CLINIC",
-        "content": "[🇲🇾 马来] FB 11TH DESTINY CLINIC",
-        "heat": "🐦 🇲🇾 马来 X 实时 #10",
-        "tshirt_opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 X/Twitter 此时此刻热搜 #10] 话题「FB 11TH DESTINY CLINIC」正在当地社交圈高频讨论，可快速评估借势。",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 X/Twitter 此时此刻热搜 #8] 话题「FB 11TH DESTINY CLINIC」正在当地社交圈高频讨论，可快速评估借势。",
         "link": "https://www.google.com/search?q=site%3Ax.com%20FB%2011TH%20DESTINY%20CLINIC&gl=my",
         "source_url": "https://www.google.com/search?q=site%3Ax.com%20FB%2011TH%20DESTINY%20CLINIC&gl=my",
         "ai_verified": true,
         "opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 22,
+        "title": "[🇲🇾 马来] #DestinyClinicXForceBook",
+        "content": "[🇲🇾 马来] #DestinyClinicXForceBook",
+        "heat": "🐦 🇲🇾 马来 X 实时 #9",
+        "tshirt_opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 X/Twitter 此时此刻热搜 #9] 话题「#DestinyClinicXForceBook」正在当地社交圈高频讨论，可快速评估借势。",
+        "link": "https://www.google.com/search?q=site%3Ax.com%20%23DestinyClinicXForceBook&gl=my",
+        "source_url": "https://www.google.com/search?q=site%3Ax.com%20%23DestinyClinicXForceBook&gl=my",
+        "ai_verified": true,
+        "opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 23,
+        "title": "[🇲🇾 马来] Clint Eastwood",
+        "content": "[🇲🇾 马来] Clint Eastwood",
+        "heat": "🐦 🇲🇾 马来 X 实时 #10",
+        "tshirt_opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 X/Twitter 此时此刻热搜 #10] 话题「Clint Eastwood」正在当地社交圈高频讨论，可快速评估借势。",
+        "link": "https://www.google.com/search?q=site%3Ax.com%20Clint%20Eastwood&gl=my",
+        "source_url": "https://www.google.com/search?q=site%3Ax.com%20Clint%20Eastwood&gl=my",
+        "ai_verified": true,
+        "opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 24,
-        "title": "[🇲🇾 马来] HEALTHY GLOW WITH LENA",
-        "content": "[🇲🇾 马来] HEALTHY GLOW WITH LENA",
+        "title": "[🇲🇾 马来] IN2IT X FREEN",
+        "content": "[🇲🇾 马来] IN2IT X FREEN",
         "heat": "🐦 🇲🇾 马来 X 实时 #11",
         "tshirt_opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 X/Twitter 此时此刻热搜 #11] 话题「HEALTHY GLOW WITH LENA」正在当地社交圈高频讨论，可快速评估借势。",
-        "link": "https://www.google.com/search?q=site%3Ax.com%20HEALTHY%20GLOW%20WITH%20LENA&gl=my",
-        "source_url": "https://www.google.com/search?q=site%3Ax.com%20HEALTHY%20GLOW%20WITH%20LENA&gl=my",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 X/Twitter 此时此刻热搜 #11] 话题「IN2IT X FREEN」正在当地社交圈高频讨论，可快速评估借势。",
+        "link": "https://www.google.com/search?q=site%3Ax.com%20IN2IT%20X%20FREEN&gl=my",
+        "source_url": "https://www.google.com/search?q=site%3Ax.com%20IN2IT%20X%20FREEN&gl=my",
         "ai_verified": true,
         "opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 25,
@@ -3775,233 +3775,233 @@ window.DASHBOARD_DATA = {
         "source_url": "https://www.google.com/search?q=site%3Ax.com%20PPP%20FAMILY%20THAI%20SELECT&gl=my",
         "ai_verified": true,
         "opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 26,
-        "title": "[🇲🇾 马来] WILLIAMEST WESLEY HEROES",
-        "content": "[🇲🇾 马来] WILLIAMEST WESLEY HEROES",
+        "title": "[🇲🇾 马来] umno",
+        "content": "[🇲🇾 马来] umno",
         "heat": "🐦 🇲🇾 马来 X 实时 #13",
         "tshirt_opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 X/Twitter 此时此刻热搜 #13] 话题「WILLIAMEST WESLEY HEROES」正在当地社交圈高频讨论，可快速评估借势。",
-        "link": "https://www.google.com/search?q=site%3Ax.com%20WILLIAMEST%20WESLEY%20HEROES&gl=my",
-        "source_url": "https://www.google.com/search?q=site%3Ax.com%20WILLIAMEST%20WESLEY%20HEROES&gl=my",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来 X/Twitter 此时此刻热搜 #13] 话题「umno」正在当地社交圈高频讨论，可快速评估借势。",
+        "link": "https://www.google.com/search?q=site%3Ax.com%20umno&gl=my",
+        "source_url": "https://www.google.com/search?q=site%3Ax.com%20umno&gl=my",
         "ai_verified": true,
         "opportunity": "即时热点响应：提炼话题态度标语或极简符号二创短袖（规避明星肖像/官方Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       }
     ],
     "🎵 泰马实时热歌 Top30 (今日抓取)": [
       {
         "rank": 1,
-        "title": "Forever Love - Peck Palitchoke",
-        "content": "Forever Love - Peck Palitchoke",
+        "title": "คนไทยเป็นอะไรกับคนเก่า (EX) - DEXX",
+        "content": "คนไทยเป็นอะไรกับคนเก่า (EX) - DEXX",
         "heat": "🔥 🇹🇭 泰国站 实时 #1",
-        "tshirt_opportunity": "提取「Forever Love」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "opportunity": "提取「Forever Love」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "tshirt_opportunity": "提取「คนไทยเป็นอะไรกับคน」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "opportunity": "提取「คนไทยเป็นอะไรกับคน」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #1] 「Forever Love」（Pop），发行/更新 2026-12-24。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-        "link": "https://www.youtube.com/results?search_query=Forever%20Love%20Peck%20Palitchoke&gl=TH",
-        "source_url": "https://www.youtube.com/results?search_query=Forever%20Love%20Peck%20Palitchoke&gl=TH",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #1] 「คนไทยเป็นอะไรกับคนเก่า (EX)」（Pop），发行/更新 2026-12-23。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+        "link": "https://www.youtube.com/results?search_query=%E0%B8%84%E0%B8%99%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%AD%E0%B8%B0%E0%B9%84%E0%B8%A3%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B8%84%E0%B8%99%E0%B9%80%E0%B8%81%E0%B9%88%E0%B8%B2%20%28EX%29%20DEXX&gl=TH",
+        "source_url": "https://www.youtube.com/results?search_query=%E0%B8%84%E0%B8%99%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%AD%E0%B8%B0%E0%B9%84%E0%B8%A3%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B8%84%E0%B8%99%E0%B9%80%E0%B8%81%E0%B9%88%E0%B8%B2%20%28EX%29%20DEXX&gl=TH",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 2,
-        "title": "Christmas Came Early - LISA",
-        "content": "Christmas Came Early - LISA",
+        "title": "Forever Love - Peck Palitchoke",
+        "content": "Forever Love - Peck Palitchoke",
         "heat": "🔥 🇹🇭 泰国站 实时 #2",
-        "tshirt_opportunity": "提取「Christmas Came Ear」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "opportunity": "提取「Christmas Came Ear」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "tshirt_opportunity": "提取「Forever Love」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "opportunity": "提取「Forever Love」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #2] 「Christmas Came Early」（Christmas），发行/更新 2026-12-03。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-        "link": "https://www.youtube.com/results?search_query=Christmas%20Came%20Early%20LISA&gl=TH",
-        "source_url": "https://www.youtube.com/results?search_query=Christmas%20Came%20Early%20LISA&gl=TH",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #2] 「Forever Love」（Pop），发行/更新 2026-12-23。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+        "link": "https://www.youtube.com/results?search_query=Forever%20Love%20Peck%20Palitchoke&gl=TH",
+        "source_url": "https://www.youtube.com/results?search_query=Forever%20Love%20Peck%20Palitchoke&gl=TH",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 3,
-        "title": "ONE MORE ROUND - Jiyoo - distritowave",
-        "content": "ONE MORE ROUND - Jiyoo - distritowave",
+        "title": "Christmas Came Early - LISA",
+        "content": "Christmas Came Early - LISA",
         "heat": "🔥 🇹🇭 泰国站 实时 #3",
-        "tshirt_opportunity": "提取「ONE MORE ROUND - J」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "opportunity": "提取「ONE MORE ROUND - J」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "tshirt_opportunity": "提取「Christmas Came Ear」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "opportunity": "提取「Christmas Came Ear」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #3] 「ONE MORE ROUND - Jiyoo」（Pop），发行/更新 2026-12-10。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-        "link": "https://www.youtube.com/results?search_query=ONE%20MORE%20ROUND%20-%20Jiyoo%20distritowave&gl=TH",
-        "source_url": "https://www.youtube.com/results?search_query=ONE%20MORE%20ROUND%20-%20Jiyoo%20distritowave&gl=TH",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #3] 「Christmas Came Early」（Christmas），发行/更新 2026-12-03。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+        "link": "https://www.youtube.com/results?search_query=Christmas%20Came%20Early%20LISA&gl=TH",
+        "source_url": "https://www.youtube.com/results?search_query=Christmas%20Came%20Early%20LISA&gl=TH",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 4,
-        "title": "Love is Blind - CODE KUNST & Jung Kook",
-        "content": "Love is Blind - CODE KUNST & Jung Kook",
+        "title": "ONE MORE ROUND - Jiyoo - distritowave",
+        "content": "ONE MORE ROUND - Jiyoo - distritowave",
         "heat": "🔥 🇹🇭 泰国站 实时 #4",
-        "tshirt_opportunity": "提取「Love is Blind」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "opportunity": "提取「Love is Blind」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "tshirt_opportunity": "提取「ONE MORE ROUND - J」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "opportunity": "提取「ONE MORE ROUND - J」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #4] 「Love is Blind」（K-Pop），发行/更新 2026-12-03。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-        "link": "https://www.youtube.com/results?search_query=Love%20is%20Blind%20CODE%20KUNST%20%26%20Jung%20Kook&gl=TH",
-        "source_url": "https://www.youtube.com/results?search_query=Love%20is%20Blind%20CODE%20KUNST%20%26%20Jung%20Kook&gl=TH",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #4] 「ONE MORE ROUND - Jiyoo」（Pop），发行/更新 2026-12-10。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+        "link": "https://www.youtube.com/results?search_query=ONE%20MORE%20ROUND%20-%20Jiyoo%20distritowave&gl=TH",
+        "source_url": "https://www.youtube.com/results?search_query=ONE%20MORE%20ROUND%20-%20Jiyoo%20distritowave&gl=TH",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 5,
-        "title": "The End Of The World (From “Avengers: Doomsday”) - SIENNA SPIRO",
-        "content": "The End Of The World (From “Avengers: Doomsday”) - SIENNA SPIRO",
-        "heat": "🔥 🇹🇭 泰国站 实时 #5",
-        "tshirt_opportunity": "提取「The End Of The Wor」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "opportunity": "提取「The End Of The Wor」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #5] 「The End Of The World (From “Avengers: Doomsday”)」（Pop），发行/更新 2026-12-04。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-        "link": "https://www.youtube.com/results?search_query=The%20End%20Of%20The%20World%20%28From%20%E2%80%9CAvengers%3A%20Doomsday%E2%80%9D%29%20SIENNA%20SPIRO&gl=TH",
-        "source_url": "https://www.youtube.com/results?search_query=The%20End%20Of%20The%20World%20%28From%20%E2%80%9CAvengers%3A%20Doomsday%E2%80%9D%29%20SIENNA%20SPIRO&gl=TH",
-        "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 6,
-        "title": "Airdrop - BLVCKHEART",
-        "content": "Airdrop - BLVCKHEART",
-        "heat": "🔥 🇹🇭 泰国站 实时 #6",
-        "tshirt_opportunity": "提取「Airdrop」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "opportunity": "提取「Airdrop」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #6] 「Airdrop」（T-Pop），发行/更新 2025-08-17。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-        "link": "https://www.youtube.com/results?search_query=Airdrop%20BLVCKHEART&gl=TH",
-        "source_url": "https://www.youtube.com/results?search_query=Airdrop%20BLVCKHEART&gl=TH",
-        "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 7,
-        "title": "ไปต่อไหว ไปต่อไหม (GO ON) [feat. HYE] - BENZKHAOKHWAN",
-        "content": "ไปต่อไหว ไปต่อไหม (GO ON) [feat. HYE] - BENZKHAOKHWAN",
-        "heat": "🔥 🇹🇭 泰国站 实时 #7",
-        "tshirt_opportunity": "提取「ไปต่อไหว ไปต่อไหม 」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "opportunity": "提取「ไปต่อไหว ไปต่อไหม 」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #7] 「ไปต่อไหว ไปต่อไหม (GO ON) [feat. HYE]」（Pop），发行/更新 2026-08-18。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-        "link": "https://www.youtube.com/results?search_query=%E0%B9%84%E0%B8%9B%E0%B8%95%E0%B9%88%E0%B8%AD%E0%B9%84%E0%B8%AB%E0%B8%A7%20%E0%B9%84%E0%B8%9B%E0%B8%95%E0%B9%88%E0%B8%AD%E0%B9%84%E0%B8%AB%E0%B8%A1%20%28GO%20ON%29%20%5Bfeat.%20HYE%5D%20BENZKHAOKHWAN&gl=TH",
-        "source_url": "https://www.youtube.com/results?search_query=%E0%B9%84%E0%B8%9B%E0%B8%95%E0%B9%88%E0%B8%AD%E0%B9%84%E0%B8%AB%E0%B8%A7%20%E0%B9%84%E0%B8%9B%E0%B8%95%E0%B9%88%E0%B8%AD%E0%B9%84%E0%B8%AB%E0%B8%A1%20%28GO%20ON%29%20%5Bfeat.%20HYE%5D%20BENZKHAOKHWAN&gl=TH",
-        "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 8,
-        "title": "Desert Chant (from \"Dune: Part Three\") - Timothée Chalamet & Hans Zimmer",
-        "content": "Desert Chant (from \"Dune: Part Three\") - Timothée Chalamet & Hans Zimmer",
-        "heat": "🔥 🇹🇭 泰国站 实时 #8",
-        "tshirt_opportunity": "提取「Desert Chant (from」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "opportunity": "提取「Desert Chant (from」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #8] 「Desert Chant (from \"Dune: Part Three\")」（Soundtrack），发行/更新 2026-10-20。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-        "link": "https://www.youtube.com/results?search_query=Desert%20Chant%20%28from%20%22Dune%3A%20Part%20Three%22%29%20Timoth%C3%A9e%20Chalamet%20%26%20Hans%20Zimmer&gl=TH",
-        "source_url": "https://www.youtube.com/results?search_query=Desert%20Chant%20%28from%20%22Dune%3A%20Part%20Three%22%29%20Timoth%C3%A9e%20Chalamet%20%26%20Hans%20Zimmer&gl=TH",
-        "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 9,
         "title": "JD HABIBI! - NewFloz",
         "content": "JD HABIBI! - NewFloz",
-        "heat": "🔥 🇹🇭 泰国站 实时 #9",
+        "heat": "🔥 🇹🇭 泰国站 实时 #5",
         "tshirt_opportunity": "提取「JD HABIBI!」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
         "opportunity": "提取「JD HABIBI!」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #9] 「JD HABIBI!」（Pop），发行/更新 2026-12-09。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #5] 「JD HABIBI!」（Pop），发行/更新 2026-12-09。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
         "link": "https://www.youtube.com/results?search_query=JD%20HABIBI%21%20NewFloz&gl=TH",
         "source_url": "https://www.youtube.com/results?search_query=JD%20HABIBI%21%20NewFloz&gl=TH",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
-        "rank": 10,
+        "rank": 6,
+        "title": "Love is Blind - CODE KUNST & Jung Kook",
+        "content": "Love is Blind - CODE KUNST & Jung Kook",
+        "heat": "🔥 🇹🇭 泰国站 实时 #6",
+        "tshirt_opportunity": "提取「Love is Blind」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "opportunity": "提取「Love is Blind」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #6] 「Love is Blind」（K-Pop），发行/更新 2026-12-03。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+        "link": "https://www.youtube.com/results?search_query=Love%20is%20Blind%20CODE%20KUNST%20%26%20Jung%20Kook&gl=TH",
+        "source_url": "https://www.youtube.com/results?search_query=Love%20is%20Blind%20CODE%20KUNST%20%26%20Jung%20Kook&gl=TH",
+        "ai_verified": true,
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 7,
         "title": "Love Options - BESTie",
         "content": "Love Options - BESTie",
-        "heat": "🔥 🇹🇭 泰国站 实时 #10",
+        "heat": "🔥 🇹🇭 泰国站 实时 #7",
         "tshirt_opportunity": "提取「Love Options」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
         "opportunity": "提取「Love Options」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #10] 「Love Options」（K-Pop），发行/更新 2013-10-17。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #7] 「Love Options」（K-Pop），发行/更新 2013-10-17。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
         "link": "https://www.youtube.com/results?search_query=Love%20Options%20BESTie&gl=TH",
         "source_url": "https://www.youtube.com/results?search_query=Love%20Options%20BESTie&gl=TH",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 8,
+        "title": "close friend. - Maiyarap",
+        "content": "close friend. - Maiyarap",
+        "heat": "🔥 🇹🇭 泰国站 实时 #8",
+        "tshirt_opportunity": "提取「close friend.」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "opportunity": "提取「close friend.」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #8] 「close friend.」（Pop），发行/更新 2026-12-10。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+        "link": "https://www.youtube.com/results?search_query=close%20friend.%20Maiyarap&gl=TH",
+        "source_url": "https://www.youtube.com/results?search_query=close%20friend.%20Maiyarap&gl=TH",
+        "ai_verified": true,
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 9,
+        "title": "รอ SIS (TER) - DICEBLUE & DICE",
+        "content": "รอ SIS (TER) - DICEBLUE & DICE",
+        "heat": "🔥 🇹🇭 泰国站 实时 #9",
+        "tshirt_opportunity": "提取「รอ SIS (TER)」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "opportunity": "提取「รอ SIS (TER)」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #9] 「รอ SIS (TER)」（Pop），发行/更新 2026-10-08。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+        "link": "https://www.youtube.com/results?search_query=%E0%B8%A3%E0%B8%AD%20SIS%20%28TER%29%20DICEBLUE%20%26%20DICE&gl=TH",
+        "source_url": "https://www.youtube.com/results?search_query=%E0%B8%A3%E0%B8%AD%20SIS%20%28TER%29%20DICEBLUE%20%26%20DICE&gl=TH",
+        "ai_verified": true,
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 10,
+        "title": "Airdrop - BLVCKHEART",
+        "content": "Airdrop - BLVCKHEART",
+        "heat": "🔥 🇹🇭 泰国站 实时 #10",
+        "tshirt_opportunity": "提取「Airdrop」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "opportunity": "提取「Airdrop」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #10] 「Airdrop」（T-Pop），发行/更新 2025-08-17。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+        "link": "https://www.youtube.com/results?search_query=Airdrop%20BLVCKHEART&gl=TH",
+        "source_url": "https://www.youtube.com/results?search_query=Airdrop%20BLVCKHEART&gl=TH",
+        "ai_verified": true,
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 11,
-        "title": "Stuck - LANY",
-        "content": "Stuck - LANY",
+        "title": "The End Of The World (From “Avengers: Doomsday”) - SIENNA SPIRO",
+        "content": "The End Of The World (From “Avengers: Doomsday”) - SIENNA SPIRO",
         "heat": "🔥 🇹🇭 泰国站 实时 #11",
-        "tshirt_opportunity": "提取「Stuck」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "opportunity": "提取「Stuck」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "tshirt_opportunity": "提取「The End Of The Wor」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "opportunity": "提取「The End Of The Wor」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #11] 「Stuck」（Pop），发行/更新 2025-10-10。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-        "link": "https://www.youtube.com/results?search_query=Stuck%20LANY&gl=TH",
-        "source_url": "https://www.youtube.com/results?search_query=Stuck%20LANY&gl=TH",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #11] 「The End Of The World (From “Avengers: Doomsday”)」（Pop），发行/更新 2026-12-04。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+        "link": "https://www.youtube.com/results?search_query=The%20End%20Of%20The%20World%20%28From%20%E2%80%9CAvengers%3A%20Doomsday%E2%80%9D%29%20SIENNA%20SPIRO&gl=TH",
+        "source_url": "https://www.youtube.com/results?search_query=The%20End%20Of%20The%20World%20%28From%20%E2%80%9CAvengers%3A%20Doomsday%E2%80%9D%29%20SIENNA%20SPIRO&gl=TH",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 12,
-        "title": "我们俩 (RNB律动版) - 极音阁 & Ze Xiao",
-        "content": "我们俩 (RNB律动版) - 极音阁 & Ze Xiao",
+        "title": "เขียว เหลือง แดง (Get high) - PUN & THE TOYS",
+        "content": "เขียว เหลือง แดง (Get high) - PUN & THE TOYS",
         "heat": "🔥 🇹🇭 泰国站 实时 #12",
-        "tshirt_opportunity": "提取「我们俩 (RNB律动版)」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "opportunity": "提取「我们俩 (RNB律动版)」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "tshirt_opportunity": "提取「เขียว เหลือง แดง (」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "opportunity": "提取「เขียว เหลือง แดง (」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #12] 「我们俩 (RNB律动版)」（Mandopop），发行/更新 2026-02-22。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-        "link": "https://www.youtube.com/results?search_query=%E6%88%91%E4%BB%AC%E4%BF%A9%20%28RNB%E5%BE%8B%E5%8A%A8%E7%89%88%29%20%E6%9E%81%E9%9F%B3%E9%98%81%20%26%20Ze%20Xiao&gl=TH",
-        "source_url": "https://www.youtube.com/results?search_query=%E6%88%91%E4%BB%AC%E4%BF%A9%20%28RNB%E5%BE%8B%E5%8A%A8%E7%89%88%29%20%E6%9E%81%E9%9F%B3%E9%98%81%20%26%20Ze%20Xiao&gl=TH",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #12] 「เขียว เหลือง แดง (Get high)」（Pop），发行/更新 2026-10-08。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+        "link": "https://www.youtube.com/results?search_query=%E0%B9%80%E0%B8%82%E0%B8%B5%E0%B8%A2%E0%B8%A7%20%E0%B9%80%E0%B8%AB%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%87%20%E0%B9%81%E0%B8%94%E0%B8%87%20%28Get%20high%29%20PUN%20%26%20THE%20TOYS&gl=TH",
+        "source_url": "https://www.youtube.com/results?search_query=%E0%B9%80%E0%B8%82%E0%B8%B5%E0%B8%A2%E0%B8%A7%20%E0%B9%80%E0%B8%AB%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%87%20%E0%B9%81%E0%B8%94%E0%B8%87%20%28Get%20high%29%20PUN%20%26%20THE%20TOYS&gl=TH",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 13,
-        "title": "SWIM - BTS",
-        "content": "SWIM - BTS",
+        "title": "Desert Chant (from \"Dune: Part Three\") - Timothée Chalamet & Hans Zimmer",
+        "content": "Desert Chant (from \"Dune: Part Three\") - Timothée Chalamet & Hans Zimmer",
         "heat": "🔥 🇹🇭 泰国站 实时 #13",
-        "tshirt_opportunity": "提取「SWIM」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "opportunity": "提取「SWIM」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "tshirt_opportunity": "提取「Desert Chant (from」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "opportunity": "提取「Desert Chant (from」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #13] 「SWIM」（Pop），发行/更新 2026-03-20。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-        "link": "https://www.youtube.com/results?search_query=SWIM%20BTS&gl=TH",
-        "source_url": "https://www.youtube.com/results?search_query=SWIM%20BTS&gl=TH",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #13] 「Desert Chant (from \"Dune: Part Three\")」（Soundtrack），发行/更新 2026-10-20。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+        "link": "https://www.youtube.com/results?search_query=Desert%20Chant%20%28from%20%22Dune%3A%20Part%20Three%22%29%20Timoth%C3%A9e%20Chalamet%20%26%20Hans%20Zimmer&gl=TH",
+        "source_url": "https://www.youtube.com/results?search_query=Desert%20Chant%20%28from%20%22Dune%3A%20Part%20Three%22%29%20Timoth%C3%A9e%20Chalamet%20%26%20Hans%20Zimmer&gl=TH",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 14,
-        "title": "ไม่ได้ตั้งตัว (Without Goodbye) - BLVCKHEART",
-        "content": "ไม่ได้ตั้งตัว (Without Goodbye) - BLVCKHEART",
+        "title": "All I Want for Christmas Is You - Mariah Carey",
+        "content": "All I Want for Christmas Is You - Mariah Carey",
         "heat": "🔥 🇹🇭 泰国站 实时 #14",
-        "tshirt_opportunity": "提取「ไม่ได้ตั้งตัว (Wit」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "opportunity": "提取「ไม่ได้ตั้งตัว (Wit」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "tshirt_opportunity": "提取「All I Want for Chr」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "opportunity": "提取「All I Want for Chr」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #14] 「ไม่ได้ตั้งตัว (Without Goodbye)」（T-Pop），发行/更新 2026-12-18。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-        "link": "https://www.youtube.com/results?search_query=%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%95%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B8%95%E0%B8%B1%E0%B8%A7%20%28Without%20Goodbye%29%20BLVCKHEART&gl=TH",
-        "source_url": "https://www.youtube.com/results?search_query=%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%95%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B8%95%E0%B8%B1%E0%B8%A7%20%28Without%20Goodbye%29%20BLVCKHEART&gl=TH",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #14] 「All I Want for Christmas Is You」（Christmas: Pop），发行/更新 1994-10-28。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+        "link": "https://www.youtube.com/results?search_query=All%20I%20Want%20for%20Christmas%20Is%20You%20Mariah%20Carey&gl=TH",
+        "source_url": "https://www.youtube.com/results?search_query=All%20I%20Want%20for%20Christmas%20Is%20You%20Mariah%20Carey&gl=TH",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 15,
-        "title": "ไม่ได้เลวขนาดนั้น - PORZAX",
-        "content": "ไม่ได้เลวขนาดนั้น - PORZAX",
+        "title": "Stuck - LANY",
+        "content": "Stuck - LANY",
         "heat": "🔥 🇹🇭 泰国站 实时 #15",
-        "tshirt_opportunity": "提取「ไม่ได้เลวขนาดนั้น」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "opportunity": "提取「ไม่ได้เลวขนาดนั้น」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "tshirt_opportunity": "提取「Stuck」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "opportunity": "提取「Stuck」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #15] 「ไม่ได้เลวขนาดนั้น」（Hip-Hop/Rap），发行/更新 2026-09-17。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-        "link": "https://www.youtube.com/results?search_query=%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B9%80%E0%B8%A5%E0%B8%A7%E0%B8%82%E0%B8%99%E0%B8%B2%E0%B8%94%E0%B8%99%E0%B8%B1%E0%B9%89%E0%B8%99%20PORZAX&gl=TH",
-        "source_url": "https://www.youtube.com/results?search_query=%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B9%80%E0%B8%A5%E0%B8%A7%E0%B8%82%E0%B8%99%E0%B8%B2%E0%B8%94%E0%B8%99%E0%B8%B1%E0%B9%89%E0%B8%99%20PORZAX&gl=TH",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #15] 「Stuck」（Pop），发行/更新 2025-10-10。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+        "link": "https://www.youtube.com/results?search_query=Stuck%20LANY&gl=TH",
+        "source_url": "https://www.youtube.com/results?search_query=Stuck%20LANY&gl=TH",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 16,
@@ -4015,7 +4015,7 @@ window.DASHBOARD_DATA = {
         "link": "https://www.youtube.com/results?search_query=Enough%20Zhou%20Shen&gl=MY",
         "source_url": "https://www.youtube.com/results?search_query=Enough%20Zhou%20Shen&gl=MY",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 17,
@@ -4029,21 +4029,21 @@ window.DASHBOARD_DATA = {
         "link": "https://www.youtube.com/results?search_query=Sayangku%2C%20Cintaku%2C%20Manisku%20DJ%20fidel&gl=MY",
         "source_url": "https://www.youtube.com/results?search_query=Sayangku%2C%20Cintaku%2C%20Manisku%20DJ%20fidel&gl=MY",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 18,
-        "title": "Christmas Love - Jimin",
-        "content": "Christmas Love - Jimin",
+        "title": "The End Of The World (From “Avengers: Doomsday”) - SIENNA SPIRO",
+        "content": "The End Of The World (From “Avengers: Doomsday”) - SIENNA SPIRO",
         "heat": "🔥 🇲🇾 马来西亚站 实时 #3",
-        "tshirt_opportunity": "提取「Christmas Love」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "opportunity": "提取「Christmas Love」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "tshirt_opportunity": "提取「The End Of The Wor」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "opportunity": "提取「The End Of The Wor」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #3] 「Christmas Love」（K-Pop），发行/更新 2020-12-24。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-        "link": "https://www.youtube.com/results?search_query=Christmas%20Love%20Jimin&gl=MY",
-        "source_url": "https://www.youtube.com/results?search_query=Christmas%20Love%20Jimin&gl=MY",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #3] 「The End Of The World (From “Avengers: Doomsday”)」（Pop），发行/更新 2026-12-04。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+        "link": "https://www.youtube.com/results?search_query=The%20End%20Of%20The%20World%20%28From%20%E2%80%9CAvengers%3A%20Doomsday%E2%80%9D%29%20SIENNA%20SPIRO&gl=MY",
+        "source_url": "https://www.youtube.com/results?search_query=The%20End%20Of%20The%20World%20%28From%20%E2%80%9CAvengers%3A%20Doomsday%E2%80%9D%29%20SIENNA%20SPIRO&gl=MY",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 19,
@@ -4057,825 +4057,825 @@ window.DASHBOARD_DATA = {
         "link": "https://www.youtube.com/results?search_query=JD%20HABIBI%21%20NewFloz&gl=MY",
         "source_url": "https://www.youtube.com/results?search_query=JD%20HABIBI%21%20NewFloz&gl=MY",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 20,
-        "title": "The End Of The World (From “Avengers: Doomsday”) - SIENNA SPIRO",
-        "content": "The End Of The World (From “Avengers: Doomsday”) - SIENNA SPIRO",
+        "title": "Christmas Love - Jimin",
+        "content": "Christmas Love - Jimin",
         "heat": "🔥 🇲🇾 马来西亚站 实时 #5",
-        "tshirt_opportunity": "提取「The End Of The Wor」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "opportunity": "提取「The End Of The Wor」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "tshirt_opportunity": "提取「Christmas Love」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "opportunity": "提取「Christmas Love」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #5] 「The End Of The World (From “Avengers: Doomsday”)」（Pop），发行/更新 2026-12-04。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-        "link": "https://www.youtube.com/results?search_query=The%20End%20Of%20The%20World%20%28From%20%E2%80%9CAvengers%3A%20Doomsday%E2%80%9D%29%20SIENNA%20SPIRO&gl=MY",
-        "source_url": "https://www.youtube.com/results?search_query=The%20End%20Of%20The%20World%20%28From%20%E2%80%9CAvengers%3A%20Doomsday%E2%80%9D%29%20SIENNA%20SPIRO&gl=MY",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #5] 「Christmas Love」（K-Pop），发行/更新 2020-12-24。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+        "link": "https://www.youtube.com/results?search_query=Christmas%20Love%20Jimin&gl=MY",
+        "source_url": "https://www.youtube.com/results?search_query=Christmas%20Love%20Jimin&gl=MY",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 21,
-        "title": "Hong Kong (feat. 王菲季候風) - The Weeknd",
-        "content": "Hong Kong (feat. 王菲季候風) - The Weeknd",
-        "heat": "🔥 🇲🇾 马来西亚站 实时 #6",
-        "tshirt_opportunity": "提取「Hong Kong (feat. 王」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "opportunity": "提取「Hong Kong (feat. 王」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #6] 「Hong Kong (feat. 王菲季候風)」（R&B/Soul），发行/更新 2026-10-31。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-        "link": "https://www.youtube.com/results?search_query=Hong%20Kong%20%28feat.%20%E7%8E%8B%E8%8F%B2%E5%AD%A3%E5%80%99%E9%A2%A8%29%20The%20Weeknd&gl=MY",
-        "source_url": "https://www.youtube.com/results?search_query=Hong%20Kong%20%28feat.%20%E7%8E%8B%E8%8F%B2%E5%AD%A3%E5%80%99%E9%A2%A8%29%20The%20Weeknd&gl=MY",
-        "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 22,
         "title": "Great Expectation - SIENNA SPIRO",
         "content": "Great Expectation - SIENNA SPIRO",
-        "heat": "🔥 🇲🇾 马来西亚站 实时 #7",
+        "heat": "🔥 🇲🇾 马来西亚站 实时 #6",
         "tshirt_opportunity": "提取「Great Expectation」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
         "opportunity": "提取「Great Expectation」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #7] 「Great Expectation」（Pop），发行/更新 2026-07-02。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #6] 「Great Expectation」（Pop），发行/更新 2026-07-02。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
         "link": "https://www.youtube.com/results?search_query=Great%20Expectation%20SIENNA%20SPIRO&gl=MY",
         "source_url": "https://www.youtube.com/results?search_query=Great%20Expectation%20SIENNA%20SPIRO&gl=MY",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 22,
+        "title": "SWIM - BTS",
+        "content": "SWIM - BTS",
+        "heat": "🔥 🇲🇾 马来西亚站 实时 #7",
+        "tshirt_opportunity": "提取「SWIM」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "opportunity": "提取「SWIM」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #7] 「SWIM」（Pop），发行/更新 2026-03-20。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+        "link": "https://www.youtube.com/results?search_query=SWIM%20BTS&gl=MY",
+        "source_url": "https://www.youtube.com/results?search_query=SWIM%20BTS&gl=MY",
+        "ai_verified": true,
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 23,
-        "title": "I NEED U - BTS",
-        "content": "I NEED U - BTS",
+        "title": "白日梦醒 - Jordan Chan",
+        "content": "白日梦醒 - Jordan Chan",
         "heat": "🔥 🇲🇾 马来西亚站 实时 #8",
-        "tshirt_opportunity": "提取「I NEED U」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "opportunity": "提取「I NEED U」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "tshirt_opportunity": "提取「白日梦醒」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "opportunity": "提取「白日梦醒」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #8] 「I NEED U」（K-Pop），发行/更新 2015-04-29。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-        "link": "https://www.youtube.com/results?search_query=I%20NEED%20U%20BTS&gl=MY",
-        "source_url": "https://www.youtube.com/results?search_query=I%20NEED%20U%20BTS&gl=MY",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #8] 「白日梦醒」（Mandopop），发行/更新 2026-12-17。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+        "link": "https://www.youtube.com/results?search_query=%E7%99%BD%E6%97%A5%E6%A2%A6%E9%86%92%20Jordan%20Chan&gl=MY",
+        "source_url": "https://www.youtube.com/results?search_query=%E7%99%BD%E6%97%A5%E6%A2%A6%E9%86%92%20Jordan%20Chan&gl=MY",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 24,
-        "title": "Keranamu Kekasih - Illa Sabry",
-        "content": "Keranamu Kekasih - Illa Sabry",
+        "title": "Haram - Dayang Nurfaizah & Hael Husaini",
+        "content": "Haram - Dayang Nurfaizah & Hael Husaini",
         "heat": "🔥 🇲🇾 马来西亚站 实时 #9",
-        "tshirt_opportunity": "提取「Keranamu Kekasih」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "opportunity": "提取「Keranamu Kekasih」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "tshirt_opportunity": "提取「Haram」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "opportunity": "提取「Haram」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #9] 「Keranamu Kekasih」（Malaysian Pop），发行/更新 2024-12-13。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-        "link": "https://www.youtube.com/results?search_query=Keranamu%20Kekasih%20Illa%20Sabry&gl=MY",
-        "source_url": "https://www.youtube.com/results?search_query=Keranamu%20Kekasih%20Illa%20Sabry&gl=MY",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #9] 「Haram」（Pop），发行/更新 2018-04-13。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+        "link": "https://www.youtube.com/results?search_query=Haram%20Dayang%20Nurfaizah%20%26%20Hael%20Husaini&gl=MY",
+        "source_url": "https://www.youtube.com/results?search_query=Haram%20Dayang%20Nurfaizah%20%26%20Hael%20Husaini&gl=MY",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 25,
-        "title": "Babydoll - Jamie Miller",
-        "content": "Babydoll - Jamie Miller",
+        "title": "Selesa - Hael Husaini",
+        "content": "Selesa - Hael Husaini",
         "heat": "🔥 🇲🇾 马来西亚站 实时 #10",
-        "tshirt_opportunity": "提取「Babydoll」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "opportunity": "提取「Babydoll」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "tshirt_opportunity": "提取「Selesa」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "opportunity": "提取「Selesa」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #10] 「Babydoll」（Pop），发行/更新 2026-08-07。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-        "link": "https://www.youtube.com/results?search_query=Babydoll%20Jamie%20Miller&gl=MY",
-        "source_url": "https://www.youtube.com/results?search_query=Babydoll%20Jamie%20Miller&gl=MY",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #10] 「Selesa」（Pop），发行/更新 2026-10-30。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+        "link": "https://www.youtube.com/results?search_query=Selesa%20Hael%20Husaini&gl=MY",
+        "source_url": "https://www.youtube.com/results?search_query=Selesa%20Hael%20Husaini&gl=MY",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 26,
-        "title": "Negoro Angin - Muslih Fvnky",
-        "content": "Negoro Angin - Muslih Fvnky",
+        "title": "Overboard x Just A Dream - Larsimon",
+        "content": "Overboard x Just A Dream - Larsimon",
         "heat": "🔥 🇲🇾 马来西亚站 实时 #11",
-        "tshirt_opportunity": "提取「Negoro Angin」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "opportunity": "提取「Negoro Angin」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "tshirt_opportunity": "提取「Overboard x Just A」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "opportunity": "提取「Overboard x Just A」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #11] 「Negoro Angin」（Electronic），发行/更新 2026-08-26。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-        "link": "https://www.youtube.com/results?search_query=Negoro%20Angin%20Muslih%20Fvnky&gl=MY",
-        "source_url": "https://www.youtube.com/results?search_query=Negoro%20Angin%20Muslih%20Fvnky&gl=MY",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #11] 「Overboard x Just A Dream」（Alternative），发行/更新 2026-11-14。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+        "link": "https://www.youtube.com/results?search_query=Overboard%20x%20Just%20A%20Dream%20Larsimon&gl=MY",
+        "source_url": "https://www.youtube.com/results?search_query=Overboard%20x%20Just%20A%20Dream%20Larsimon&gl=MY",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 27,
-        "title": "Love Shot - EXO",
-        "content": "Love Shot - EXO",
+        "title": "Hong Kong (feat. 王菲季候風) - The Weeknd",
+        "content": "Hong Kong (feat. 王菲季候風) - The Weeknd",
         "heat": "🔥 🇲🇾 马来西亚站 实时 #12",
-        "tshirt_opportunity": "提取「Love Shot」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "opportunity": "提取「Love Shot」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "tshirt_opportunity": "提取「Hong Kong (feat. 王」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "opportunity": "提取「Hong Kong (feat. 王」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #12] 「Love Shot」（K-Pop），发行/更新 2018-12-13。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-        "link": "https://www.youtube.com/results?search_query=Love%20Shot%20EXO&gl=MY",
-        "source_url": "https://www.youtube.com/results?search_query=Love%20Shot%20EXO&gl=MY",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #12] 「Hong Kong (feat. 王菲季候風)」（R&B/Soul），发行/更新 2026-10-31。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+        "link": "https://www.youtube.com/results?search_query=Hong%20Kong%20%28feat.%20%E7%8E%8B%E8%8F%B2%E5%AD%A3%E5%80%99%E9%A2%A8%29%20The%20Weeknd&gl=MY",
+        "source_url": "https://www.youtube.com/results?search_query=Hong%20Kong%20%28feat.%20%E7%8E%8B%E8%8F%B2%E5%AD%A3%E5%80%99%E9%A2%A8%29%20The%20Weeknd&gl=MY",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 28,
-        "title": "Exotic (feat. Pitbull) - Priyanka Chopra",
-        "content": "Exotic (feat. Pitbull) - Priyanka Chopra",
+        "title": "慌啥子嘛 - 村口吴老二",
+        "content": "慌啥子嘛 - 村口吴老二",
         "heat": "🔥 🇲🇾 马来西亚站 实时 #13",
-        "tshirt_opportunity": "提取「Exotic (feat. Pitb」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "opportunity": "提取「Exotic (feat. Pitb」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "tshirt_opportunity": "提取「慌啥子嘛」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "opportunity": "提取「慌啥子嘛」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #13] 「Exotic (feat. Pitbull)」（Pop），发行/更新 2013-07-09。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-        "link": "https://www.youtube.com/results?search_query=Exotic%20%28feat.%20Pitbull%29%20Priyanka%20Chopra&gl=MY",
-        "source_url": "https://www.youtube.com/results?search_query=Exotic%20%28feat.%20Pitbull%29%20Priyanka%20Chopra&gl=MY",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #13] 「慌啥子嘛」（Mandopop），发行/更新 2026-09-30。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+        "link": "https://www.youtube.com/results?search_query=%E6%85%8C%E5%95%A5%E5%AD%90%E5%98%9B%20%E6%9D%91%E5%8F%A3%E5%90%B4%E8%80%81%E4%BA%8C&gl=MY",
+        "source_url": "https://www.youtube.com/results?search_query=%E6%85%8C%E5%95%A5%E5%AD%90%E5%98%9B%20%E6%9D%91%E5%8F%A3%E5%90%B4%E8%80%81%E4%BA%8C&gl=MY",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 29,
-        "title": "花开忘忧 - Zhou Shen",
-        "content": "花开忘忧 - Zhou Shen",
+        "title": "Flower In A Hurricane - Justice, SZA, Tame Impala & King Gizzard & The Lizard Wizard",
+        "content": "Flower In A Hurricane - Justice, SZA, Tame Impala & King Gizzard & The Lizard Wizard",
         "heat": "🔥 🇲🇾 马来西亚站 实时 #14",
-        "tshirt_opportunity": "提取「花开忘忧」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "opportunity": "提取「花开忘忧」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #14] 「花开忘忧」（Mandopop），发行/更新 2022-09-10。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-        "link": "https://www.youtube.com/results?search_query=%E8%8A%B1%E5%BC%80%E5%BF%98%E5%BF%A7%20Zhou%20Shen&gl=MY",
-        "source_url": "https://www.youtube.com/results?search_query=%E8%8A%B1%E5%BC%80%E5%BF%98%E5%BF%A7%20Zhou%20Shen&gl=MY",
-        "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 30,
-        "title": "Flower In A Hurricane - Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
-        "content": "Flower In A Hurricane - Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
-        "heat": "🔥 🇲🇾 马来西亚站 实时 #15",
         "tshirt_opportunity": "提取「Flower In A Hurric」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
         "opportunity": "提取「Flower In A Hurric」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #15] 「Flower In A Hurricane」（Alternative），发行/更新 2026-11-20。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-        "link": "https://www.youtube.com/results?search_query=Flower%20In%20A%20Hurricane%20Justice%2C%20SZA%2C%20King%20Gizzard%20%26%20The%20Lizard%20Wizard%20%26%20Tame%20Impala&gl=MY",
-        "source_url": "https://www.youtube.com/results?search_query=Flower%20In%20A%20Hurricane%20Justice%2C%20SZA%2C%20King%20Gizzard%20%26%20The%20Lizard%20Wizard%20%26%20Tame%20Impala&gl=MY",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #14] 「Flower In A Hurricane」（Electronic），发行/更新 2026-10-15。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+        "link": "https://www.youtube.com/results?search_query=Flower%20In%20A%20Hurricane%20Justice%2C%20SZA%2C%20Tame%20Impala%20%26%20King%20Gizzard%20%26%20The%20Lizard%20Wizard&gl=MY",
+        "source_url": "https://www.youtube.com/results?search_query=Flower%20In%20A%20Hurricane%20Justice%2C%20SZA%2C%20Tame%20Impala%20%26%20King%20Gizzard%20%26%20The%20Lizard%20Wizard&gl=MY",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 30,
+        "title": "Helena - My Chemical Romance",
+        "content": "Helena - My Chemical Romance",
+        "heat": "🔥 🇲🇾 马来西亚站 实时 #15",
+        "tshirt_opportunity": "提取「Helena」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "opportunity": "提取「Helena」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #15] 「Helena」（Alternative），发行/更新 2004-06-08。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+        "link": "https://www.youtube.com/results?search_query=Helena%20My%20Chemical%20Romance&gl=MY",
+        "source_url": "https://www.youtube.com/results?search_query=Helena%20My%20Chemical%20Romance&gl=MY",
+        "ai_verified": true,
+        "normalized_at": "2026-12-24 16:01:31"
       }
     ],
     "📈 泰马实时热搜飙升 (Google Trends TH/MY)": [
       {
         "rank": 1,
-        "title": "[🇹🇭 泰国] ซาอุดิอาระเบีย ซูเปอร์ คัพ",
-        "content": "[🇹🇭 泰国] ซาอุดิอาระเบีย ซูเปอร์ คัพ",
+        "title": "[🇹🇭 泰国] happy new year",
+        "content": "[🇹🇭 泰国] happy new year",
         "heat": "📈 🇹🇭 泰国 实时热搜 100+",
         "tshirt_opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国实时飙升] 今日热搜词「ซาอุดิอาระเบีย ซูเปอร์ คัพ」（搜索量 100+）。关联新闻：Shock for Al-Hilal fans: unprecedented record。若涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
-        "link": "https://www.google.com/search?q=%E0%B8%8B%E0%B8%B2%E0%B8%AD%E0%B8%B8%E0%B8%94%E0%B8%B4%E0%B8%AD%E0%B8%B2%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%9A%E0%B8%B5%E0%B8%A2%20%E0%B8%8B%E0%B8%B9%E0%B9%80%E0%B8%9B%E0%B8%AD%E0%B8%A3%E0%B9%8C%20%E0%B8%84%E0%B8%B1%E0%B8%9E&gl=th",
-        "source_url": "https://www.google.com/search?q=%E0%B8%8B%E0%B8%B2%E0%B8%AD%E0%B8%B8%E0%B8%94%E0%B8%B4%E0%B8%AD%E0%B8%B2%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%9A%E0%B8%B5%E0%B8%A2%20%E0%B8%8B%E0%B8%B9%E0%B9%80%E0%B8%9B%E0%B8%AD%E0%B8%A3%E0%B9%8C%20%E0%B8%84%E0%B8%B1%E0%B8%9E&gl=th",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国实时飙升] 今日热搜词「happy new year」（搜索量 100+）。关联新闻：Choose Something For Every Letter In \"Happy N。若涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
+        "link": "https://www.google.com/search?q=happy%20new%20year&gl=th",
+        "source_url": "https://www.google.com/search?q=happy%20new%20year&gl=th",
         "ai_verified": true,
         "opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 2,
-        "title": "[🇹🇭 泰国] อัลอะฮ์ลีอัสซะอูดี พบ อัล นาสร์ ริยาด",
-        "content": "[🇹🇭 泰国] อัลอะฮ์ลีอัสซะอูดี พบ อัล นาสร์ ริยาด",
-        "heat": "📈 🇹🇭 泰国 实时热搜 2000+",
+        "title": "[🇹🇭 泰国] งบประมาณ",
+        "content": "[🇹🇭 泰国] งบประมาณ",
+        "heat": "📈 🇹🇭 泰国 实时热搜 200+",
         "tshirt_opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国实时飙升] 今日热搜词「อัลอะฮ์ลีอัสซะอูดี พบ อัล นาสร์ ริยาด」（搜索量 2000+）。关联新闻：Al Ahli vs Al Nassr Live Updates: Al-Ghamdi s。若涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
-        "link": "https://www.google.com/search?q=%E0%B8%AD%E0%B8%B1%E0%B8%A5%E0%B8%AD%E0%B8%B0%E0%B8%AE%E0%B9%8C%E0%B8%A5%E0%B8%B5%E0%B8%AD%E0%B8%B1%E0%B8%AA%E0%B8%8B%E0%B8%B0%E0%B8%AD%E0%B8%B9%E0%B8%94%E0%B8%B5%20%E0%B8%9E%E0%B8%9A%20%E0%B8%AD%E0%B8%B1%E0%B8%A5%20%E0%B8%99%E0%B8%B2%E0%B8%AA%E0%B8%A3%E0%B9%8C%20%E0%B8%A3%E0%B8%B4%E0%B8%A2%E0%B8%B2%E0%B8%94&gl=th",
-        "source_url": "https://www.google.com/search?q=%E0%B8%AD%E0%B8%B1%E0%B8%A5%E0%B8%AD%E0%B8%B0%E0%B8%AE%E0%B9%8C%E0%B8%A5%E0%B8%B5%E0%B8%AD%E0%B8%B1%E0%B8%AA%E0%B8%8B%E0%B8%B0%E0%B8%AD%E0%B8%B9%E0%B8%94%E0%B8%B5%20%E0%B8%9E%E0%B8%9A%20%E0%B8%AD%E0%B8%B1%E0%B8%A5%20%E0%B8%99%E0%B8%B2%E0%B8%AA%E0%B8%A3%E0%B9%8C%20%E0%B8%A3%E0%B8%B4%E0%B8%A2%E0%B8%B2%E0%B8%94&gl=th",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国实时飙升] 今日热搜词「งบประมาณ」（搜索量 200+）。关联新闻：ครม. เคาะกรอบงบปี 71 เข้มลดรายจ่ายประจำ ชะลอบ。若涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
+        "link": "https://www.google.com/search?q=%E0%B8%87%E0%B8%9A%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%B2%E0%B8%93&gl=th",
+        "source_url": "https://www.google.com/search?q=%E0%B8%87%E0%B8%9A%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%B2%E0%B8%93&gl=th",
         "ai_verified": true,
         "opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 3,
-        "title": "[🇹🇭 泰国] อัลนาสเซอร์",
-        "content": "[🇹🇭 泰国] อัลนาสเซอร์",
-        "heat": "📈 🇹🇭 泰国 实时热搜 500+",
-        "tshirt_opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国实时飙升] 今日热搜词「อัลนาสเซอร์」（搜索量 500+）。关联新闻：LIVE ดูบอลสด อัล อาห์ลี พบ อัล นาสเซอร์ สด ซา。若涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
-        "link": "https://www.google.com/search?q=%E0%B8%AD%E0%B8%B1%E0%B8%A5%E0%B8%99%E0%B8%B2%E0%B8%AA%E0%B9%80%E0%B8%8B%E0%B8%AD%E0%B8%A3%E0%B9%8C&gl=th",
-        "source_url": "https://www.google.com/search?q=%E0%B8%AD%E0%B8%B1%E0%B8%A5%E0%B8%99%E0%B8%B2%E0%B8%AA%E0%B9%80%E0%B8%8B%E0%B8%AD%E0%B8%A3%E0%B9%8C&gl=th",
-        "ai_verified": true,
-        "opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 4,
-        "title": "[🇹🇭 泰国] เวียดนาม",
-        "content": "[🇹🇭 泰国] เวียดนาม",
-        "heat": "📈 🇹🇭 泰国 实时热搜 200+",
-        "tshirt_opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国实时飙升] 今日热搜词「เวียดนาม」（搜索量 200+）。关联新闻：เวียดนามชงเลื่อนเปิด ‘สนามบินลองถั่ญ’ เป็นเดื。若涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
-        "link": "https://www.google.com/search?q=%E0%B9%80%E0%B8%A7%E0%B8%B5%E0%B8%A2%E0%B8%94%E0%B8%99%E0%B8%B2%E0%B8%A1&gl=th",
-        "source_url": "https://www.google.com/search?q=%E0%B9%80%E0%B8%A7%E0%B8%B5%E0%B8%A2%E0%B8%94%E0%B8%99%E0%B8%B2%E0%B8%A1&gl=th",
-        "ai_verified": true,
-        "opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 5,
-        "title": "[🇹🇭 泰国] หวยลาว23/12/69",
-        "content": "[🇹🇭 泰国] หวยลาว23/12/69",
-        "heat": "📈 🇹🇭 泰国 实时热搜 5000+",
-        "tshirt_opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国实时飙升] 今日热搜词「หวยลาว23/12/69」（搜索量 5000+）。关联新闻：หวยลาววันนี้ 23 ธันวาคม 2569 ตรวจผลหวยลาว หวย。若涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
-        "link": "https://www.google.com/search?q=%E0%B8%AB%E0%B8%A7%E0%B8%A2%E0%B8%A5%E0%B8%B2%E0%B8%A723/12/69&gl=th",
-        "source_url": "https://www.google.com/search?q=%E0%B8%AB%E0%B8%A7%E0%B8%A2%E0%B8%A5%E0%B8%B2%E0%B8%A723/12/69&gl=th",
-        "ai_verified": true,
-        "opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 6,
-        "title": "[🇹🇭 泰国] อีเห็นโอว์สตัน",
-        "content": "[🇹🇭 泰国] อีเห็นโอว์สตัน",
-        "heat": "📈 🇹🇭 泰国 实时热搜 200+",
-        "tshirt_opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国实时飙升] 今日热搜词「อีเห็นโอว์สตัน」（搜索量 200+）。关联新闻：ครั้งแรกในไทย พบ “อีเห็นโอว์สตัน” สัตว์ป่าหาย。若涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
-        "link": "https://www.google.com/search?q=%E0%B8%AD%E0%B8%B5%E0%B9%80%E0%B8%AB%E0%B9%87%E0%B8%99%E0%B9%82%E0%B8%AD%E0%B8%A7%E0%B9%8C%E0%B8%AA%E0%B8%95%E0%B8%B1%E0%B8%99&gl=th",
-        "source_url": "https://www.google.com/search?q=%E0%B8%AD%E0%B8%B5%E0%B9%80%E0%B8%AB%E0%B9%87%E0%B8%99%E0%B9%82%E0%B8%AD%E0%B8%A7%E0%B9%8C%E0%B8%AA%E0%B8%95%E0%B8%B1%E0%B8%99&gl=th",
-        "ai_verified": true,
-        "opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 7,
-        "title": "[🇹🇭 泰国] super full moon",
-        "content": "[🇹🇭 泰国] super full moon",
-        "heat": "📈 🇹🇭 泰国 实时热搜 500+",
-        "tshirt_opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国实时飙升] 今日热搜词「super full moon」（搜索量 500+）。关联新闻：นับตั้งแต่ปี 1787! “ซูเปอร์ฟูลมูน” คืนคริสต์ม。若涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
-        "link": "https://www.google.com/search?q=super%20full%20moon&gl=th",
-        "source_url": "https://www.google.com/search?q=super%20full%20moon&gl=th",
-        "ai_verified": true,
-        "opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 8,
-        "title": "[🇹🇭 泰国] ตารางคะแนนไทยลีก",
-        "content": "[🇹🇭 泰国] ตารางคะแนนไทยลีก",
-        "heat": "📈 🇹🇭 泰国 实时热搜 2000+",
-        "tshirt_opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国实时飙升] 今日热搜词「ตารางคะแนนไทยลีก」（搜索量 2000+）。关联新闻：ตารางคะแนน ไทยลีก BYD SEALION 6 ลีก 1 ฤดูกาล 。若涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
-        "link": "https://www.google.com/search?q=%E0%B8%95%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B8%B0%E0%B9%81%E0%B8%99%E0%B8%99%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%A5%E0%B8%B5%E0%B8%81&gl=th",
-        "source_url": "https://www.google.com/search?q=%E0%B8%95%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B8%B0%E0%B9%81%E0%B8%99%E0%B8%99%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%A5%E0%B8%B5%E0%B8%81&gl=th",
-        "ai_verified": true,
-        "opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 9,
-        "title": "[🇹🇭 泰国] สสบุญญาพร",
-        "content": "[🇹🇭 泰国] สสบุญญาพร",
-        "heat": "📈 🇹🇭 泰国 实时热搜 500+",
-        "tshirt_opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国实时飙升] 今日热搜词「สสบุญญาพร」（搜索量 500+）。关联新闻：ป.ป.ช. ฟัน “บุญญาพร” อดีต สส. จัดสัมมนาเท็จ แ。若涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
-        "link": "https://www.google.com/search?q=%E0%B8%AA%E0%B8%AA%E0%B8%9A%E0%B8%B8%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%9E%E0%B8%A3&gl=th",
-        "source_url": "https://www.google.com/search?q=%E0%B8%AA%E0%B8%AA%E0%B8%9A%E0%B8%B8%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%9E%E0%B8%A3&gl=th",
-        "ai_verified": true,
-        "opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 10,
-        "title": "[🇹🇭 泰国] อาฒยา ฐิติกุล",
-        "content": "[🇹🇭 泰国] อาฒยา ฐิติกุล",
+        "title": "[🇹🇭 泰国] นิคเคอิ 225",
+        "content": "[🇹🇭 泰国] นิคเคอิ 225",
         "heat": "📈 🇹🇭 泰国 实时热搜 100+",
         "tshirt_opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国实时飙升] 今日热搜词「อาฒยา ฐิติกุล」（搜索量 100+）。关联新闻：2026 ปีที่แทบไม่มีอะไรให้ต้องพิสูจน์ของ จีโน่。若涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
-        "link": "https://www.google.com/search?q=%E0%B8%AD%E0%B8%B2%E0%B8%92%E0%B8%A2%E0%B8%B2%20%E0%B8%90%E0%B8%B4%E0%B8%95%E0%B8%B4%E0%B8%81%E0%B8%B8%E0%B8%A5&gl=th",
-        "source_url": "https://www.google.com/search?q=%E0%B8%AD%E0%B8%B2%E0%B8%92%E0%B8%A2%E0%B8%B2%20%E0%B8%90%E0%B8%B4%E0%B8%95%E0%B8%B4%E0%B8%81%E0%B8%B8%E0%B8%A5&gl=th",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国实时飙升] 今日热搜词「นิคเคอิ 225」（搜索量 100+）。关联新闻：Trump says chip export control bill could ign。若涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
+        "link": "https://www.google.com/search?q=%E0%B8%99%E0%B8%B4%E0%B8%84%E0%B9%80%E0%B8%84%E0%B8%AD%E0%B8%B4%20225&gl=th",
+        "source_url": "https://www.google.com/search?q=%E0%B8%99%E0%B8%B4%E0%B8%84%E0%B9%80%E0%B8%84%E0%B8%AD%E0%B8%B4%20225&gl=th",
         "ai_verified": true,
         "opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 4,
+        "title": "[🇹🇭 泰国] พิธีกรพีเค",
+        "content": "[🇹🇭 泰国] พิธีกรพีเค",
+        "heat": "📈 🇹🇭 泰国 实时热搜 100+",
+        "tshirt_opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国实时飙升] 今日热搜词「พิธีกรพีเค」（搜索量 100+）。当地社媒高讨论度事件。若涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
+        "link": "https://www.google.com/search?q=%E0%B8%9E%E0%B8%B4%E0%B8%98%E0%B8%B5%E0%B8%81%E0%B8%A3%E0%B8%9E%E0%B8%B5%E0%B9%80%E0%B8%84&gl=th",
+        "source_url": "https://www.google.com/search?q=%E0%B8%9E%E0%B8%B4%E0%B8%98%E0%B8%B5%E0%B8%81%E0%B8%A3%E0%B8%9E%E0%B8%B5%E0%B9%80%E0%B8%84&gl=th",
+        "ai_verified": true,
+        "opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 5,
+        "title": "[🇹🇭 泰国] clippers vs warriors",
+        "content": "[🇹🇭 泰国] clippers vs warriors",
+        "heat": "📈 🇹🇭 泰国 实时热搜 100+",
+        "tshirt_opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国实时飙升] 今日热搜词「clippers vs warriors」（搜索量 100+）。关联新闻：What we learned as injured Steph Curry starts。若涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
+        "link": "https://www.google.com/search?q=clippers%20vs%20warriors&gl=th",
+        "source_url": "https://www.google.com/search?q=clippers%20vs%20warriors&gl=th",
+        "ai_verified": true,
+        "opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 6,
+        "title": "[🇹🇭 泰国] เตอร์กิช คัพ",
+        "content": "[🇹🇭 泰国] เตอร์กิช คัพ",
+        "heat": "📈 🇹🇭 泰国 实时热搜 100+",
+        "tshirt_opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国实时飙升] 今日热搜词「เตอร์กิช คัพ」（搜索量 100+）。关联新闻：Jayden Oosterwolde, back on the field after 1。若涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
+        "link": "https://www.google.com/search?q=%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%81%E0%B8%B4%E0%B8%8A%20%E0%B8%84%E0%B8%B1%E0%B8%9E&gl=th",
+        "source_url": "https://www.google.com/search?q=%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%81%E0%B8%B4%E0%B8%8A%20%E0%B8%84%E0%B8%B1%E0%B8%9E&gl=th",
+        "ai_verified": true,
+        "opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 7,
+        "title": "[🇹🇭 泰国] lakers vs nuggets",
+        "content": "[🇹🇭 泰国] lakers vs nuggets",
+        "heat": "📈 🇹🇭 泰国 实时热搜 200+",
+        "tshirt_opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国实时飙升] 今日热搜词「lakers vs nuggets」（搜索量 200+）。关联新闻：Nikola Jokic applauds ‘partner in crime’ Jama。若涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
+        "link": "https://www.google.com/search?q=lakers%20vs%20nuggets&gl=th",
+        "source_url": "https://www.google.com/search?q=lakers%20vs%20nuggets&gl=th",
+        "ai_verified": true,
+        "opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 8,
+        "title": "[🇹🇭 泰国] เลเกอส์ พบ นักเก็ตส์",
+        "content": "[🇹🇭 泰国] เลเกอส์ พบ นักเก็ตส์",
+        "heat": "📈 🇹🇭 泰国 实时热搜 500+",
+        "tshirt_opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国实时飙升] 今日热搜词「เลเกอส์ พบ นักเก็ตส์」（搜索量 500+）。关联新闻：Lakers' Luka Doncic injures right quad agains。若涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
+        "link": "https://www.google.com/search?q=%E0%B9%80%E0%B8%A5%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%AA%E0%B9%8C%20%E0%B8%9E%E0%B8%9A%20%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B9%80%E0%B8%81%E0%B9%87%E0%B8%95%E0%B8%AA%E0%B9%8C&gl=th",
+        "source_url": "https://www.google.com/search?q=%E0%B9%80%E0%B8%A5%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%AA%E0%B9%8C%20%E0%B8%9E%E0%B8%9A%20%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B9%80%E0%B8%81%E0%B9%87%E0%B8%95%E0%B8%AA%E0%B9%8C&gl=th",
+        "ai_verified": true,
+        "opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 9,
+        "title": "[🇹🇭 泰国] kex",
+        "content": "[🇹🇭 泰国] kex",
+        "heat": "📈 🇹🇭 泰国 实时热搜 100+",
+        "tshirt_opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国实时飙升] 今日热搜词「kex」（搜索量 100+）。关联新闻：Musk's SpaceX says it restricted Starlink in 。若涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
+        "link": "https://www.google.com/search?q=kex&gl=th",
+        "source_url": "https://www.google.com/search?q=kex&gl=th",
+        "ai_verified": true,
+        "opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 10,
+        "title": "[🇹🇭 泰国] กพ",
+        "content": "[🇹🇭 泰国] กพ",
+        "heat": "📈 🇹🇭 泰国 实时热搜 200+",
+        "tshirt_opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国实时飙升] 今日热搜词「กพ」（搜索量 200+）。当地社媒高讨论度事件。若涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
+        "link": "https://www.google.com/search?q=%E0%B8%81%E0%B8%9E&gl=th",
+        "source_url": "https://www.google.com/search?q=%E0%B8%81%E0%B8%9E&gl=th",
+        "ai_verified": true,
+        "opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 11,
-        "title": "[🇲🇾 马来] al-nassr fc",
-        "content": "[🇲🇾 马来] al-nassr fc",
-        "heat": "📈 🇲🇾 马来 实时热搜 100+",
+        "title": "[🇲🇾 马来] jewel changi airport",
+        "content": "[🇲🇾 马来] jewel changi airport",
+        "heat": "📈 🇲🇾 马来 实时热搜 200+",
         "tshirt_opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来实时飙升] 今日热搜词「al-nassr fc」（搜索量 100+）。关联新闻：Who is Rakan Al-Ghamdi? Al Nassr youngster sc。若涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
-        "link": "https://www.google.com/search?q=al-nassr%20fc&gl=my",
-        "source_url": "https://www.google.com/search?q=al-nassr%20fc&gl=my",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来实时飙升] 今日热搜词「jewel changi airport」（搜索量 200+）。关联新闻：Man took phone left behind in Jewel Changi Ai。若涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
+        "link": "https://www.google.com/search?q=jewel%20changi%20airport&gl=my",
+        "source_url": "https://www.google.com/search?q=jewel%20changi%20airport&gl=my",
         "ai_verified": true,
         "opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 12,
-        "title": "[🇲🇾 马来] christmas eve",
-        "content": "[🇲🇾 马来] christmas eve",
-        "heat": "📈 🇲🇾 马来 实时热搜 200+",
+        "title": "[🇲🇾 马来] ayob khan mydin pitchay",
+        "content": "[🇲🇾 马来] ayob khan mydin pitchay",
+        "heat": "📈 🇲🇾 马来 实时热搜 2000+",
         "tshirt_opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来实时飙升] 今日热搜词「christmas eve」（搜索量 200+）。关联新闻：150 million on alert as deadly cross-country 。若涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
-        "link": "https://www.google.com/search?q=christmas%20eve&gl=my",
-        "source_url": "https://www.google.com/search?q=christmas%20eve&gl=my",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来实时飙升] 今日热搜词「ayob khan mydin pitchay」（搜索量 2000+）。关联新闻：Rafizi sahut cabaran Ayob, akan buat sidang m。若涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
+        "link": "https://www.google.com/search?q=ayob%20khan%20mydin%20pitchay&gl=my",
+        "source_url": "https://www.google.com/search?q=ayob%20khan%20mydin%20pitchay&gl=my",
         "ai_verified": true,
         "opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 13,
-        "title": "[🇲🇾 马来] cliff booth",
-        "content": "[🇲🇾 马来] cliff booth",
-        "heat": "📈 🇲🇾 马来 实时热搜 100+",
+        "title": "[🇲🇾 马来] rhb",
+        "content": "[🇲🇾 马来] rhb",
+        "heat": "📈 🇲🇾 马来 实时热搜 2000+",
         "tshirt_opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来实时飙升] 今日热搜词「cliff booth」（搜索量 100+）。关联新闻：‘The Further Mis-Adventures of Cliff Booth’: 。若涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
-        "link": "https://www.google.com/search?q=cliff%20booth&gl=my",
-        "source_url": "https://www.google.com/search?q=cliff%20booth&gl=my",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来实时飙升] 今日热搜词「rhb」（搜索量 2000+）。关联新闻：FBM KLCI extends gains in subdued Christmas E。若涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
+        "link": "https://www.google.com/search?q=rhb&gl=my",
+        "source_url": "https://www.google.com/search?q=rhb&gl=my",
         "ai_verified": true,
         "opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 14,
-        "title": "[🇲🇾 马来] al ahli saudi fc lwn al-nassr",
-        "content": "[🇲🇾 马来] al ahli saudi fc lwn al-nassr",
-        "heat": "📈 🇲🇾 马来 实时热搜 1000+",
-        "tshirt_opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来实时飙升] 今日热搜词「al ahli saudi fc lwn al-nassr」（搜索量 1000+）。关联新闻：Liga Pro Saudi: Al-Ahli SFC lwn Al Nassr FC: 。若涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
-        "link": "https://www.google.com/search?q=al%20ahli%20saudi%20fc%20lwn%20al-nassr&gl=my",
-        "source_url": "https://www.google.com/search?q=al%20ahli%20saudi%20fc%20lwn%20al-nassr&gl=my",
-        "ai_verified": true,
-        "opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 15,
-        "title": "[🇲🇾 马来] al-ahli vs al-nassr",
-        "content": "[🇲🇾 马来] al-ahli vs al-nassr",
-        "heat": "📈 🇲🇾 马来 实时热搜 10000+",
-        "tshirt_opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来实时飙升] 今日热搜词「al-ahli vs al-nassr」（搜索量 10000+）。关联新闻：Postecoglou: Cristiano Ronaldo is ready, he's。若涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
-        "link": "https://www.google.com/search?q=al-ahli%20vs%20al-nassr&gl=my",
-        "source_url": "https://www.google.com/search?q=al-ahli%20vs%20al-nassr&gl=my",
-        "ai_verified": true,
-        "opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 16,
-        "title": "[🇲🇾 马来] bn ministers resign asyraf",
-        "content": "[🇲🇾 马来] bn ministers resign asyraf",
-        "heat": "📈 🇲🇾 马来 实时热搜 1000+",
-        "tshirt_opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来实时飙升] 今日热搜词「bn ministers resign asyraf」（搜索量 1000+）。关联新闻：All BN cabinet members have tendered resignat。若涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
-        "link": "https://www.google.com/search?q=bn%20ministers%20resign%20asyraf&gl=my",
-        "source_url": "https://www.google.com/search?q=bn%20ministers%20resign%20asyraf&gl=my",
-        "ai_verified": true,
-        "opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 17,
-        "title": "[🇲🇾 马来] simu liu",
-        "content": "[🇲🇾 马来] simu liu",
-        "heat": "📈 🇲🇾 马来 实时热搜 200+",
-        "tshirt_opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来实时飙升] 今日热搜词「simu liu」（搜索量 200+）。关联新闻：Anthony Mackie and Simu Liu Say They Want to 。若涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
-        "link": "https://www.google.com/search?q=simu%20liu&gl=my",
-        "source_url": "https://www.google.com/search?q=simu%20liu&gl=my",
-        "ai_verified": true,
-        "opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 18,
-        "title": "[🇲🇾 马来] jang dong joo",
-        "content": "[🇲🇾 马来] jang dong joo",
+        "title": "[🇲🇾 马来] sbs gayo daejeon 2026",
+        "content": "[🇲🇾 马来] sbs gayo daejeon 2026",
         "heat": "📈 🇲🇾 马来 实时热搜 100+",
         "tshirt_opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来实时飙升] 今日热搜词「jang dong joo」（搜索量 100+）。关联新闻：South Korean actor Jang Dong-joo, 32, now wor。若涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
-        "link": "https://www.google.com/search?q=jang%20dong%20joo&gl=my",
-        "source_url": "https://www.google.com/search?q=jang%20dong%20joo&gl=my",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来实时飙升] 今日热搜词「sbs gayo daejeon 2026」（搜索量 100+）。关联新闻：BoA, CL and T-ara join IVE, TWS and more for 。若涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
+        "link": "https://www.google.com/search?q=sbs%20gayo%20daejeon%202026&gl=my",
+        "source_url": "https://www.google.com/search?q=sbs%20gayo%20daejeon%202026&gl=my",
         "ai_verified": true,
         "opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
-        "rank": 19,
-        "title": "[🇲🇾 马来] former ministers retrieving personal items",
-        "content": "[🇲🇾 马来] former ministers retrieving personal items",
+        "rank": 15,
+        "title": "[🇲🇾 马来] dr hamid arshat",
+        "content": "[🇲🇾 马来] dr hamid arshat",
         "heat": "📈 🇲🇾 马来 实时热搜 200+",
         "tshirt_opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来实时飙升] 今日热搜词「former ministers retrieving personal items」（搜索量 200+）。关联新闻：Al Carns’s military medals stolen。若涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
-        "link": "https://www.google.com/search?q=former%20ministers%20retrieving%20personal%20items&gl=my",
-        "source_url": "https://www.google.com/search?q=former%20ministers%20retrieving%20personal%20items&gl=my",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来实时飙升] 今日热搜词「dr hamid arshat」（搜索量 200+）。关联新闻：Pakar sakit puan Dr Hamid Arshat meninggal du。若涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
+        "link": "https://www.google.com/search?q=dr%20hamid%20arshat&gl=my",
+        "source_url": "https://www.google.com/search?q=dr%20hamid%20arshat&gl=my",
         "ai_verified": true,
         "opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 16,
+        "title": "[🇲🇾 马来] zohran mamdani",
+        "content": "[🇲🇾 马来] zohran mamdani",
+        "heat": "📈 🇲🇾 马来 实时热搜 100+",
+        "tshirt_opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来实时飙升] 今日热搜词「zohran mamdani」（搜索量 100+）。关联新闻：The left’s patience with Mamdani-Trump is wea。若涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
+        "link": "https://www.google.com/search?q=zohran%20mamdani&gl=my",
+        "source_url": "https://www.google.com/search?q=zohran%20mamdani&gl=my",
+        "ai_verified": true,
+        "opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 17,
+        "title": "[🇲🇾 马来] kings vs mavericks",
+        "content": "[🇲🇾 马来] kings vs mavericks",
+        "heat": "📈 🇲🇾 马来 实时热搜 100+",
+        "tshirt_opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来实时飙升] 今日热搜词「kings vs mavericks」（搜索量 100+）。关联新闻：Why Caleb Martin Says Mavericks Are In A 'Gre。若涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
+        "link": "https://www.google.com/search?q=kings%20vs%20mavericks&gl=my",
+        "source_url": "https://www.google.com/search?q=kings%20vs%20mavericks&gl=my",
+        "ai_verified": true,
+        "opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 18,
+        "title": "[🇲🇾 马来] zahid hadi after bn exit",
+        "content": "[🇲🇾 马来] zahid hadi after bn exit",
+        "heat": "📈 🇲🇾 马来 实时热搜 5000+",
+        "tshirt_opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来实时飙升] 今日热搜词「zahid hadi after bn exit」（搜索量 5000+）。关联新闻：Malaysia's king orders cabinet ministers who 。若涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
+        "link": "https://www.google.com/search?q=zahid%20hadi%20after%20bn%20exit&gl=my",
+        "source_url": "https://www.google.com/search?q=zahid%20hadi%20after%20bn%20exit&gl=my",
+        "ai_verified": true,
+        "opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 19,
+        "title": "[🇲🇾 马来] 快船 - 勇士",
+        "content": "[🇲🇾 马来] 快船 - 勇士",
+        "heat": "📈 🇲🇾 马来 实时热搜 100+",
+        "tshirt_opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来实时飙升] 今日热搜词「快船 - 勇士」（搜索量 100+）。关联新闻：科尔赛后采访完整版：巴特勒和穆迪复出就相当于免费的交易。若涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
+        "link": "https://www.google.com/search?q=%E5%BF%AB%E8%88%B9%20-%20%E5%8B%87%E5%A3%AB&gl=my",
+        "source_url": "https://www.google.com/search?q=%E5%BF%AB%E8%88%B9%20-%20%E5%8B%87%E5%A3%AB&gl=my",
+        "ai_verified": true,
+        "opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 20,
-        "title": "[🇲🇾 马来] arrival card",
-        "content": "[🇲🇾 马来] arrival card",
-        "heat": "📈 🇲🇾 马来 实时热搜 1000+",
+        "title": "[🇲🇾 马来] 湖人 - 掘金",
+        "content": "[🇲🇾 马来] 湖人 - 掘金",
+        "heat": "📈 🇲🇾 马来 实时热搜 100+",
         "tshirt_opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来实时飙升] 今日热搜词「arrival card」（搜索量 1000+）。关联新闻：Singapore passport holders must submit Malays。若涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
-        "link": "https://www.google.com/search?q=arrival%20card&gl=my",
-        "source_url": "https://www.google.com/search?q=arrival%20card&gl=my",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来实时飙升] 今日热搜词「湖人 - 掘金」（搜索量 100+）。关联新闻：不得20分难赢球？约基奇：今天我没上20分就赢了 我赢了这场争论。若涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。",
+        "link": "https://www.google.com/search?q=%E6%B9%96%E4%BA%BA%20-%20%E6%8E%98%E9%87%91&gl=my",
+        "source_url": "https://www.google.com/search?q=%E6%B9%96%E4%BA%BA%20-%20%E6%8E%98%E9%87%91&gl=my",
         "ai_verified": true,
         "opportunity": "本土实时飙升词：提炼无版权风险的幽默文案/符号做快反印花T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       }
     ],
     "🇹🇭 泰国本土潮流与热梗 (今日一手抓取)": [
       {
         "rank": 1,
-        "title": "TOMOHISA YAMASHITA IN BANGKOK คอนเสิร์ตของ ‘ยามะพี’ ที่แฟนๆ รอคอยกว่า 15 ปี - thestandard.co",
-        "content": "TOMOHISA YAMASHITA IN BANGKOK คอนเสิร์ตของ ‘ยามะพี’ ที่แฟนๆ รอคอยกว่า 15 ปี - thestandard.co",
+        "title": "ประกันภัยไทยวิวัฒน์ รับเทรนด์ Well Being 2027 ชู Active Health เปลี่ยนพฤติกรรมสุขภาพให้เป็นส่วนลดเบี้ยประกัน - Share2Trade",
+        "content": "ประกันภัยไทยวิวัฒน์ รับเทรนด์ Well Being 2027 ชู Active Health เปลี่ยนพฤติกรรมสุขภาพให้เป็นส่วนลดเบี้ยประกัน - Share2Trade",
         "heat": "🇹🇭 Google News 泰语时尚/T恤",
         "tshirt_opportunity": "提取泰国街头流行语、曼谷潮流风格或节庆配色二创T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[Google News 泰语时尚/T恤 #1] TOMOHISA YAMASHITA IN BANGKOK คอนเสิร์ตของ ‘ยามะพี’ ที่แฟนๆ รอคอยกว่。泰国本土高热度话题，适合做泰文书法/街头潮牌风格借势。",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95OGt5M1doMkxiVjQyb0lRLXQ2Ykk5UkhkaVpFMDVwQzdxTkZiWndLNEVhZFFyU0hyUDU3RFNDVHR0TmxjOGQwek5XSEtKNHVaZkNPOFZVaXRwZ01CSjFTdVFRLXhNQXlaNmpwR2psa2dSXzQwT3c?oc=5",
-        "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95OGt5M1doMkxiVjQyb0lRLXQ2Ykk5UkhkaVpFMDVwQzdxTkZiWndLNEVhZFFyU0hyUDU3RFNDVHR0TmxjOGQwek5XSEtKNHVaZkNPOFZVaXRwZ01CSjFTdVFRLXhNQXlaNmpwR2psa2dSXzQwT3c?oc=5",
+        "ai_summary": "🤖 AI实时解读：[Google News 泰语时尚/T恤 #1] ประกันภัยไทยวิวัฒน์ รับเทรนด์ Well Being 2027 ชู Active Health เปลี่。泰国本土高热度话题，适合做泰文书法/街头潮牌风格借势。",
+        "link": "https://news.google.com/rss/articles/CBMigAhBVV95cUxOSV9xSHFFb2x6TkF0Y0plaTM3UEs2dTJ2eFRWNjZ5REZacm02T0VuMzlDUWprVzVIekRuZEpYbE1sQzkwb25RQ0pQWEdEQkotaGdzdjlzSmYtVy1ud3paTjl5V00xUUpMUEhnd1VjUjVPcW1PS0NQSVhLZ0RqNVVuUlUyRnAxckFiUlVhTm85MTFPNzYzT2dmeG5CN2t2ckdfaW1kbzgwVWJ0VkxTYWc0SjRvTHhWY2hRY0JMcmFuYzl2NEplMllfcXN4U015ajg5a1EzS2Q2UEo1RzY1TmZHa21XN2FEVkJuc1ZjcFoxMUlSeVZhZ0UzRVVPQjBoOUlBQV9tVEdXeUNlN1p0UFk3b29kazRTNUE3cTdlX1JFaGQ4eDY4VE1pWGZvT3M0WUhWUlRIUjdCQUdxUkY1ZHN3ZUJRamlVVmRudzlaQU9OTWYxS0w3XzdxeEtMTk5HMXREbEJ2MDFtOEhUWW5DbGVfSFNwcTE0RjVTWFJJM3kwSThsX0M4RzN5OUJqdERCU0Y5TUlxWllfcnJQY0JBbkU1T3V4ZWp5TnVvazBtc1JYZkVrQndCUzBhdmVPUGhUcTBwTGhaVVdhU2JmWlpnNWFVTVIwMTB5VzV1NlliRXRpRGRodUpIUmh4SEN4R0p5MVl1aFVvX3ppdmlxUDhZNmFteV9TTWw3NURtMWV2MjdjeU43Y2ZBUFA4RHRWNU5Sa2hqN1RNTXZNWWpyQ05CQzFQMlJ4Umw3U1liSE9WRjJmTWVhczZ1aElBV2h3NzRfME1RY2pxRENQa1k4Nm5DQUlLcFJpWkVINGpHZFZYckpjeFNGaG1peWpITUp4ZTVmakZZU0ZlT0ZqdlB2R19YRlRZcm1RUEtwTTZqT2VrQms3RklNd0Vtc2daZTFvbGUySDR5cXF3R1hpSFhKWVUxdlhybW95YldxYzE5bTFRTlZTbTB4eXdzcnVCVmtyUXhPWjRianRiejNNYXl6UkZNcVBTWUZaZmlQd3pGbkc3YzFMRUNjX1hFRkpXU1dmNEphSU8xdG1KMUJiZ3NFVlZGY2pFV093UXBvazZ1VHl5YXhFMHJfcjkybGdvQUE3S1dSUHFwZXVqbXlZR0tlXzJVUHEwS0N0Rng3em5QeTduT1lOZUpQVVBSYXItOHhZRWVQbmUxTzBzeUIyc2RaSnExckVCSEZnb2l3dExVTE1EYVcwdVN2ZTllTWNhZ3RpRm9OVmxkVmIyYWhGUkVLZjJlNGk5cC0tRld6ekI2aTNTTGsxZmsxMVRvSUlvQjg5S2dSWWE1eDlQX2lfRy03MUk5YmoxTVIydXp0OXM0amJQYjRtV0xEQ3lsV245d3dPdHo3YkZU?oc=5",
+        "source_url": "https://news.google.com/rss/articles/CBMigAhBVV95cUxOSV9xSHFFb2x6TkF0Y0plaTM3UEs2dTJ2eFRWNjZ5REZacm02T0VuMzlDUWprVzVIekRuZEpYbE1sQzkwb25RQ0pQWEdEQkotaGdzdjlzSmYtVy1ud3paTjl5V00xUUpMUEhnd1VjUjVPcW1PS0NQSVhLZ0RqNVVuUlUyRnAxckFiUlVhTm85MTFPNzYzT2dmeG5CN2t2ckdfaW1kbzgwVWJ0VkxTYWc0SjRvTHhWY2hRY0JMcmFuYzl2NEplMllfcXN4U015ajg5a1EzS2Q2UEo1RzY1TmZHa21XN2FEVkJuc1ZjcFoxMUlSeVZhZ0UzRVVPQjBoOUlBQV9tVEdXeUNlN1p0UFk3b29kazRTNUE3cTdlX1JFaGQ4eDY4VE1pWGZvT3M0WUhWUlRIUjdCQUdxUkY1ZHN3ZUJRamlVVmRudzlaQU9OTWYxS0w3XzdxeEtMTk5HMXREbEJ2MDFtOEhUWW5DbGVfSFNwcTE0RjVTWFJJM3kwSThsX0M4RzN5OUJqdERCU0Y5TUlxWllfcnJQY0JBbkU1T3V4ZWp5TnVvazBtc1JYZkVrQndCUzBhdmVPUGhUcTBwTGhaVVdhU2JmWlpnNWFVTVIwMTB5VzV1NlliRXRpRGRodUpIUmh4SEN4R0p5MVl1aFVvX3ppdmlxUDhZNmFteV9TTWw3NURtMWV2MjdjeU43Y2ZBUFA4RHRWNU5Sa2hqN1RNTXZNWWpyQ05CQzFQMlJ4Umw3U1liSE9WRjJmTWVhczZ1aElBV2h3NzRfME1RY2pxRENQa1k4Nm5DQUlLcFJpWkVINGpHZFZYckpjeFNGaG1peWpITUp4ZTVmakZZU0ZlT0ZqdlB2R19YRlRZcm1RUEtwTTZqT2VrQms3RklNd0Vtc2daZTFvbGUySDR5cXF3R1hpSFhKWVUxdlhybW95YldxYzE5bTFRTlZTbTB4eXdzcnVCVmtyUXhPWjRianRiejNNYXl6UkZNcVBTWUZaZmlQd3pGbkc3YzFMRUNjX1hFRkpXU1dmNEphSU8xdG1KMUJiZ3NFVlZGY2pFV093UXBvazZ1VHl5YXhFMHJfcjkybGdvQUE3S1dSUHFwZXVqbXlZR0tlXzJVUHEwS0N0Rng3em5QeTduT1lOZUpQVVBSYXItOHhZRWVQbmUxTzBzeUIyc2RaSnExckVCSEZnb2l3dExVTE1EYVcwdVN2ZTllTWNhZ3RpRm9OVmxkVmIyYWhGUkVLZjJlNGk5cC0tRld6ekI2aTNTTGsxZmsxMVRvSUlvQjg5S2dSWWE1eDlQX2lfRy03MUk5YmoxTVIydXp0OXM0amJQYjRtV0xEQ3lsV245d3dPdHo3YkZU?oc=5",
         "ai_verified": true,
         "opportunity": "提取泰国街头流行语、曼谷潮流风格或节庆配色二创T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 2,
-        "title": "10 เทรนด์เด่น 2027 ที่ Pinterest ทำนายไว้ ปีแห่งสีสันและการเป็นตัวเอง - Marketeer Online",
-        "content": "10 เทรนด์เด่น 2027 ที่ Pinterest ทำนายไว้ ปีแห่งสีสันและการเป็นตัวเอง - Marketeer Online",
+        "title": "แบงค์ ปรีติ ปักหมุดคอนเสิร์ตใหญ่ ‘อินดอร์ สเตเดียม หัวหมาก’ 13 มี.ค. | The Bangkok Insight - LINE TODAY",
+        "content": "แบงค์ ปรีติ ปักหมุดคอนเสิร์ตใหญ่ ‘อินดอร์ สเตเดียม หัวหมาก’ 13 มี.ค. | The Bangkok Insight - LINE TODAY",
         "heat": "🇹🇭 Google News 泰语时尚/T恤",
         "tshirt_opportunity": "提取泰国街头流行语、曼谷潮流风格或节庆配色二创T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[Google News 泰语时尚/T恤 #2] 10 เทรนด์เด่น 2027 ที่ Pinterest ทำนายไว้ ปีแห่งสีสันและการเป็นตัวเอ。泰国本土高热度话题，适合做泰文书法/街头潮牌风格借势。",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE83LVpzYnljRWZjV0l1RExNZjRMWmlfM19GTjlfNWRLSUozdWZubzk3Tl9oc1RBY3A5UHRic29YNVViYjFsNUhKR0hoYmJrVEgxSTJNVw?oc=5",
-        "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE83LVpzYnljRWZjV0l1RExNZjRMWmlfM19GTjlfNWRLSUozdWZubzk3Tl9oc1RBY3A5UHRic29YNVViYjFsNUhKR0hoYmJrVEgxSTJNVw?oc=5",
+        "ai_summary": "🤖 AI实时解读：[Google News 泰语时尚/T恤 #2] แบงค์ ปรีติ ปักหมุดคอนเสิร์ตใหญ่ ‘อินดอร์ สเตเดียม หัวหมาก’ 13 มี.ค.。泰国本土高热度话题，适合做泰文书法/街头潮牌风格借势。",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2dGtrNVdfLUpfZEJWMU5QcDhkSkVKN1Z6b1R3UGlrUm5DTG8wZzdXZEhMdFQxOWtsUkE4aV9oOGxrNkpCTlpfZ1Bkdmd6MkVUdU04cEZ3?oc=5",
+        "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2dGtrNVdfLUpfZEJWMU5QcDhkSkVKN1Z6b1R3UGlrUm5DTG8wZzdXZEhMdFQxOWtsUkE4aV9oOGxrNkpCTlpfZ1Bkdmd6MkVUdU04cEZ3?oc=5",
         "ai_verified": true,
         "opportunity": "提取泰国街头流行语、曼谷潮流风格或节庆配色二创T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 3,
-        "title": "เปิด 4 เทรนด์ 'Industrial AI' ปี 2570 พลิกเกมการผลิต-แรงงาน - bangkokbiznews",
-        "content": "เปิด 4 เทรนด์ 'Industrial AI' ปี 2570 พลิกเกมการผลิต-แรงงาน - bangkokbiznews",
+        "title": "คาเฟ่อินเทรนด์ คาเฟ่โบกี้รถไฟสุคชิก ตู้เสบียง@ไม้หมอน - TrueID Food",
+        "content": "คาเฟ่อินเทรนด์ คาเฟ่โบกี้รถไฟสุคชิก ตู้เสบียง@ไม้หมอน - TrueID Food",
         "heat": "🇹🇭 Google News 泰语时尚/T恤",
         "tshirt_opportunity": "提取泰国街头流行语、曼谷潮流风格或节庆配色二创T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[Google News 泰语时尚/T恤 #3] เปิด 4 เทรนด์ 'Industrial AI' ปี 2570 พลิกเกมการผลิต-แรงงาน - bangko。泰国本土高热度话题，适合做泰文书法/街头潮牌风格借势。",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XZGdrSlQ3TGNlYUdlNXYxc2lKTUF0ZFRpbXJaeTJGUFpOV0Z6QmhSOXAxR19rUFlYNEY1dkVoeDFtS3pTUENlR0ZqUUlHb0hwazVtX0FuRFVOdw?oc=5",
-        "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XZGdrSlQ3TGNlYUdlNXYxc2lKTUF0ZFRpbXJaeTJGUFpOV0Z6QmhSOXAxR19rUFlYNEY1dkVoeDFtS3pTUENlR0ZqUUlHb0hwazVtX0FuRFVOdw?oc=5",
+        "ai_summary": "🤖 AI实时解读：[Google News 泰语时尚/T恤 #3] คาเฟ่อินเทรนด์ คาเฟ่โบกี้รถไฟสุคชิก ตู้เสบียง@ไม้หมอน - TrueID Food。泰国本土高热度话题，适合做泰文书法/街头潮牌风格借势。",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42SXJqLUNxb0FreUQxR3NoZ0VjMVJZakdHNHdMOS1pbkNhNFJfZ1dwTzVqRFQ0YjRWMzJyVHY1cEhTX0x5Nnh4RnRXTlIta3E2WDc2cHl3?oc=5",
+        "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42SXJqLUNxb0FreUQxR3NoZ0VjMVJZakdHNHdMOS1pbkNhNFJfZ1dwTzVqRFQ0YjRWMzJyVHY1cEhTX0x5Nnh4RnRXTlIta3E2WDc2cHl3?oc=5",
         "ai_verified": true,
         "opportunity": "提取泰国街头流行语、曼谷潮流风格或节庆配色二创T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 4,
-        "title": "เคาท์ดาวน์ เซ็นทรัลเวิลด์ 2027 / 2570 เที่ยวปีใหม่ คอนเสิร์ต 10 วันเต็ม - TrueID",
-        "content": "เคาท์ดาวน์ เซ็นทรัลเวิลด์ 2027 / 2570 เที่ยวปีใหม่ คอนเสิร์ต 10 วันเต็ม - TrueID",
+        "title": "Max Mara เตรียมจัดแฟชั่นโชว์ Resort 2028 ที่กรุงเวียนนา หลังฉลองฉลองครบ 75 ปีที่เซี่ยงไฮ้ - Vogue Thailand",
+        "content": "Max Mara เตรียมจัดแฟชั่นโชว์ Resort 2028 ที่กรุงเวียนนา หลังฉลองฉลองครบ 75 ปีที่เซี่ยงไฮ้ - Vogue Thailand",
         "heat": "🇹🇭 Google News 泰语时尚/T恤",
         "tshirt_opportunity": "提取泰国街头流行语、曼谷潮流风格或节庆配色二创T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[Google News 泰语时尚/T恤 #4] เคาท์ดาวน์ เซ็นทรัลเวิลด์ 2027 / 2570 เที่ยวปีใหม่ คอนเสิร์ต 10 วันเ。泰国本土高热度话题，适合做泰文书法/街头潮牌风格借势。",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ENmxhUnAtMF9HZGpsZ0RKRjEwUWdEZzlTN05IMUJUYVItal96dDl0Z0pFM2lLa29PeVRLUWJiYVdpVTZpYzJHbkJGc0RuSzBpNXI0Tkd5alE?oc=5",
-        "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ENmxhUnAtMF9HZGpsZ0RKRjEwUWdEZzlTN05IMUJUYVItal96dDl0Z0pFM2lLa29PeVRLUWJiYVdpVTZpYzJHbkJGc0RuSzBpNXI0Tkd5alE?oc=5",
+        "ai_summary": "🤖 AI实时解读：[Google News 泰语时尚/T恤 #4] Max Mara เตรียมจัดแฟชั่นโชว์ Resort 2028 ที่กรุงเวียนนา หลังฉลองฉลอง。泰国本土高热度话题，适合做泰文书法/街头潮牌风格借势。",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwVlR0ZENPemNvMC1CVWRNcnFyYXBkR25TWXhkVGJJei1FRlBfbUpTeWVTV3UwUDFfdTh1azE0SFNEUDVBZkRWQ2diM0hiN1FnWm81OWsyNmVDWm13YW5KMS0yTDM3dw?oc=5",
+        "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwVlR0ZENPemNvMC1CVWRNcnFyYXBkR25TWXhkVGJJei1FRlBfbUpTeWVTV3UwUDFfdTh1azE0SFNEUDVBZkRWQ2diM0hiN1FnWm81OWsyNmVDWm13YW5KMS0yTDM3dw?oc=5",
         "ai_verified": true,
         "opportunity": "提取泰国街头流行语、曼谷潮流风格或节庆配色二创T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 5,
-        "title": "ย้อนชมลุค 'พีพี-กฤษฏ์' ในลุคสั่งตัดพิเศษจาก Gucci บนเวทีคอนเสิร์ตเดี่ยว - Vogue Thailand",
-        "content": "ย้อนชมลุค 'พีพี-กฤษฏ์' ในลุคสั่งตัดพิเศษจาก Gucci บนเวทีคอนเสิร์ตเดี่ยว - Vogue Thailand",
+        "title": "ผ่าเทรนด์ เครื่องจักรกลเกษตรปี 70 ‘ปั๊มน้ำโซลาร์–แทรกเตอร์ติดแอร์’ มาแรง - thansettakij",
+        "content": "ผ่าเทรนด์ เครื่องจักรกลเกษตรปี 70 ‘ปั๊มน้ำโซลาร์–แทรกเตอร์ติดแอร์’ มาแรง - thansettakij",
         "heat": "🇹🇭 Google News 泰语时尚/T恤",
         "tshirt_opportunity": "提取泰国街头流行语、曼谷潮流风格或节庆配色二创T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[Google News 泰语时尚/T恤 #5] ย้อนชมลุค 'พีพี-กฤษฏ์' ในลุคสั่งตัดพิเศษจาก Gucci บนเวทีคอนเสิร์ตเดี。泰国本土高热度话题，适合做泰文书法/街头潮牌风格借势。",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR29COGJBTXFGV1pBcExaOUk4NGdfSXBQUzlOakdxamZQcmgwUmtPV3F6X2xfZ0pTb043RmkwSk9NLU1iTGgyQjlKbUVxYzY5Sy0zbU03dmhYd0x3WWx5eExHU1hseGFyNlowd1U2YWMwamRxNzlIbHlJbl9WdXJqYUFWWU5aN3lrazJXVDFiTEpfMU9ONUlHZ295S3VjWHN5c29mQg?oc=5",
-        "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR29COGJBTXFGV1pBcExaOUk4NGdfSXBQUzlOakdxamZQcmgwUmtPV3F6X2xfZ0pTb043RmkwSk9NLU1iTGgyQjlKbUVxYzY5Sy0zbU03dmhYd0x3WWx5eExHU1hseGFyNlowd1U2YWMwamRxNzlIbHlJbl9WdXJqYUFWWU5aN3lrazJXVDFiTEpfMU9ONUlHZ295S3VjWHN5c29mQg?oc=5",
+        "ai_summary": "🤖 AI实时解读：[Google News 泰语时尚/T恤 #5] ผ่าเทรนด์ เครื่องจักรกลเกษตรปี 70 ‘ปั๊มน้ำโซลาร์–แทรกเตอร์ติดแอร์’ ม。泰国本土高热度话题，适合做泰文书法/街头潮牌风格借势。",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9udFJPN05taUVaR3dMM0NEM1dEeFJNSS1jZ2xUSDctV2F0U0oyNVNQNzlRWm9DdzlGLWJSb0gxYkIzempsd0NuZVZud2RtcFVkZUFMX256X2ZkU0xQOWF0a0ExY1ZyZFhwcC1tdGpR?oc=5",
+        "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9udFJPN05taUVaR3dMM0NEM1dEeFJNSS1jZ2xUSDctV2F0U0oyNVNQNzlRWm9DdzlGLWJSb0gxYkIzempsd0NuZVZud2RtcFVkZUFMX256X2ZkU0xQOWF0a0ExY1ZyZFhwcC1tdGpR?oc=5",
         "ai_verified": true,
         "opportunity": "提取泰国街头流行语、曼谷潮流风格或节庆配色二创T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 6,
-        "title": "ฐานทัพเรือกรุงเทพจัดคอนเสิร์ต “อาภัสราพรหม” โชว์พลังศิลปะการแสดง นักเรียนดุริยางค์ทหารเรือ - www.topnews.co.th",
-        "content": "ฐานทัพเรือกรุงเทพจัดคอนเสิร์ต “อาภัสราพรหม” โชว์พลังศิลปะการแสดง นักเรียนดุริยางค์ทหารเรือ - www.topnews.co.th",
+        "title": "ประกันภัยไทยวิวัฒน์ชู Active Health รับเทรนด์สุขภาพปี 70 ลดเบี้ยสูงสุด 40% - ข่าวหุ้นธุรกิจออนไลน์",
+        "content": "ประกันภัยไทยวิวัฒน์ชู Active Health รับเทรนด์สุขภาพปี 70 ลดเบี้ยสูงสุด 40% - ข่าวหุ้นธุรกิจออนไลน์",
         "heat": "🇹🇭 Google News 泰语时尚/T恤",
         "tshirt_opportunity": "提取泰国街头流行语、曼谷潮流风格或节庆配色二创T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[Google News 泰语时尚/T恤 #6] ฐานทัพเรือกรุงเทพจัดคอนเสิร์ต “อาภัสราพรหม” โชว์พลังศิลปะการแสดง นัก。泰国本土高热度话题，适合做泰文书法/街头潮牌风格借势。",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84S293TUFJak15QnRkZVNyN2pKU2xfdEFmVUlIRk5GSjlPT2VZcXZULWZhNHRjOGlJWXpkVnpycHZTTm9XTFpiNC1SZ1RLa0U?oc=5",
-        "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84S293TUFJak15QnRkZVNyN2pKU2xfdEFmVUlIRk5GSjlPT2VZcXZULWZhNHRjOGlJWXpkVnpycHZTTm9XTFpiNC1SZ1RLa0U?oc=5",
+        "ai_summary": "🤖 AI实时解读：[Google News 泰语时尚/T恤 #6] ประกันภัยไทยวิวัฒน์ชู Active Health รับเทรนด์สุขภาพปี 70 ลดเบี้ยสูงส。泰国本土高热度话题，适合做泰文书法/街头潮牌风格借势。",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRWUFoTXNmRDVvRk1sN1hVaWFHRVp3YW1neHh3Y0ExcldIUmtNNTNwZUk0aXVCSWdRYmp5d2lTdzUwNllGZDhwdmUyazV1SDg?oc=5",
+        "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRWUFoTXNmRDVvRk1sN1hVaWFHRVp3YW1neHh3Y0ExcldIUmtNNTNwZUk0aXVCSWdRYmp5d2lTdzUwNllGZDhwdmUyazV1SDg?oc=5",
         "ai_verified": true,
         "opportunity": "提取泰国街头流行语、曼谷潮流风格或节庆配色二创T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 7,
-        "title": "“BANK PREETI” ปักหมุดคอนเสิร์ตใหญ่ 13 มีนาคม 2570 | daradaily - LINE TODAY",
-        "content": "“BANK PREETI” ปักหมุดคอนเสิร์ตใหญ่ 13 มีนาคม 2570 | daradaily - LINE TODAY",
+        "title": "‘มูวา’ แบรนด์ดังจีน ปักหมุดใจกลางสยาม เปิดโลกแฟชั่นเอาใจสายแต่งกระเป๋า - Matichon Online",
+        "content": "‘มูวา’ แบรนด์ดังจีน ปักหมุดใจกลางสยาม เปิดโลกแฟชั่นเอาใจสายแต่งกระเป๋า - Matichon Online",
         "heat": "🇹🇭 Google News 泰语时尚/T恤",
         "tshirt_opportunity": "提取泰国街头流行语、曼谷潮流风格或节庆配色二创T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[Google News 泰语时尚/T恤 #7] “BANK PREETI” ปักหมุดคอนเสิร์ตใหญ่ 13 มีนาคม 2570 | daradaily - LINE。泰国本土高热度话题，适合做泰文书法/街头潮牌风格借势。",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53aHdkZndRYXN3VmNGV1Fha29iLVJMM1NwUVB3UHpmcGlfS1g1c1RaYXVGc1hnajJRVWlweFUyZG5HUWNMNWp5TWhyOXVjWloySzE1MXJB?oc=5",
-        "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53aHdkZndRYXN3VmNGV1Fha29iLVJMM1NwUVB3UHpmcGlfS1g1c1RaYXVGc1hnajJRVWlweFUyZG5HUWNMNWp5TWhyOXVjWloySzE1MXJB?oc=5",
+        "ai_summary": "🤖 AI实时解读：[Google News 泰语时尚/T恤 #7] ‘มูวา’ แบรนด์ดังจีน ปักหมุดใจกลางสยาม เปิดโลกแฟชั่นเอาใจสายแต่งกระเป。泰国本土高热度话题，适合做泰文书法/街头潮牌风格借势。",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4RzNHbm1WVzZKMzdQYTdPQzN0U0t2WjJ2OFF6blJiQ2V6N2pjYTc4bG15Wi1TcDdtOEVSRTA3aC1tOGFtOU1UVV9kQWpKWl9TNE40aHBheGRLTHJLRDZ2MFcxdW5zZ3Vy?oc=5",
+        "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4RzNHbm1WVzZKMzdQYTdPQzN0U0t2WjJ2OFF6blJiQ2V6N2pjYTc4bG15Wi1TcDdtOEVSRTA3aC1tOGFtOU1UVV9kQWpKWl9TNE40aHBheGRLTHJLRDZ2MFcxdW5zZ3Vy?oc=5",
         "ai_verified": true,
         "opportunity": "提取泰国街头流行语、曼谷潮流风格或节庆配色二创T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 8,
-        "title": "ลองไหม? Speed Dating เทรนด์หาคู่ให้ความรักเกิดขึ้นภายใน 3 นาที - GQThailand",
-        "content": "ลองไหม? Speed Dating เทรนด์หาคู่ให้ความรักเกิดขึ้นภายใน 3 นาที - GQThailand",
+        "title": "สมาคมส่งเสริมผ้าไทยและแฟชั่น ฉลองครบ 1 ปี พร้อมประกาศจัดงาน Siam International Fashion Week 2027 - เดลินิวส์",
+        "content": "สมาคมส่งเสริมผ้าไทยและแฟชั่น ฉลองครบ 1 ปี พร้อมประกาศจัดงาน Siam International Fashion Week 2027 - เดลินิวส์",
         "heat": "🇹🇭 Google News 泰语时尚/T恤",
         "tshirt_opportunity": "提取泰国街头流行语、曼谷潮流风格或节庆配色二创T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[Google News 泰语时尚/T恤 #8] ลองไหม? Speed Dating เทรนด์หาคู่ให้ความรักเกิดขึ้นภายใน 3 นาที - GQT。泰国本土高热度话题，适合做泰文书法/街头潮牌风格借势。",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XRHRCZE1RQkZlUkIzaGk3STRiWHpIVG5sektPbzY1Njl1bXJIb0huNktHcHNhdWVnejBFQXdGMTJtLXZWR3ZPZVZUMDUwcGFOQWZfVW1wdWZzSDNOWHc?oc=5",
-        "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XRHRCZE1RQkZlUkIzaGk3STRiWHpIVG5sektPbzY1Njl1bXJIb0huNktHcHNhdWVnejBFQXdGMTJtLXZWR3ZPZVZUMDUwcGFOQWZfVW1wdWZzSDNOWHc?oc=5",
+        "ai_summary": "🤖 AI实时解读：[Google News 泰语时尚/T恤 #8] สมาคมส่งเสริมผ้าไทยและแฟชั่น ฉลองครบ 1 ปี พร้อมประกาศจัดงาน Siam Int。泰国本土高热度话题，适合做泰文书法/街头潮牌风格借势。",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9lTkZrQzVubkRkNjRYeEcxSFZYem5uRUg5MVFJTUZGZFJQWFhaZ3pYalRISUJ6clBtU2YzNFJiYXppQldkR2RTODZZZ2UwUUxzODlV?oc=5",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9lTkZrQzVubkRkNjRYeEcxSFZYem5uRUg5MVFJTUZGZFJQWFhaZ3pYalRISUJ6clBtU2YzNFJiYXppQldkR2RTODZZZ2UwUUxzODlV?oc=5",
         "ai_verified": true,
         "opportunity": "提取泰国街头流行语、曼谷潮流风格或节庆配色二创T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 9,
-        "title": "5 things foreigners miss about Thailand, from QR codes to 7-Eleven",
-        "content": "5 things foreigners miss about Thailand, from QR codes to 7-Eleven",
+        "title": "Pattaya officials raid host bar for operating without licence",
+        "content": "Pattaya officials raid host bar for operating without licence",
         "heat": "🇹🇭 The Thaiger (泰国本土)",
         "tshirt_opportunity": "提取泰国街头流行语、曼谷潮流风格或节庆配色二创T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[The Thaiger (泰国本土) #9] 5 things foreigners miss about Thailand, from QR codes to 7-Eleven。泰国本土高热度话题，适合做泰文书法/街头潮牌风格借势。",
-        "link": "https://thethaiger.com/hot-news/tourism/what-foreigners-miss-about-thailand-qr-codes-7-eleven",
-        "source_url": "https://thethaiger.com/hot-news/tourism/what-foreigners-miss-about-thailand-qr-codes-7-eleven",
+        "ai_summary": "🤖 AI实时解读：[The Thaiger (泰国本土) #9] Pattaya officials raid host bar for operating without licence。泰国本土高热度话题，适合做泰文书法/街头潮牌风格借势。",
+        "link": "https://thethaiger.com/news/pattaya/pattaya-officials-raid-host-bar-for-operating-without-licence",
+        "source_url": "https://thethaiger.com/news/pattaya/pattaya-officials-raid-host-bar-for-operating-without-licence",
         "ai_verified": true,
         "opportunity": "提取泰国街头流行语、曼谷潮流风格或节庆配色二创T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 10,
-        "title": "Avengers: Doomsday’s opening song has an old Thai version few expats know",
-        "content": "Avengers: Doomsday’s opening song has an old Thai version few expats know",
+        "title": "Indian passenger faces customs action over undeclared cash",
+        "content": "Indian passenger faces customs action over undeclared cash",
         "heat": "🇹🇭 The Thaiger (泰国本土)",
         "tshirt_opportunity": "提取泰国街头流行语、曼谷潮流风格或节庆配色二创T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[The Thaiger (泰国本土) #10] Avengers: Doomsday’s opening song has an old Thai version few expats。泰国本土高热度话题，适合做泰文书法/街头潮牌风格借势。",
-        "link": "https://thethaiger.com/thai-life/entertainment/avengers-doomsday-song-the-end-of-the-world-thai-version-sin-rak-sin-lok",
-        "source_url": "https://thethaiger.com/thai-life/entertainment/avengers-doomsday-song-the-end-of-the-world-thai-version-sin-rak-sin-lok",
+        "ai_summary": "🤖 AI实时解读：[The Thaiger (泰国本土) #10] Indian passenger faces customs action over undeclared cash。泰国本土高热度话题，适合做泰文书法/街头潮牌风格借势。",
+        "link": "https://thethaiger.com/news/bangkok/indian-passenger-faces-customs-action-over-undeclared-cash",
+        "source_url": "https://thethaiger.com/news/bangkok/indian-passenger-faces-customs-action-over-undeclared-cash",
         "ai_verified": true,
         "opportunity": "提取泰国街头流行语、曼谷潮流风格或节庆配色二创T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 11,
-        "title": "A $4 toll left two tourists walking the last stretch to Siem Reap airport",
-        "content": "A $4 toll left two tourists walking the last stretch to Siem Reap airport",
+        "title": "Bangkok’s Mahakan Fort lights up for Christmas with 3 nights of free shows",
+        "content": "Bangkok’s Mahakan Fort lights up for Christmas with 3 nights of free shows",
         "heat": "🇹🇭 The Thaiger (泰国本土)",
         "tshirt_opportunity": "提取泰国街头流行语、曼谷潮流风格或节庆配色二创T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[The Thaiger (泰国本土) #11] A $4 toll left two tourists walking the last stretch to Siem Reap ai。泰国本土高热度话题，适合做泰文书法/街头潮牌风格借势。",
-        "link": "https://thethaiger.com/news/world/siem-reap-airport-taxi-tourists-walk-road-toll",
-        "source_url": "https://thethaiger.com/news/world/siem-reap-airport-taxi-tourists-walk-road-toll",
+        "ai_summary": "🤖 AI实时解读：[The Thaiger (泰国本土) #11] Bangkok’s Mahakan Fort lights up for Christmas with 3 nights of free。泰国本土高热度话题，适合做泰文书法/街头潮牌风格借势。",
+        "link": "https://thethaiger.com/guides/best-of/things-to-do/mahakan-fort-christmas-lights-bangkok-2026",
+        "source_url": "https://thethaiger.com/guides/best-of/things-to-do/mahakan-fort-christmas-lights-bangkok-2026",
         "ai_verified": true,
         "opportunity": "提取泰国街头流行语、曼谷潮流风格或节庆配色二创T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 12,
-        "title": "Where to celebrate Christmas in Koh Samui 2026",
-        "content": "Where to celebrate Christmas in Koh Samui 2026",
+        "title": "Transferred Phuket governor lodges defamation complaint",
+        "content": "Transferred Phuket governor lodges defamation complaint",
         "heat": "🇹🇭 The Thaiger (泰国本土)",
         "tshirt_opportunity": "提取泰国街头流行语、曼谷潮流风格或节庆配色二创T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[The Thaiger (泰国本土) #12] Where to celebrate Christmas in Koh Samui 2026。泰国本土高热度话题，适合做泰文书法/街头潮牌风格借势。",
-        "link": "https://thethaiger.com/guides/best-of/things-to-do/where-to-celebrate-christmas-in-koh-samui-2024",
-        "source_url": "https://thethaiger.com/guides/best-of/things-to-do/where-to-celebrate-christmas-in-koh-samui-2024",
+        "ai_summary": "🤖 AI实时解读：[The Thaiger (泰国本土) #12] Transferred Phuket governor lodges defamation complaint。泰国本土高热度话题，适合做泰文书法/街头潮牌风格借势。",
+        "link": "https://thethaiger.com/news/phuket/phuket-governor-defamation-complaint",
+        "source_url": "https://thethaiger.com/news/phuket/phuket-governor-defamation-complaint",
         "ai_verified": true,
         "opportunity": "提取泰国街头流行语、曼谷潮流风格或节庆配色二创T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 13,
-        "title": "Chinese man arrested in Pattaya for job scam, swindling 32,000 yuan from Chinese woman",
-        "content": "Chinese man arrested in Pattaya for job scam, swindling 32,000 yuan from Chinese woman",
+        "title": "Songkhla police held for sexually assaulting 20 year old man",
+        "content": "Songkhla police held for sexually assaulting 20 year old man",
         "heat": "🇹🇭 The Thaiger (泰国本土)",
         "tshirt_opportunity": "提取泰国街头流行语、曼谷潮流风格或节庆配色二创T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[The Thaiger (泰国本土) #13] Chinese man arrested in Pattaya for job scam, swindling 32,000 yuan 。泰国本土高热度话题，适合做泰文书法/街头潮牌风格借势。",
-        "link": "https://thethaiger.com/news/pattaya/chinese-man-arrested-in-pattaya-over-job-scam",
-        "source_url": "https://thethaiger.com/news/pattaya/chinese-man-arrested-in-pattaya-over-job-scam",
+        "ai_summary": "🤖 AI实时解读：[The Thaiger (泰国本土) #13] Songkhla police held for sexually assaulting 20 year old man。泰国本土高热度话题，适合做泰文书法/街头潮牌风格借势。",
+        "link": "https://thethaiger.com/hot-news/crime/songkhla-police-held-for-sexually-assaulting-20-year-old-man",
+        "source_url": "https://thethaiger.com/hot-news/crime/songkhla-police-held-for-sexually-assaulting-20-year-old-man",
         "ai_verified": true,
         "opportunity": "提取泰国街头流行语、曼谷潮流风格或节庆配色二创T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 14,
-        "title": "5 things to do in Phuket this weekend (December 25 to 27)",
-        "content": "5 things to do in Phuket this weekend (December 25 to 27)",
+        "title": "Plus-size flyers can take exit row seats, but a belt extender may bar them",
+        "content": "Plus-size flyers can take exit row seats, but a belt extender may bar them",
         "heat": "🇹🇭 The Thaiger (泰国本土)",
         "tshirt_opportunity": "提取泰国街头流行语、曼谷潮流风格或节庆配色二创T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[The Thaiger (泰国本土) #14] 5 things to do in Phuket this weekend (December 25 to 27)。泰国本土高热度话题，适合做泰文书法/街头潮牌风格借势。",
-        "link": "https://thethaiger.com/guides/best-of/things-to-do/things-to-do-phuket-december-25-to-27",
-        "source_url": "https://thethaiger.com/guides/best-of/things-to-do/things-to-do-phuket-december-25-to-27",
+        "ai_summary": "🤖 AI实时解读：[The Thaiger (泰国本土) #14] Plus-size flyers can take exit row seats, but a belt extender may ba。泰国本土高热度话题，适合做泰文书法/街头潮牌风格借势。",
+        "link": "https://thethaiger.com/news/world/aviation/emergency-exit-row-plus-size-passengers-thailand",
+        "source_url": "https://thethaiger.com/news/world/aviation/emergency-exit-row-plus-size-passengers-thailand",
         "ai_verified": true,
         "opportunity": "提取泰国街头流行语、曼谷潮流风格或节庆配色二创T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 15,
-        "title": "Malaysia excludes 7 Olympic sports from 2027 SEA Games programme",
-        "content": "Malaysia excludes 7 Olympic sports from 2027 SEA Games programme",
+        "title": "Three activists sentenced to two years each in lese-majeste case",
+        "content": "Three activists sentenced to two years each in lese-majeste case",
         "heat": "🇹🇭 Khaosod (曼谷一线)",
         "tshirt_opportunity": "提取泰国街头流行语、曼谷潮流风格或节庆配色二创T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[Khaosod (曼谷一线) #15] Malaysia excludes 7 Olympic sports from 2027 SEA Games programme。泰国本土高热度话题，适合做泰文书法/街头潮牌风格借势。",
-        "link": "https://www.khaosodenglish.com/news/sports/2026/12/23/malaysia-excludes-7-olympic-sports-from-2027-sea-games-programme/",
-        "source_url": "https://www.khaosodenglish.com/news/sports/2026/12/23/malaysia-excludes-7-olympic-sports-from-2027-sea-games-programme/",
+        "ai_summary": "🤖 AI实时解读：[Khaosod (曼谷一线) #15] Three activists sentenced to two years each in lese-majeste case。泰国本土高热度话题，适合做泰文书法/街头潮牌风格借势。",
+        "link": "https://www.khaosodenglish.com/featured/2026/12/24/three-activists-sentenced-to-two-years-each-in-lese-majeste-case/",
+        "source_url": "https://www.khaosodenglish.com/featured/2026/12/24/three-activists-sentenced-to-two-years-each-in-lese-majeste-case/",
         "ai_verified": true,
         "opportunity": "提取泰国街头流行语、曼谷潮流风格或节庆配色二创T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 16,
-        "title": "Chinese man arrested for luring Chinese woman to Thailand with fake job offer and extorting her",
-        "content": "Chinese man arrested for luring Chinese woman to Thailand with fake job offer and extorting her",
+        "title": "109 illegal workers caught in Ban Bueng construction site raid",
+        "content": "109 illegal workers caught in Ban Bueng construction site raid",
         "heat": "🇹🇭 Khaosod (曼谷一线)",
         "tshirt_opportunity": "提取泰国街头流行语、曼谷潮流风格或节庆配色二创T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[Khaosod (曼谷一线) #16] Chinese man arrested for luring Chinese woman to Thailand with fake 。泰国本土高热度话题，适合做泰文书法/街头潮牌风格借势。",
-        "link": "https://www.khaosodenglish.com/news/2026/12/23/chinese-man-arrested-for-luring-chinese-woman-to-thailand-with-fake-job-offer-and-extorting-her/",
-        "source_url": "https://www.khaosodenglish.com/news/2026/12/23/chinese-man-arrested-for-luring-chinese-woman-to-thailand-with-fake-job-offer-and-extorting-her/",
+        "ai_summary": "🤖 AI实时解读：[Khaosod (曼谷一线) #16] 109 illegal workers caught in Ban Bueng construction site raid。泰国本土高热度话题，适合做泰文书法/街头潮牌风格借势。",
+        "link": "https://www.khaosodenglish.com/news/2026/12/24/109-illegal-workers-caught-in-ban-bueng-construction-site-raid/",
+        "source_url": "https://www.khaosodenglish.com/news/2026/12/24/109-illegal-workers-caught-in-ban-bueng-construction-site-raid/",
         "ai_verified": true,
         "opportunity": "提取泰国街头流行语、曼谷潮流风格或节庆配色二创T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 17,
-        "title": "Siriraj hospital building to house two rail lines under one roof",
-        "content": "Siriraj hospital building to house two rail lines under one roof",
+        "title": "Traffic police officer dies six days after checkpoint shooting in Nakhon Ratchasima",
+        "content": "Traffic police officer dies six days after checkpoint shooting in Nakhon Ratchasima",
         "heat": "🇹🇭 Khaosod (曼谷一线)",
         "tshirt_opportunity": "提取泰国街头流行语、曼谷潮流风格或节庆配色二创T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[Khaosod (曼谷一线) #17] Siriraj hospital building to house two rail lines under one roof。泰国本土高热度话题，适合做泰文书法/街头潮牌风格借势。",
-        "link": "https://www.khaosodenglish.com/tech/2026/12/23/siriraj-hospital-building-to-house-two-rail-lines-under-one-roof/",
-        "source_url": "https://www.khaosodenglish.com/tech/2026/12/23/siriraj-hospital-building-to-house-two-rail-lines-under-one-roof/",
+        "ai_summary": "🤖 AI实时解读：[Khaosod (曼谷一线) #17] Traffic police officer dies six days after checkpoint shooting in Na。泰国本土高热度话题，适合做泰文书法/街头潮牌风格借势。",
+        "link": "https://www.khaosodenglish.com/news/crimecourtscalamity/crime-crime/2026/12/24/traffic-police-officer-dies-six-days-after-checkpoint-shooting-in-nakhon-ratchasima/",
+        "source_url": "https://www.khaosodenglish.com/news/crimecourtscalamity/crime-crime/2026/12/24/traffic-police-officer-dies-six-days-after-checkpoint-shooting-in-nakhon-ratchasima/",
         "ai_verified": true,
         "opportunity": "提取泰国街头流行语、曼谷潮流风格或节庆配色二创T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 18,
-        "title": "“Wait for me, babe”: dealer arrested again just 7 months out of prison",
-        "content": "“Wait for me, babe”: dealer arrested again just 7 months out of prison",
+        "title": "Who is Gun Jompalang, the activist arrested over alleged donation fraud?",
+        "content": "Who is Gun Jompalang, the activist arrested over alleged donation fraud?",
         "heat": "🇹🇭 Khaosod (曼谷一线)",
         "tshirt_opportunity": "提取泰国街头流行语、曼谷潮流风格或节庆配色二创T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[Khaosod (曼谷一线) #18] “Wait for me, babe”: dealer arrested again just 7 months out of pris。泰国本土高热度话题，适合做泰文书法/街头潮牌风格借势。",
-        "link": "https://www.khaosodenglish.com/news/2026/12/23/wait-for-me-babe-dealer-arrested-again-just-7-months-out-of-prison/",
-        "source_url": "https://www.khaosodenglish.com/news/2026/12/23/wait-for-me-babe-dealer-arrested-again-just-7-months-out-of-prison/",
+        "ai_summary": "🤖 AI实时解读：[Khaosod (曼谷一线) #18] Who is Gun Jompalang, the activist arrested over alleged donation fr。泰国本土高热度话题，适合做泰文书法/街头潮牌风格借势。",
+        "link": "https://www.khaosodenglish.com/featured/2026/12/24/who-is-kan-jomphalang-the-activist-arrested-over-alleged-donation-fraud/",
+        "source_url": "https://www.khaosodenglish.com/featured/2026/12/24/who-is-kan-jomphalang-the-activist-arrested-over-alleged-donation-fraud/",
         "ai_verified": true,
         "opportunity": "提取泰国街头流行语、曼谷潮流风格或节庆配色二创T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 19,
-        "title": "Indian tourist still missing on day 3 after diving off Koh Sak as search continues",
-        "content": "Indian tourist still missing on day 3 after diving off Koh Sak as search continues",
+        "title": "Foreign man found eating customers’ leftover noodles in Chiang Mai",
+        "content": "Foreign man found eating customers’ leftover noodles in Chiang Mai",
         "heat": "🇹🇭 Khaosod (曼谷一线)",
         "tshirt_opportunity": "提取泰国街头流行语、曼谷潮流风格或节庆配色二创T恤",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[Khaosod (曼谷一线) #19] Indian tourist still missing on day 3 after diving off Koh Sak as se。泰国本土高热度话题，适合做泰文书法/街头潮牌风格借势。",
-        "link": "https://www.khaosodenglish.com/featured/2026/12/23/indian-tourist-still-missing-on-day-3-after-diving-off-koh-sak-as-search-continues/",
-        "source_url": "https://www.khaosodenglish.com/featured/2026/12/23/indian-tourist-still-missing-on-day-3-after-diving-off-koh-sak-as-search-continues/",
+        "ai_summary": "🤖 AI实时解读：[Khaosod (曼谷一线) #19] Foreign man found eating customers’ leftover noodles in Chiang Mai。泰国本土高热度话题，适合做泰文书法/街头潮牌风格借势。",
+        "link": "https://www.khaosodenglish.com/featured/2026/12/24/foreign-man-found-eating-customers-leftover-noodles-in-chiang-mai/",
+        "source_url": "https://www.khaosodenglish.com/featured/2026/12/24/foreign-man-found-eating-customers-leftover-noodles-in-chiang-mai/",
         "ai_verified": true,
         "opportunity": "提取泰国街头流行语、曼谷潮流风格或节庆配色二创T恤",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       }
     ],
     "🇲🇾 大马本土病毒热梗与潮流 (今日一手抓取)": [
       {
         "rank": 1,
-        "title": "Charlie and the Chocolate Factory Brings Broadway Magic & Christmas Cheer to Sunway City Kuala Lumpur",
-        "content": "Charlie and the Chocolate Factory Brings Broadway Magic & Christmas Cheer to Sunway City Kuala Lumpur",
+        "title": "Martell Noblige Swift Festival Returns This Jan With Genre-Defying Shows & New-Gen DJs",
+        "content": "Martell Noblige Swift Festival Returns This Jan With Genre-Defying Shows & New-Gen DJs",
         "heat": "🇲🇾 World of Buzz (大马病毒热梗)",
         "tshirt_opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[World of Buzz (大马病毒热梗) #1] Charlie and the Chocolate Factory Brings Broadway Magic & Christmas 。马来西亚本土高讨论话题，适合切入年轻休闲及家庭装T恤。",
-        "link": "https://worldofbuzz.com/charlie-and-the-chocolate-factory-brings-broadway-magic-christmas-cheer-to-sunway-city-kuala-lumpur/",
-        "source_url": "https://worldofbuzz.com/charlie-and-the-chocolate-factory-brings-broadway-magic-christmas-cheer-to-sunway-city-kuala-lumpur/",
+        "ai_summary": "🤖 AI实时解读：[World of Buzz (大马病毒热梗) #1] Martell Noblige Swift Festival Returns This Jan With Genre-Defying S。马来西亚本土高讨论话题，适合切入年轻休闲及家庭装T恤。",
+        "link": "https://worldofbuzz.com/martell-noblige-swift-festival-returns-this-jan-with-genre-defying-shows-new-gen-djs/",
+        "source_url": "https://worldofbuzz.com/martell-noblige-swift-festival-returns-this-jan-with-genre-defying-shows-new-gen-djs/",
         "ai_verified": true,
         "opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 2,
-        "title": "Here’s How Investing from RM100 With Public Mutual Can Set You Up for Retirement, Your Dream Holiday & More",
-        "content": "Here’s How Investing from RM100 With Public Mutual Can Set You Up for Retirement, Your Dream Holiday & More",
+        "title": "YouTube, Facebook, Instagram & TikTok to Roll Out Multi-Layered Age Verification for Under-16s in M’sia From Jan 1",
+        "content": "YouTube, Facebook, Instagram & TikTok to Roll Out Multi-Layered Age Verification for Under-16s in M’sia From Jan 1",
         "heat": "🇲🇾 World of Buzz (大马病毒热梗)",
         "tshirt_opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[World of Buzz (大马病毒热梗) #2] Here’s How Investing from RM100 With Public Mutual Can Set You Up fo。马来西亚本土高讨论话题，适合切入年轻休闲及家庭装T恤。",
-        "link": "https://worldofbuzz.com/heres-how-investing-from-rm100-with-public-mutual-can-set-you-up-for-retirement-your-dream-holiday-more/",
-        "source_url": "https://worldofbuzz.com/heres-how-investing-from-rm100-with-public-mutual-can-set-you-up-for-retirement-your-dream-holiday-more/",
+        "ai_summary": "🤖 AI实时解读：[World of Buzz (大马病毒热梗) #2] YouTube, Facebook, Instagram & TikTok to Roll Out Multi-Layered Age 。马来西亚本土高讨论话题，适合切入年轻休闲及家庭装T恤。",
+        "link": "https://worldofbuzz.com/youtube-facebook-instagram-tiktok-to-roll-out-multi-layered-age-verification-for-under-16s-in-msia-from-jan-1/",
+        "source_url": "https://worldofbuzz.com/youtube-facebook-instagram-tiktok-to-roll-out-multi-layered-age-verification-for-under-16s-in-msia-from-jan-1/",
         "ai_verified": true,
         "opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 3,
-        "title": "Hotlink Youth Rewards Offers Unlimited 5G Data, Free Streaming & More For M’sians Under 25",
-        "content": "Hotlink Youth Rewards Offers Unlimited 5G Data, Free Streaming & More For M’sians Under 25",
+        "title": "“Blessings come in different ways” – Uniform Brand Surprises Syed Saddiq With RM140K Uniforms Donation After Viral Video With Bella & Kids",
+        "content": "“Blessings come in different ways” – Uniform Brand Surprises Syed Saddiq With RM140K Uniforms Donation After Viral Video With Bella & Kids",
         "heat": "🇲🇾 World of Buzz (大马病毒热梗)",
         "tshirt_opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[World of Buzz (大马病毒热梗) #3] Hotlink Youth Rewards Offers Unlimited 5G Data, Free Streaming & Mor。马来西亚本土高讨论话题，适合切入年轻休闲及家庭装T恤。",
-        "link": "https://worldofbuzz.com/hotlink-youth-rewards-offers-unlimited-5g-data-free-streaming-more-for-msians-under-25/",
-        "source_url": "https://worldofbuzz.com/hotlink-youth-rewards-offers-unlimited-5g-data-free-streaming-more-for-msians-under-25/",
+        "ai_summary": "🤖 AI实时解读：[World of Buzz (大马病毒热梗) #3] “Blessings come in different ways” – Uniform Brand Surprises Syed Sa。马来西亚本土高讨论话题，适合切入年轻休闲及家庭装T恤。",
+        "link": "https://worldofbuzz.com/blessings-come-in-different-ways-uniform-brand-surprises-syed-saddiq-with-rm140k-uniforms-donation-after-viral-video-with-bella-kids/",
+        "source_url": "https://worldofbuzz.com/blessings-come-in-different-ways-uniform-brand-surprises-syed-saddiq-with-rm140k-uniforms-donation-after-viral-video-with-bella-kids/",
         "ai_verified": true,
         "opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 4,
-        "title": "Melaka High Court Doubles Bangladesh Teen’s Bail to RM30,000 Over Flight Risk Concerns in Fatal Crash Case",
-        "content": "Melaka High Court Doubles Bangladesh Teen’s Bail to RM30,000 Over Flight Risk Concerns in Fatal Crash Case",
+        "title": "Victim’s Son Among 3 Arrested in Murder Probe After Woman Found Dead With Cement-Filled Bucket Tied to Waist in Kelantan River",
+        "content": "Victim’s Son Among 3 Arrested in Murder Probe After Woman Found Dead With Cement-Filled Bucket Tied to Waist in Kelantan River",
         "heat": "🇲🇾 World of Buzz (大马病毒热梗)",
         "tshirt_opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[World of Buzz (大马病毒热梗) #4] Melaka High Court Doubles Bangladesh Teen’s Bail to RM30,000 Over Fl。马来西亚本土高讨论话题，适合切入年轻休闲及家庭装T恤。",
-        "link": "https://worldofbuzz.com/melaka-high-court-doubles-bangladesh-teens-bail-to-rm30000-over-flight-risk-concerns-in-fatal-crash-case/",
-        "source_url": "https://worldofbuzz.com/melaka-high-court-doubles-bangladesh-teens-bail-to-rm30000-over-flight-risk-concerns-in-fatal-crash-case/",
+        "ai_summary": "🤖 AI实时解读：[World of Buzz (大马病毒热梗) #4] Victim’s Son Among 3 Arrested in Murder Probe After Woman Found Dead。马来西亚本土高讨论话题，适合切入年轻休闲及家庭装T恤。",
+        "link": "https://worldofbuzz.com/victims-son-among-3-arrested-in-murder-probe-after-woman-found-dead-with-cement-filled-bucket-tied-to-waist-in-kelantan-river/",
+        "source_url": "https://worldofbuzz.com/victims-son-among-3-arrested-in-murder-probe-after-woman-found-dead-with-cement-filled-bucket-tied-to-waist-in-kelantan-river/",
         "ai_verified": true,
         "opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 5,
-        "title": "Shah Alam High Court Orders Two Women to Pay M’sian Teacher RM400K Over Affairs With Her Husband",
-        "content": "Shah Alam High Court Orders Two Women to Pay M’sian Teacher RM400K Over Affairs With Her Husband",
+        "title": "niko and … Opens Its First M’sian Store at 1 Utama Shopping Centre: Come Mix It, Style It, Make It Yours",
+        "content": "niko and … Opens Its First M’sian Store at 1 Utama Shopping Centre: Come Mix It, Style It, Make It Yours",
         "heat": "🇲🇾 World of Buzz (大马病毒热梗)",
         "tshirt_opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[World of Buzz (大马病毒热梗) #5] Shah Alam High Court Orders Two Women to Pay M’sian Teacher RM400K O。马来西亚本土高讨论话题，适合切入年轻休闲及家庭装T恤。",
-        "link": "https://worldofbuzz.com/shah-alam-high-court-orders-two-women-to-pay-msian-teacher-rm400k-over-affairs-with-her-husband/",
-        "source_url": "https://worldofbuzz.com/shah-alam-high-court-orders-two-women-to-pay-msian-teacher-rm400k-over-affairs-with-her-husband/",
+        "ai_summary": "🤖 AI实时解读：[World of Buzz (大马病毒热梗) #5] niko and … Opens Its First M’sian Store at 1 Utama Shopping Centre: 。马来西亚本土高讨论话题，适合切入年轻休闲及家庭装T恤。",
+        "link": "https://worldofbuzz.com/niko-and-opens-its-first-msian-store-at-1-utama-shopping-centre-come-mix-it-style-it-make-it-yours/",
+        "source_url": "https://worldofbuzz.com/niko-and-opens-its-first-msian-store-at-1-utama-shopping-centre-come-mix-it-style-it-make-it-yours/",
         "ai_verified": true,
         "opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 6,
-        "title": "Washout or Warning? Bitcoin’s Worst November Since 2018 Leaves Malaysian Crypto Traders Divided",
-        "content": "Washout or Warning? Bitcoin’s Worst November Since 2018 Leaves Malaysian Crypto Traders Divided",
+        "title": "King Orders All Ministers & Deputy Ministers to Remain in Government Until End of Term",
+        "content": "King Orders All Ministers & Deputy Ministers to Remain in Government Until End of Term",
         "heat": "🇲🇾 World of Buzz (大马病毒热梗)",
         "tshirt_opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[World of Buzz (大马病毒热梗) #6] Washout or Warning? Bitcoin’s Worst November Since 2018 Leaves Malay。马来西亚本土高讨论话题，适合切入年轻休闲及家庭装T恤。",
-        "link": "https://worldofbuzz.com/washout-or-warning-bitcoins-worst-november-since-2018-leaves-malaysian-crypto-traders-divided/",
-        "source_url": "https://worldofbuzz.com/washout-or-warning-bitcoins-worst-november-since-2018-leaves-malaysian-crypto-traders-divided/",
+        "ai_summary": "🤖 AI实时解读：[World of Buzz (大马病毒热梗) #6] King Orders All Ministers & Deputy Ministers to Remain in Government。马来西亚本土高讨论话题，适合切入年轻休闲及家庭装T恤。",
+        "link": "https://worldofbuzz.com/king-orders-all-ministers-deputy-ministers-to-remain-in-government-until-end-of-term/",
+        "source_url": "https://worldofbuzz.com/king-orders-all-ministers-deputy-ministers-to-remain-in-government-until-end-of-term/",
         "ai_verified": true,
         "opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 7,
-        "title": "S’porean Woman Jailed for 2 Years After Using Twin Sister’s Passport Without Her Knowledge to Travel Between S’pore & M’sia 12 Times",
-        "content": "S’porean Woman Jailed for 2 Years After Using Twin Sister’s Passport Without Her Knowledge to Travel Between S’pore & M’sia 12 Times",
+        "title": "“Now she hates me” – Dad Hires Men to Kidnap 31yo Daughter & Send Her to Gaming Addiction Camp, She Claims Instructors Beat Her Daily",
+        "content": "“Now she hates me” – Dad Hires Men to Kidnap 31yo Daughter & Send Her to Gaming Addiction Camp, She Claims Instructors Beat Her Daily",
         "heat": "🇲🇾 World of Buzz (大马病毒热梗)",
         "tshirt_opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[World of Buzz (大马病毒热梗) #7] S’porean Woman Jailed for 2 Years After Using Twin Sister’s Passport。马来西亚本土高讨论话题，适合切入年轻休闲及家庭装T恤。",
-        "link": "https://worldofbuzz.com/sporean-woman-jailed-for-2-years-after-using-twin-sisters-passport-without-her-knowledge-to-travel-between-spore-msia-12-times/",
-        "source_url": "https://worldofbuzz.com/sporean-woman-jailed-for-2-years-after-using-twin-sisters-passport-without-her-knowledge-to-travel-between-spore-msia-12-times/",
+        "ai_summary": "🤖 AI实时解读：[World of Buzz (大马病毒热梗) #7] “Now she hates me” – Dad Hires Men to Kidnap 31yo Daughter & Send He。马来西亚本土高讨论话题，适合切入年轻休闲及家庭装T恤。",
+        "link": "https://worldofbuzz.com/now-she-hates-me-dad-hires-men-to-kidnap-31yo-daughter-send-her-to-gaming-addiction-camp-she-claims-instructors-beat-her-daily/",
+        "source_url": "https://worldofbuzz.com/now-she-hates-me-dad-hires-men-to-kidnap-31yo-daughter-send-her-to-gaming-addiction-camp-she-claims-instructors-beat-her-daily/",
         "ai_verified": true,
         "opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 8,
-        "title": "Male Patient Dies After Reportedly Falling From Penang Hospital Ward Building, Police Probe Underway",
-        "content": "Male Patient Dies After Reportedly Falling From Penang Hospital Ward Building, Police Probe Underway",
+        "title": "2026’s Biggest Supermoon Is Happening Tonight! Here’s When & How M’sians Can Catch It",
+        "content": "2026’s Biggest Supermoon Is Happening Tonight! Here’s When & How M’sians Can Catch It",
         "heat": "🇲🇾 World of Buzz (大马病毒热梗)",
         "tshirt_opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[World of Buzz (大马病毒热梗) #8] Male Patient Dies After Reportedly Falling From Penang Hospital Ward。马来西亚本土高讨论话题，适合切入年轻休闲及家庭装T恤。",
-        "link": "https://worldofbuzz.com/male-patient-dies-after-reportedly-falling-from-penang-hospital-ward-building-police-probe-underway/",
-        "source_url": "https://worldofbuzz.com/male-patient-dies-after-reportedly-falling-from-penang-hospital-ward-building-police-probe-underway/",
+        "ai_summary": "🤖 AI实时解读：[World of Buzz (大马病毒热梗) #8] 2026’s Biggest Supermoon Is Happening Tonight! Here’s When & How M’s。马来西亚本土高讨论话题，适合切入年轻休闲及家庭装T恤。",
+        "link": "https://worldofbuzz.com/2026s-biggest-supermoon-is-happening-tonight-heres-when-how-msians-can-catch-it/",
+        "source_url": "https://worldofbuzz.com/2026s-biggest-supermoon-is-happening-tonight-heres-when-how-msians-can-catch-it/",
         "ai_verified": true,
         "opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 9,
@@ -4889,161 +4889,161 @@ window.DASHBOARD_DATA = {
         "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcVZxMzJJZldMR0FNM2NwYjQtM3lKSnlwMjlGV1FQcGV1QTd4TnFPa3U5Uks5ZDNTdGQ3TFZDdDExdV9SdmZmUVFTOU1jN3d1Yk9uTHRqYWFQWVo0V2RpMW14cHQ4N2VFZUViYnhFb2pscW1QRERsLVlHNzJxRWgwTjIzb014S2hlYXJHUVVyQnpJbWh5VV8yZHBPd2RxZ1hTLW5CLXU5RktHSF9OcHlMc3ZLTExZT1pJNm5HUHdaSVRTUmZDODZVbG9MN29TLWZrM1ZobHhDeW5hYVJHMGc?oc=5",
         "ai_verified": true,
         "opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 10,
-        "title": "M’sia sasar industri konsert sumbang $778j pada 2027 - BeritaHarian.sg",
-        "content": "M’sia sasar industri konsert sumbang $778j pada 2027 - BeritaHarian.sg",
+        "title": "Bakal adakan konsert tetapi berhati-hati pilih penganjur – Nora Ariffin - Utusan Malaysia",
+        "content": "Bakal adakan konsert tetapi berhati-hati pilih penganjur – Nora Ariffin - Utusan Malaysia",
         "heat": "🇲🇾 Google News 马来语潮流",
         "tshirt_opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[Google News 马来语潮流 #10] M’sia sasar industri konsert sumbang $778j pada 2027 - BeritaHarian.。马来西亚本土高讨论话题，适合切入年轻休闲及家庭装T恤。",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZVdtWF9wdTBkOEtUWUs3VFl1Q2QyYXFnTjB5UUowVFdOamJZZDBVRXlORGV5UEh5bGlsVGRrblduRlBzV3JrRWpLWkNBaFNDOGdETWtiYTllNGhuOXZ2SjVMOWVfdmE2NUo0UGsyeWFONTdra3VpNzhJd2JMcHIzNU52ZERSNHJwelE?oc=5",
-        "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZVdtWF9wdTBkOEtUWUs3VFl1Q2QyYXFnTjB5UUowVFdOamJZZDBVRXlORGV5UEh5bGlsVGRrblduRlBzV3JrRWpLWkNBaFNDOGdETWtiYTllNGhuOXZ2SjVMOWVfdmE2NUo0UGsyeWFONTdra3VpNzhJd2JMcHIzNU52ZERSNHJwelE?oc=5",
+        "ai_summary": "🤖 AI实时解读：[Google News 马来语潮流 #10] Bakal adakan konsert tetapi berhati-hati pilih penganjur – Nora Arif。马来西亚本土高讨论话题，适合切入年轻休闲及家庭装T恤。",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQWQ1Q0xKeWJ2T01BXzh0RjVmbnlwd3VJWF9yaThUWTN4Q2JGY1V1NGUzNURidlhJNVFhVUlheEhRUXB3a3g1Rloxa0RFNGstVE96MTdxejBFM2Vvd1JScE5lanVfQjBGa1EwaUNIdnpWUGJuZ0E0LWNkNVBPUUpuU253Y2hKdmhocm9BR3k4VWZFUl9ZVFUtV0JUNThCWFNHTFlBMlRYdHlWcXNpX0l1dTk4SUJkaHpa?oc=5",
+        "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQWQ1Q0xKeWJ2T01BXzh0RjVmbnlwd3VJWF9yaThUWTN4Q2JGY1V1NGUzNURidlhJNVFhVUlheEhRUXB3a3g1Rloxa0RFNGstVE96MTdxejBFM2Vvd1JScE5lanVfQjBGa1EwaUNIdnpWUGJuZ0E0LWNkNVBPUUpuU253Y2hKdmhocm9BR3k4VWZFUl9ZVFUtV0JUNThCWFNHTFlBMlRYdHlWcXNpX0l1dTk4SUJkaHpa?oc=5",
         "ai_verified": true,
         "opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 11,
-        "title": "Isu konsert The Weeknd: Pemujaan perlu dibuktikan dengan ritual jelas - Utusan Malaysia",
-        "content": "Isu konsert The Weeknd: Pemujaan perlu dibuktikan dengan ritual jelas - Utusan Malaysia",
-        "heat": "🇲🇾 Google News 马来语潮流",
-        "tshirt_opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[Google News 马来语潮流 #11] Isu konsert The Weeknd: Pemujaan perlu dibuktikan dengan ritual jela。马来西亚本土高讨论话题，适合切入年轻休闲及家庭装T恤。",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcFZJUzQwdTljbEVnQk5jZFdWMGQwUDNmbTRDekRMc1ZDSUpiMV9YNDNuZE44dzlKV1RqRW55MUloODkzWEFMYm8xSmZNcldfVTc4MlBoRm5BbC1mekwwYUFpOGlRbmY2YVpsWGhUQjZ6N3BEVnJadHdHWUF0SEtMMTdmMEhSbGlNOXAyRWIydy0xSEdxTHdYbDQyTEZKSERleURFSVNOUnRheWNRWHFBa19n?oc=5",
-        "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcFZJUzQwdTljbEVnQk5jZFdWMGQwUDNmbTRDekRMc1ZDSUpiMV9YNDNuZE44dzlKV1RqRW55MUloODkzWEFMYm8xSmZNcldfVTc4MlBoRm5BbC1mekwwYUFpOGlRbmY2YVpsWGhUQjZ6N3BEVnJadHdHWUF0SEtMMTdmMEhSbGlNOXAyRWIydy0xSEdxTHdYbDQyTEZKSERleURFSVNOUnRheWNRWHFBa19n?oc=5",
-        "ai_verified": true,
-        "opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 12,
         "title": "BTS gegar Bukit Jalil, penipuan tiket bayangi kejayaan konsert mega - Astro Awani",
         "content": "BTS gegar Bukit Jalil, penipuan tiket bayangi kejayaan konsert mega - Astro Awani",
         "heat": "🇲🇾 Google News 马来语潮流",
         "tshirt_opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[Google News 马来语潮流 #12] BTS gegar Bukit Jalil, penipuan tiket bayangi kejayaan konsert mega 。马来西亚本土高讨论话题，适合切入年轻休闲及家庭装T恤。",
+        "ai_summary": "🤖 AI实时解读：[Google News 马来语潮流 #11] BTS gegar Bukit Jalil, penipuan tiket bayangi kejayaan konsert mega 。马来西亚本土高讨论话题，适合切入年轻休闲及家庭装T恤。",
         "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM2hrdnhNTThVdW5vYWppYUpIVW5YVkRFUTMyZkVDUHB6UXVHN1dydHVXMmdva04taDdFby1hU3phcGJYM3ptVzF6cmZLUnZzVGF6ZlhJOE82M2R1MkNVc0hLZDc0M2l2cVUxNUdEZHl3d0tvMEhGUGlLYUN6Y1BueEtHeElpMV96VXdkV2JKRVhnbmVMcDNGbUZzUFVReWRPUmhLTURXRXdEMHBOQlE?oc=5",
         "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM2hrdnhNTThVdW5vYWppYUpIVW5YVkRFUTMyZkVDUHB6UXVHN1dydHVXMmdva04taDdFby1hU3phcGJYM3ptVzF6cmZLUnZzVGF6ZlhJOE82M2R1MkNVc0hLZDc0M2l2cVUxNUdEZHl3d0tvMEhGUGlLYUN6Y1BueEtHeElpMV96VXdkV2JKRVhnbmVMcDNGbUZzUFVReWRPUmhLTURXRXdEMHBOQlE?oc=5",
         "ai_verified": true,
         "opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
-        "rank": 13,
+        "rank": 12,
         "title": "Konsert Lagenda Nasyid Malaysia tetap jalan, penaja utama tarik diri - Harian Metro",
         "content": "Konsert Lagenda Nasyid Malaysia tetap jalan, penaja utama tarik diri - Harian Metro",
         "heat": "🇲🇾 Google News 马来语潮流",
         "tshirt_opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[Google News 马来语潮流 #13] Konsert Lagenda Nasyid Malaysia tetap jalan, penaja utama tarik diri。马来西亚本土高讨论话题，适合切入年轻休闲及家庭装T恤。",
+        "ai_summary": "🤖 AI实时解读：[Google News 马来语潮流 #12] Konsert Lagenda Nasyid Malaysia tetap jalan, penaja utama tarik diri。马来西亚本土高讨论话题，适合切入年轻休闲及家庭装T恤。",
         "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNejZoakxvNWZDd2s2RFpyM1h6WmpNUjVUUDFwTG1QWVh1Q1JkVHJ2eHRudWI3MERBRGlaMGpiR2ZlUDFFSHBaOEEyQXJGMC1OUWxUNnhLWkQwckhlRkFIMkxGNUh0Szh3bEhiX1hVNk1HeFVwdnM4WTBoRkprQmRhTVk3VDdVZUxCVnpCZzF4aXNHWGlrRUk5Rm9jV0FqR1pjZ0xEOU1uamZmeVpGRmlJWVdpaHRzU1NDZVBNZ1kySdIBxAFBVV95cUxQaTlHa2MyLUU4dnhHOXlFTFluYUpPYjhBa3BDenZXeldET3NaeUEzS3JLS2gwSFJKSkE0RTQ1MDV1czBhUmV1M1NZeXNEUmJDbXNQZ19LLWs1QlZ1WFp1WlpaM2wxVnJXVzV0emJ4ZWhvZTRKRW5xYU9MV3NFcEp1V2JKbm8xMkwzTG10bXdVSHZIZmJhQ1FJc05FMWJsZzhQZzJrNi1oVkwyR092ZjFVTVAzZnhwbEIzdnpReU95em00SndY?oc=5",
         "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNejZoakxvNWZDd2s2RFpyM1h6WmpNUjVUUDFwTG1QWVh1Q1JkVHJ2eHRudWI3MERBRGlaMGpiR2ZlUDFFSHBaOEEyQXJGMC1OUWxUNnhLWkQwckhlRkFIMkxGNUh0Szh3bEhiX1hVNk1HeFVwdnM4WTBoRkprQmRhTVk3VDdVZUxCVnpCZzF4aXNHWGlrRUk5Rm9jV0FqR1pjZ0xEOU1uamZmeVpGRmlJWVdpaHRzU1NDZVBNZ1kySdIBxAFBVV95cUxQaTlHa2MyLUU4dnhHOXlFTFluYUpPYjhBa3BDenZXeldET3NaeUEzS3JLS2gwSFJKSkE0RTQ1MDV1czBhUmV1M1NZeXNEUmJDbXNQZ19LLWs1QlZ1WFp1WlpaM2wxVnJXVzV0emJ4ZWhvZTRKRW5xYU9MV3NFcEp1V2JKbm8xMkwzTG10bXdVSHZIZmJhQ1FJc05FMWJsZzhQZzJrNi1oVkwyR092ZjFVTVAzZnhwbEIzdnpReU95em00SndY?oc=5",
         "ai_verified": true,
         "opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
-        "rank": 14,
+        "rank": 13,
         "title": "Polis Laksana Kawalan Trafik Berperingkat Sempena Konsert BTS #mgflash \n\nPolis akan melaksanakan kawalan trafik secara berperingkat di sekitar Stadium Nasional Bukit Jalil sempena konsert kumpulan popular Korea Selatan, BTS, esok dan Ahad ini.\n\nTiada penutupan jalan akan dilaksanakan sebelum atau semasa konsert, sebaliknya kawalan tertumpu kepada pemantauan aliran trafik. Lencongan hanya akan dilakukan selepas konsert tamat bagi membantu melancarkan pergerakan kenderaan.\n\n#malaysiagazette #KonsertBTSMalaysia - Facebook",
         "content": "Polis Laksana Kawalan Trafik Berperingkat Sempena Konsert BTS #mgflash \n\nPolis akan melaksanakan kawalan trafik secara berperingkat di sekitar Stadium Nasional Bukit Jalil sempena konsert kumpulan popular Korea Selatan, BTS, esok dan Ahad ini.\n\nTiada penutupan jalan akan dilaksanakan sebelum atau semasa konsert, sebaliknya kawalan tertumpu kepada pemantauan aliran trafik. Lencongan hanya akan dilakukan selepas konsert tamat bagi membantu melancarkan pergerakan kenderaan.\n\n#malaysiagazette #KonsertBTSMalaysia - Facebook",
         "heat": "🇲🇾 Google News 马来语潮流",
         "tshirt_opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[Google News 马来语潮流 #14] Polis Laksana Kawalan Trafik Berperingkat Sempena Konsert BTS #mgfla。马来西亚本土高讨论话题，适合切入年轻休闲及家庭装T恤。",
+        "ai_summary": "🤖 AI实时解读：[Google News 马来语潮流 #13] Polis Laksana Kawalan Trafik Berperingkat Sempena Konsert BTS #mgfla。马来西亚本土高讨论话题，适合切入年轻休闲及家庭装T恤。",
         "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUkw0SkdxY0ZRX2JUMGFlWkFxSEVQeTN3d1MyZUlBdmZ3R3dlUHk5TG1nRHVzUmNveEpfRFU4WXBmRDFhcTlTNFMySHh1TUstU1JYR0NBSlhWR3pDczUtenRDYm4xUGlzVEhreUFBWVpvYl9oRV9LZkdkU3BJMVFTak5CUFZkQVg3ZkJRUHpQa05wdGNpazNKQXZpRTJyZUhGUk1jRjVaMFk0MVlIYnQ3OGowbXFPTVVPUG1OV01EZFBsUndxa3ZaQ2lyLW54bzJiYm5paVF6dEF3Yk9qbm00?oc=5",
         "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUkw0SkdxY0ZRX2JUMGFlWkFxSEVQeTN3d1MyZUlBdmZ3R3dlUHk5TG1nRHVzUmNveEpfRFU4WXBmRDFhcTlTNFMySHh1TUstU1JYR0NBSlhWR3pDczUtenRDYm4xUGlzVEhreUFBWVpvYl9oRV9LZkdkU3BJMVFTak5CUFZkQVg3ZkJRUHpQa05wdGNpazNKQXZpRTJyZUhGUk1jRjVaMFk0MVlIYnQ3OGowbXFPTVVPUG1OV01EZFBsUndxa3ZaQ2lyLW54bzJiYm5paVF6dEF3Yk9qbm00?oc=5",
         "ai_verified": true,
         "opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 14,
+        "title": "Isu konsert The Weeknd: Pemujaan perlu dibuktikan dengan ritual jelas - Utusan Malaysia",
+        "content": "Isu konsert The Weeknd: Pemujaan perlu dibuktikan dengan ritual jelas - Utusan Malaysia",
+        "heat": "🇲🇾 Google News 马来语潮流",
+        "tshirt_opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[Google News 马来语潮流 #14] Isu konsert The Weeknd: Pemujaan perlu dibuktikan dengan ritual jela。马来西亚本土高讨论话题，适合切入年轻休闲及家庭装T恤。",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcFZJUzQwdTljbEVnQk5jZFdWMGQwUDNmbTRDekRMc1ZDSUpiMV9YNDNuZE44dzlKV1RqRW55MUloODkzWEFMYm8xSmZNcldfVTc4MlBoRm5BbC1mekwwYUFpOGlRbmY2YVpsWGhUQjZ6N3BEVnJadHdHWUF0SEtMMTdmMEhSbGlNOXAyRWIydy0xSEdxTHdYbDQyTEZKSERleURFSVNOUnRheWNRWHFBa19n?oc=5",
+        "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcFZJUzQwdTljbEVnQk5jZFdWMGQwUDNmbTRDekRMc1ZDSUpiMV9YNDNuZE44dzlKV1RqRW55MUloODkzWEFMYm8xSmZNcldfVTc4MlBoRm5BbC1mekwwYUFpOGlRbmY2YVpsWGhUQjZ6N3BEVnJadHdHWUF0SEtMMTdmMEhSbGlNOXAyRWIydy0xSEdxTHdYbDQyTEZKSERleURFSVNOUnRheWNRWHFBa19n?oc=5",
+        "ai_verified": true,
+        "opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 15,
+        "title": "Britney Spears defends Justin Timberlake, urges fans to ‘stop hating on him’ after abortion revelations",
+        "content": "Britney Spears defends Justin Timberlake, urges fans to ‘stop hating on him’ after abortion revelations",
+        "heat": "🇲🇾 Malay Mail (大马娱乐)",
+        "tshirt_opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[Malay Mail (大马娱乐) #15] Britney Spears defends Justin Timberlake, urges fans to ‘stop hating。马来西亚本土高讨论话题，适合切入年轻休闲及家庭装T恤。",
+        "link": "https://www.malaymail.com/news/showbiz/2026/12/24/britney-spears-defends-justin-timberlake-urges-fans-to-stop-hating-on-him-after-abortion-revelations/248292",
+        "source_url": "https://www.malaymail.com/news/showbiz/2026/12/24/britney-spears-defends-justin-timberlake-urges-fans-to-stop-hating-on-him-after-abortion-revelations/248292",
+        "ai_verified": true,
+        "opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 16,
         "title": "From ‘A Fistful of Dollars’ to ‘Gran Torino’: A look at Clint Eastwood’s top films",
         "content": "From ‘A Fistful of Dollars’ to ‘Gran Torino’: A look at Clint Eastwood’s top films",
         "heat": "🇲🇾 Malay Mail (大马娱乐)",
         "tshirt_opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[Malay Mail (大马娱乐) #15] From ‘A Fistful of Dollars’ to ‘Gran Torino’: A look at Clint Eastwo。马来西亚本土高讨论话题，适合切入年轻休闲及家庭装T恤。",
+        "ai_summary": "🤖 AI实时解读：[Malay Mail (大马娱乐) #16] From ‘A Fistful of Dollars’ to ‘Gran Torino’: A look at Clint Eastwo。马来西亚本土高讨论话题，适合切入年轻休闲及家庭装T恤。",
         "link": "https://www.malaymail.com/news/showbiz/2026/12/23/from-a-fistful-of-dollars-to-gran-torino-a-look-at-clint-eastwoods-top-films/248210",
         "source_url": "https://www.malaymail.com/news/showbiz/2026/12/23/from-a-fistful-of-dollars-to-gran-torino-a-look-at-clint-eastwoods-top-films/248210",
         "ai_verified": true,
         "opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
-        "rank": 16,
+        "rank": 17,
         "title": "‘Not only a legendary filmmaker, but a friend’: Morgan Freeman, Schwarzenegger and Spielberg pay tribute to Clint Eastwood",
         "content": "‘Not only a legendary filmmaker, but a friend’: Morgan Freeman, Schwarzenegger and Spielberg pay tribute to Clint Eastwood",
         "heat": "🇲🇾 Malay Mail (大马娱乐)",
         "tshirt_opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[Malay Mail (大马娱乐) #16] ‘Not only a legendary filmmaker, but a friend’: Morgan Freeman, Schw。马来西亚本土高讨论话题，适合切入年轻休闲及家庭装T恤。",
+        "ai_summary": "🤖 AI实时解读：[Malay Mail (大马娱乐) #17] ‘Not only a legendary filmmaker, but a friend’: Morgan Freeman, Schw。马来西亚本土高讨论话题，适合切入年轻休闲及家庭装T恤。",
         "link": "https://www.malaymail.com/news/showbiz/2026/12/23/not-only-a-legendary-filmmaker-but-a-friend-morgan-freeman-schwarzenegger-and-spielberg-pay-tribute-to-clint-eastwood/248204",
         "source_url": "https://www.malaymail.com/news/showbiz/2026/12/23/not-only-a-legendary-filmmaker-but-a-friend-morgan-freeman-schwarzenegger-and-spielberg-pay-tribute-to-clint-eastwood/248204",
         "ai_verified": true,
         "opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
-        "rank": 17,
+        "rank": 18,
         "title": "‘Like a warning light, with a good haircut’: AI actor Tilly Norwood still awaits film debut a year after uproar",
         "content": "‘Like a warning light, with a good haircut’: AI actor Tilly Norwood still awaits film debut a year after uproar",
         "heat": "🇲🇾 Malay Mail (大马娱乐)",
         "tshirt_opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[Malay Mail (大马娱乐) #17] ‘Like a warning light, with a good haircut’: AI actor Tilly Norwood 。马来西亚本土高讨论话题，适合切入年轻休闲及家庭装T恤。",
+        "ai_summary": "🤖 AI实时解读：[Malay Mail (大马娱乐) #18] ‘Like a warning light, with a good haircut’: AI actor Tilly Norwood 。马来西亚本土高讨论话题，适合切入年轻休闲及家庭装T恤。",
         "link": "https://www.malaymail.com/news/showbiz/2026/12/23/like-a-warning-light-with-a-good-haircut-ai-actor-tilly-norwood-still-awaits-film-debut-a-year-after-uproar/248188",
         "source_url": "https://www.malaymail.com/news/showbiz/2026/12/23/like-a-warning-light-with-a-good-haircut-ai-actor-tilly-norwood-still-awaits-film-debut-a-year-after-uproar/248188",
         "ai_verified": true,
         "opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
-        "rank": 18,
+        "rank": 19,
         "title": "Clint Eastwood, Hollywood’s steely gunslinger who became an Oscar-winning director, dies at 96",
         "content": "Clint Eastwood, Hollywood’s steely gunslinger who became an Oscar-winning director, dies at 96",
         "heat": "🇲🇾 Malay Mail (大马娱乐)",
         "tshirt_opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[Malay Mail (大马娱乐) #18] Clint Eastwood, Hollywood’s steely gunslinger who became an Oscar-wi。马来西亚本土高讨论话题，适合切入年轻休闲及家庭装T恤。",
+        "ai_summary": "🤖 AI实时解读：[Malay Mail (大马娱乐) #19] Clint Eastwood, Hollywood’s steely gunslinger who became an Oscar-wi。马来西亚本土高讨论话题，适合切入年轻休闲及家庭装T恤。",
         "link": "https://www.malaymail.com/news/showbiz/2026/12/23/clint-eastwood-hollywoods-steely-gunslinger-who-became-an-oscar-winning-director-dies-at-96/248175",
         "source_url": "https://www.malaymail.com/news/showbiz/2026/12/23/clint-eastwood-hollywoods-steely-gunslinger-who-became-an-oscar-winning-director-dies-at-96/248175",
         "ai_verified": true,
         "opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
-        "rank": 19,
+        "rank": 20,
         "title": "HBO’s ‘Harry Potter’ series promises deeper take on first book: Here’s what to expect",
         "content": "HBO’s ‘Harry Potter’ series promises deeper take on first book: Here’s what to expect",
         "heat": "🇲🇾 Malay Mail (大马娱乐)",
         "tshirt_opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[Malay Mail (大马娱乐) #19] HBO’s ‘Harry Potter’ series promises deeper take on first book: Here。马来西亚本土高讨论话题，适合切入年轻休闲及家庭装T恤。",
+        "ai_summary": "🤖 AI实时解读：[Malay Mail (大马娱乐) #20] HBO’s ‘Harry Potter’ series promises deeper take on first book: Here。马来西亚本土高讨论话题，适合切入年轻休闲及家庭装T恤。",
         "link": "https://www.malaymail.com/news/showbiz/2026/12/23/hbos-harry-potter-series-promises-deeper-take-on-first-book-heres-what-to-expect/248167",
         "source_url": "https://www.malaymail.com/news/showbiz/2026/12/23/hbos-harry-potter-series-promises-deeper-take-on-first-book-heres-what-to-expect/248167",
         "ai_verified": true,
         "opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 20,
-        "title": "‘Artificial’ star Andrew Garfield admits he still cannot crack the mystery of OpenAI’s Sam Altman",
-        "content": "‘Artificial’ star Andrew Garfield admits he still cannot crack the mystery of OpenAI’s Sam Altman",
-        "heat": "🇲🇾 Malay Mail (大马娱乐)",
-        "tshirt_opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[Malay Mail (大马娱乐) #20] ‘Artificial’ star Andrew Garfield admits he still cannot crack the m。马来西亚本土高讨论话题，适合切入年轻休闲及家庭装T恤。",
-        "link": "https://www.malaymail.com/news/showbiz/2026/12/22/artificial-star-andrew-garfield-admits-he-still-cannot-crack-the-mystery-of-openais-sam-altman/248088",
-        "source_url": "https://www.malaymail.com/news/showbiz/2026/12/22/artificial-star-andrew-garfield-admits-he-still-cannot-crack-the-mystery-of-openais-sam-altman/248088",
-        "ai_verified": true,
-        "opportunity": "结合大马本地梗（Manglish/Kopi/周末穿搭），注意清真与多元文化得体性",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       }
     ],
     "🎌 实时热门动漫 IP (AniList今日抓取)": [
@@ -5059,7 +5059,7 @@ window.DASHBOARD_DATA = {
         "link": "https://anilist.co/anime/211778",
         "source_url": "https://anilist.co/anime/211778",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 2,
@@ -5073,7 +5073,7 @@ window.DASHBOARD_DATA = {
         "link": "https://anilist.co/anime/207329",
         "source_url": "https://anilist.co/anime/207329",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 3,
@@ -5087,7 +5087,7 @@ window.DASHBOARD_DATA = {
         "link": "https://anilist.co/anime/21",
         "source_url": "https://anilist.co/anime/21",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 4,
@@ -5101,7 +5101,7 @@ window.DASHBOARD_DATA = {
         "link": "https://anilist.co/anime/176314",
         "source_url": "https://anilist.co/anime/176314",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 5,
@@ -5115,7 +5115,7 @@ window.DASHBOARD_DATA = {
         "link": "https://anilist.co/anime/195604",
         "source_url": "https://anilist.co/anime/195604",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 6,
@@ -5129,7 +5129,7 @@ window.DASHBOARD_DATA = {
         "link": "https://anilist.co/anime/195516",
         "source_url": "https://anilist.co/anime/195516",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 7,
@@ -5143,7 +5143,7 @@ window.DASHBOARD_DATA = {
         "link": "https://anilist.co/anime/212888",
         "source_url": "https://anilist.co/anime/212888",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 8,
@@ -5157,7 +5157,7 @@ window.DASHBOARD_DATA = {
         "link": "https://anilist.co/anime/221468",
         "source_url": "https://anilist.co/anime/221468",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 9,
@@ -5171,7 +5171,7 @@ window.DASHBOARD_DATA = {
         "link": "https://anilist.co/anime/207191",
         "source_url": "https://anilist.co/anime/207191",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 10,
@@ -5185,7 +5185,7 @@ window.DASHBOARD_DATA = {
         "link": "https://anilist.co/anime/206949",
         "source_url": "https://anilist.co/anime/206949",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 11,
@@ -5199,7 +5199,7 @@ window.DASHBOARD_DATA = {
         "link": "https://anilist.co/anime/97940",
         "source_url": "https://anilist.co/anime/97940",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 12,
@@ -5213,7 +5213,7 @@ window.DASHBOARD_DATA = {
         "link": "https://anilist.co/anime/213457",
         "source_url": "https://anilist.co/anime/213457",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 13,
@@ -5227,7 +5227,7 @@ window.DASHBOARD_DATA = {
         "link": "https://anilist.co/anime/152677",
         "source_url": "https://anilist.co/anime/152677",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 14,
@@ -5241,7 +5241,7 @@ window.DASHBOARD_DATA = {
         "link": "https://anilist.co/anime/269",
         "source_url": "https://anilist.co/anime/269",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 15,
@@ -5255,7 +5255,7 @@ window.DASHBOARD_DATA = {
         "link": "https://anilist.co/anime/209502",
         "source_url": "https://anilist.co/anime/209502",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 16,
@@ -5269,7 +5269,7 @@ window.DASHBOARD_DATA = {
         "link": "https://anilist.co/anime/198727",
         "source_url": "https://anilist.co/anime/198727",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 17,
@@ -5283,7 +5283,7 @@ window.DASHBOARD_DATA = {
         "link": "https://anilist.co/anime/189123",
         "source_url": "https://anilist.co/anime/189123",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 18,
@@ -5297,7 +5297,7 @@ window.DASHBOARD_DATA = {
         "link": "https://anilist.co/anime/202250",
         "source_url": "https://anilist.co/anime/202250",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 19,
@@ -5311,7 +5311,7 @@ window.DASHBOARD_DATA = {
         "link": "https://anilist.co/anime/191656",
         "source_url": "https://anilist.co/anime/191656",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 20,
@@ -5325,51 +5325,51 @@ window.DASHBOARD_DATA = {
         "link": "https://anilist.co/anime/209219",
         "source_url": "https://anilist.co/anime/209219",
         "ai_verified": true,
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       }
     ],
     "🎤 泰马KPOP与动漫巡演情报 (今日抓取)": [
       {
         "rank": 1,
-        "title": "BTS fans report influenza A, Covid-19 infections after Kuala Lumpur concerts - The Vibes",
-        "content": "BTS fans report influenza A, Covid-19 infections after Kuala Lumpur concerts - The Vibes",
-        "heat": "🔥 曼谷/吉隆坡 KPOP·动漫实时情报",
-        "tshirt_opportunity": "应援色块、巡演城市字样与二次元抽象线条T恤（严禁真人肖像/Logo）",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[曼谷/吉隆坡演出情报 #1] BTS fans report influenza A, Covid-19 infections after Kuala Lumpur co。可借势布局应援纯色与城市主题款。",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV3NYMktIRUlHTkp0aFRaWnlNMXJBTG1oVklvMWFGYXpCbUNYN2V3VjdRV08tdUJmbExacVdUS1NNTWI2aW1GeFhFUzl6UndKVWk4a09CbUdRNGxBUEN6cmVoY0FlR1VNRnhUVnFBSXJwMzBsbXRQbmJKdEZJcWpEeUI3QlhkQmdLN1EzYXdrVlFvVnBxaUkwODE4UXlPOGx6X3lNTVo0ZjExeUFvd2VXMzlvVWJLUUpzaTduZWZwcHVxUQ?oc=5",
-        "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV3NYMktIRUlHTkp0aFRaWnlNMXJBTG1oVklvMWFGYXpCbUNYN2V3VjdRV08tdUJmbExacVdUS1NNTWI2aW1GeFhFUzl6UndKVWk4a09CbUdRNGxBUEN6cmVoY0FlR1VNRnhUVnFBSXJwMzBsbXRQbmJKdEZJcWpEeUI3QlhkQmdLN1EzYXdrVlFvVnBxaUkwODE4UXlPOGx6X3lNTVo0ZjExeUFvd2VXMzlvVWJLUUpzaTduZWZwcHVxUQ?oc=5",
-        "ai_verified": true,
-        "opportunity": "应援色块、巡演城市字样与二次元抽象线条T恤（严禁真人肖像/Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 2,
         "title": "Malaysia says BTS concerts not direct source of flu, Covid infections - South China Morning Post",
         "content": "Malaysia says BTS concerts not direct source of flu, Covid infections - South China Morning Post",
         "heat": "🔥 曼谷/吉隆坡 KPOP·动漫实时情报",
         "tshirt_opportunity": "应援色块、巡演城市字样与二次元抽象线条T恤（严禁真人肖像/Logo）",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[曼谷/吉隆坡演出情报 #2] Malaysia says BTS concerts not direct source of flu, Covid infections 。可借势布局应援纯色与城市主题款。",
+        "ai_summary": "🤖 AI实时解读：[曼谷/吉隆坡演出情报 #1] Malaysia says BTS concerts not direct source of flu, Covid infections 。可借势布局应援纯色与城市主题款。",
         "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQXzhYc3c0S21SaWw5LWVrM2JXT1VmNlBBLU1YYTN1c0tlMmZxTlFxaWtndjhuakZBNHo5UXpQVHppUDBNZmQ5WFozbTJZZkYtaHRGRmE4VFV1bmNhbEZuQjN0STlzRENQdlNCQkMtdDFzX1RNY1dlcE9sNms2bkdYMF8yZ2hSaDdZaFJ2cmtheUxTdzZkcHVQcUtJajZsRTFTZ2xFWjFiMENsYl93YUpWTy1SQ3ZDR0w0YVB3TDdOb2x0OG80RkhlbFNR0gHKAUFVX3lxTFBDMXU2V1NMWWd2X0RycXlPMEZzYUtUdy1tQy12Z2x6aWZuR3p2b2tpX1oyeUVCNmlZdFNZU0dFMUQ0ZEFHMVJmV1NoUUxnVk1OZmZOLVNocU10U1NCX0w2NjY1bkJOMWpnQkU4WjdEOEVKODRkTi1HR2V6OHNZN1p6Q2VhcG8tNGJDRXdMZG5yVVNNUDg3RGRrVmR1MWZMU2ZpSE9hZ3d6LW9aTkJzb0phQ0ZmSVZLUUl5OXBYS29ZU1NwWnhfNUNtbVE?oc=5",
         "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQXzhYc3c0S21SaWw5LWVrM2JXT1VmNlBBLU1YYTN1c0tlMmZxTlFxaWtndjhuakZBNHo5UXpQVHppUDBNZmQ5WFozbTJZZkYtaHRGRmE4VFV1bmNhbEZuQjN0STlzRENQdlNCQkMtdDFzX1RNY1dlcE9sNms2bkdYMF8yZ2hSaDdZaFJ2cmtheUxTdzZkcHVQcUtJajZsRTFTZ2xFWjFiMENsYl93YUpWTy1SQ3ZDR0w0YVB3TDdOb2x0OG80RkhlbFNR0gHKAUFVX3lxTFBDMXU2V1NMWWd2X0RycXlPMEZzYUtUdy1tQy12Z2x6aWZuR3p2b2tpX1oyeUVCNmlZdFNZU0dFMUQ0ZEFHMVJmV1NoUUxnVk1OZmZOLVNocU10U1NCX0w2NjY1bkJOMWpnQkU4WjdEOEVKODRkTi1HR2V6OHNZN1p6Q2VhcG8tNGJDRXdMZG5yVVNNUDg3RGRrVmR1MWZMU2ZpSE9hZ3d6LW9aTkJzb0phQ0ZmSVZLUUl5OXBYS29ZU1NwWnhfNUNtbVE?oc=5",
         "ai_verified": true,
         "opportunity": "应援色块、巡演城市字样与二次元抽象线条T恤（严禁真人肖像/Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
-        "rank": 3,
+        "rank": 2,
         "title": "Malaysia draws 92,000 fans to each of BTS’ shows in KL - The Straits Times",
         "content": "Malaysia draws 92,000 fans to each of BTS’ shows in KL - The Straits Times",
         "heat": "🔥 曼谷/吉隆坡 KPOP·动漫实时情报",
         "tshirt_opportunity": "应援色块、巡演城市字样与二次元抽象线条T恤（严禁真人肖像/Logo）",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[曼谷/吉隆坡演出情报 #3] Malaysia draws 92,000 fans to each of BTS’ shows in KL - The Straits T。可借势布局应援纯色与城市主题款。",
+        "ai_summary": "🤖 AI实时解读：[曼谷/吉隆坡演出情报 #2] Malaysia draws 92,000 fans to each of BTS’ shows in KL - The Straits T。可借势布局应援纯色与城市主题款。",
         "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS0gxTmlDV0Y1ZkdKeHljV2F6d1ROZm1MZEV0VVRpRDZVRmlJTmdMaVpYdkotNTVQek95bnJUTjBrTkhZTHJPaWktTEttQi10NUpvOVFfalpKYy03UU5VLXpFdHdhaFdjbUJkUjVTWENyZUk0ZGtSeWJuVkxuSFRBREpKMkFYLW15bV9EN0M1TnBzcDVSM296X01oUWo4Nld3dHc?oc=5",
         "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS0gxTmlDV0Y1ZkdKeHljV2F6d1ROZm1MZEV0VVRpRDZVRmlJTmdMaVpYdkotNTVQek95bnJUTjBrTkhZTHJPaWktTEttQi10NUpvOVFfalpKYy03UU5VLXpFdHdhaFdjbUJkUjVTWENyZUk0ZGtSeWJuVkxuSFRBREpKMkFYLW15bV9EN0M1TnBzcDVSM296X01oUWo4Nld3dHc?oc=5",
         "ai_verified": true,
         "opportunity": "应援色块、巡演城市字样与二次元抽象线条T恤（严禁真人肖像/Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 3,
+        "title": "BTS fans report influenza A, Covid-19 infections after Kuala Lumpur concerts - The Vibes",
+        "content": "BTS fans report influenza A, Covid-19 infections after Kuala Lumpur concerts - The Vibes",
+        "heat": "🔥 曼谷/吉隆坡 KPOP·动漫实时情报",
+        "tshirt_opportunity": "应援色块、巡演城市字样与二次元抽象线条T恤（严禁真人肖像/Logo）",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[曼谷/吉隆坡演出情报 #3] BTS fans report influenza A, Covid-19 infections after Kuala Lumpur co。可借势布局应援纯色与城市主题款。",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV3NYMktIRUlHTkp0aFRaWnlNMXJBTG1oVklvMWFGYXpCbUNYN2V3VjdRV08tdUJmbExacVdUS1NNTWI2aW1GeFhFUzl6UndKVWk4a09CbUdRNGxBUEN6cmVoY0FlR1VNRnhUVnFBSXJwMzBsbXRQbmJKdEZJcWpEeUI3QlhkQmdLN1EzYXdrVlFvVnBxaUkwODE4UXlPOGx6X3lNTVo0ZjExeUFvd2VXMzlvVWJLUUpzaTduZWZwcHVxUQ?oc=5",
+        "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV3NYMktIRUlHTkp0aFRaWnlNMXJBTG1oVklvMWFGYXpCbUNYN2V3VjdRV08tdUJmbExacVdUS1NNTWI2aW1GeFhFUzl6UndKVWk4a09CbUdRNGxBUEN6cmVoY0FlR1VNRnhUVnFBSXJwMzBsbXRQbmJKdEZJcWpEeUI3QlhkQmdLN1EzYXdrVlFvVnBxaUkwODE4UXlPOGx6X3lNTVo0ZjExeUFvd2VXMzlvVWJLUUpzaTduZWZwcHVxUQ?oc=5",
+        "ai_verified": true,
+        "opportunity": "应援色块、巡演城市字样与二次元抽象线条T恤（严禁真人肖像/Logo）",
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 4,
@@ -5383,49 +5383,49 @@ window.DASHBOARD_DATA = {
         "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTXBxWmhyc1M0SmFZbElUbGlJV0c1c3lEdjhXdHdjSnlGZjJLUGtocFUwa0UtcXk3LVZWcmNHOUJCcko1MkV0cG1GU3h6d1NMckdBSmlrWkZMbkRiQTF1R0pEek9WalBLM0l0bjltTG1PbVY5enpINVY2ZWIxLXRVUHhzRE5yZ0dLNDd5RmtXZFNkMW8?oc=5",
         "ai_verified": true,
         "opportunity": "应援色块、巡演城市字样与二次元抽象线条T恤（严禁真人肖像/Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 5,
-        "title": "Traffic police prepare for busy weekend as major events converge in KL - The Malaysian Reserve",
-        "content": "Traffic police prepare for busy weekend as major events converge in KL - The Malaysian Reserve",
-        "heat": "🔥 曼谷/吉隆坡 KPOP·动漫实时情报",
-        "tshirt_opportunity": "应援色块、巡演城市字样与二次元抽象线条T恤（严禁真人肖像/Logo）",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[曼谷/吉隆坡演出情报 #5] Traffic police prepare for busy weekend as major events converge in KL。可借势布局应援纯色与城市主题款。",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWHh3U1YwMjVhay1QNXhpZE1wNzdIRlV0elRzUmJzSjZDMXJyNmN6a2plR0JsX2VBVGR3bUZ2OUpSdTFKbnptUUd5WTl5Vjk4SHRSV243U0VoLW40aXh2OW05NDVJSGIwZkhGeDRLUG5aNXVKWXUweXZ6ZFlLMWhMbTgzSnUzdzhEMU1QMzNnWW1ZdF9qU1ZJUzI4WUNEYllnaFVYMWw1dUF4Yk9CdWlZM3FHQTc?oc=5",
-        "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWHh3U1YwMjVhay1QNXhpZE1wNzdIRlV0elRzUmJzSjZDMXJyNmN6a2plR0JsX2VBVGR3bUZ2OUpSdTFKbnptUUd5WTl5Vjk4SHRSV243U0VoLW40aXh2OW05NDVJSGIwZkhGeDRLUG5aNXVKWXUweXZ6ZFlLMWhMbTgzSnUzdzhEMU1QMzNnWW1ZdF9qU1ZJUzI4WUNEYllnaFVYMWw1dUF4Yk9CdWlZM3FHQTc?oc=5",
-        "ai_verified": true,
-        "opportunity": "应援色块、巡演城市字样与二次元抽象线条T恤（严禁真人肖像/Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 6,
         "title": "Malaysian BTS fans go all out to turn Kuala Lumpur purple ahead of this weekend's sold-out concerts - CNA",
         "content": "Malaysian BTS fans go all out to turn Kuala Lumpur purple ahead of this weekend's sold-out concerts - CNA",
         "heat": "🔥 曼谷/吉隆坡 KPOP·动漫实时情报",
         "tshirt_opportunity": "应援色块、巡演城市字样与二次元抽象线条T恤（严禁真人肖像/Logo）",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[曼谷/吉隆坡演出情报 #6] Malaysian BTS fans go all out to turn Kuala Lumpur purple ahead of thi。可借势布局应援纯色与城市主题款。",
+        "ai_summary": "🤖 AI实时解读：[曼谷/吉隆坡演出情报 #5] Malaysian BTS fans go all out to turn Kuala Lumpur purple ahead of thi。可借势布局应援纯色与城市主题款。",
         "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ0swUDNXQmtvdFk0c3NYanRQaVh3TDhBdVgwQWY3cTN4MkVhT0lTYzdHQmxRYjA5azZFOGFNLXlWb3dxS1ZMdU5lc1pfOEt6SVlKbk5DR2hPaTFjVFI5eEpaZlpTaHRRSFE4ZXNQZ1RwbXVfa0NSZEpNOC1fM0JhU0l2elFxOGxaMjR4ODN5eDhwTzVOLW5KRlQweXIwZGNTS2JJOVh6VTdIWVJQb0Z3RHF6ZC1DcWM?oc=5",
         "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ0swUDNXQmtvdFk0c3NYanRQaVh3TDhBdVgwQWY3cTN4MkVhT0lTYzdHQmxRYjA5azZFOGFNLXlWb3dxS1ZMdU5lc1pfOEt6SVlKbk5DR2hPaTFjVFI5eEpaZlpTaHRRSFE4ZXNQZ1RwbXVfa0NSZEpNOC1fM0JhU0l2elFxOGxaMjR4ODN5eDhwTzVOLW5KRlQweXIwZGNTS2JJOVh6VTdIWVJQb0Z3RHF6ZC1DcWM?oc=5",
         "ai_verified": true,
         "opportunity": "应援色块、巡演城市字样与二次元抽象线条T恤（严禁真人肖像/Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
-        "rank": 7,
+        "rank": 6,
         "title": "CIMB-DBKL Concert Reimagines Kuala Lumpur Public Spaces Through Arts, Culture And Community - Bernama",
         "content": "CIMB-DBKL Concert Reimagines Kuala Lumpur Public Spaces Through Arts, Culture And Community - Bernama",
         "heat": "🔥 曼谷/吉隆坡 KPOP·动漫实时情报",
         "tshirt_opportunity": "应援色块、巡演城市字样与二次元抽象线条T恤（严禁真人肖像/Logo）",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[曼谷/吉隆坡演出情报 #7] CIMB-DBKL Concert Reimagines Kuala Lumpur Public Spaces Through Arts, 。可借势布局应援纯色与城市主题款。",
+        "ai_summary": "🤖 AI实时解读：[曼谷/吉隆坡演出情报 #6] CIMB-DBKL Concert Reimagines Kuala Lumpur Public Spaces Through Arts, 。可借势布局应援纯色与城市主题款。",
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE02TU9uMHVRNEFKNndienB1ZjBVeWx4QTE1dHBoR1hTcHdXUl9RQ2V1ZGQ1QTRjSFRKSGlJYktkM2xsMVc1Z3pHZjVuRzItd05zQWJMSjYyUnd1cENQS3RFTXhn?oc=5",
         "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE02TU9uMHVRNEFKNndienB1ZjBVeWx4QTE1dHBoR1hTcHdXUl9RQ2V1ZGQ1QTRjSFRKSGlJYktkM2xsMVc1Z3pHZjVuRzItd05zQWJMSjYyUnd1cENQS3RFTXhn?oc=5",
         "ai_verified": true,
         "opportunity": "应援色块、巡演城市字样与二次元抽象线条T恤（严禁真人肖像/Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 7,
+        "title": "Traffic police prepare for busy weekend as major events converge in KL - The Malaysian Reserve",
+        "content": "Traffic police prepare for busy weekend as major events converge in KL - The Malaysian Reserve",
+        "heat": "🔥 曼谷/吉隆坡 KPOP·动漫实时情报",
+        "tshirt_opportunity": "应援色块、巡演城市字样与二次元抽象线条T恤（严禁真人肖像/Logo）",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[曼谷/吉隆坡演出情报 #7] Traffic police prepare for busy weekend as major events converge in KL。可借势布局应援纯色与城市主题款。",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWHh3U1YwMjVhay1QNXhpZE1wNzdIRlV0elRzUmJzSjZDMXJyNmN6a2plR0JsX2VBVGR3bUZ2OUpSdTFKbnptUUd5WTl5Vjk4SHRSV243U0VoLW40aXh2OW05NDVJSGIwZkhGeDRLUG5aNXVKWXUweXZ6ZFlLMWhMbTgzSnUzdzhEMU1QMzNnWW1ZdF9qU1ZJUzI4WUNEYllnaFVYMWw1dUF4Yk9CdWlZM3FHQTc?oc=5",
+        "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWHh3U1YwMjVhay1QNXhpZE1wNzdIRlV0elRzUmJzSjZDMXJyNmN6a2plR0JsX2VBVGR3bUZ2OUpSdTFKbnptUUd5WTl5Vjk4SHRSV243U0VoLW40aXh2OW05NDVJSGIwZkhGeDRLUG5aNXVKWXUweXZ6ZFlLMWhMbTgzSnUzdzhEMU1QMzNnWW1ZdF9qU1ZJUzI4WUNEYllnaFVYMWw1dUF4Yk9CdWlZM3FHQTc?oc=5",
+        "ai_verified": true,
+        "opportunity": "应援色块、巡演城市字样与二次元抽象线条T恤（严禁真人肖像/Logo）",
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 8,
@@ -5439,7 +5439,7 @@ window.DASHBOARD_DATA = {
         "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVFo4SkNvTmEtRmQtYlllS0h6YlZrQ1Q5THBWQTQ1UTlMUWJ1eW40STdzcngzZVVyTmpjZGotMHc5ZUY0endiRFhBSmE1NTdrTklkVWFjb2xnU2VmRVVNWE1hS1A4alNXR3hKSWZiZHhoN1VWVDFSbVg4dXhHSVBBcW5yc05kWWpP?oc=5",
         "ai_verified": true,
         "opportunity": "应援色块、巡演城市字样与二次元抽象线条T恤（严禁真人肖像/Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 9,
@@ -5453,63 +5453,63 @@ window.DASHBOARD_DATA = {
         "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeENWMDI0cm5Yc3ROaWFMZlpmTEdmM1gtTlUyejNlMzNQLW1NN3lKT3F0elVja0tyb1ZxNGdJcTRLdXQ0cjlMNkY2TU42Uy1oTWRGWjdSMzZ0eG9YRnJTNmZiSmpiX2NEV1VhSTZzLTVPUE9MTkpYbG1FajdncHl6Qm9GWFNBUnRxeUdlaFNpeERTVlVhRm5MR3I1c2Z0U1pYN2EyUVpXVmgwX283aFNobXdpejBsM2h0NDhPVDNPZHJqLVpDb2x0UNIBzgFBVV95cUxPeHJNTGNJbDUwVkpJVE5IQWcyVWhHelVMUFc3Z0lsMnVObkk4ekdMSFBqd3NyZ1BLUUdQUWl6cFhSbExvYl9oeU1sU3Y1RzhobFI5TVd1RDBVWC1XR3YzQllpaUVUaHpJMWFwSzRUc2NvWldpcmJTVXdLaEkwQ1hUeFlEWXhRMmJKeGlLZURhbFRfaEd5eVZTbDBxalI3czJINFBTbXdBaWVQSHNiQVFGUHBWRGVFN0xsdEhKQ1puTW9ReWtWRDBSemFsYngtQQ?oc=5",
         "ai_verified": true,
         "opportunity": "应援色块、巡演城市字样与二次元抽象线条T恤（严禁真人肖像/Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 10,
-        "title": "14 Feb: 马思唯 MASIWEI THE LOTTERY TOUR Live in Kuala Lumpur - Star Planet",
-        "content": "14 Feb: 马思唯 MASIWEI THE LOTTERY TOUR Live in Kuala Lumpur - Star Planet",
-        "heat": "🔥 曼谷/吉隆坡 KPOP·动漫实时情报",
-        "tshirt_opportunity": "应援色块、巡演城市字样与二次元抽象线条T恤（严禁真人肖像/Logo）",
-        "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[曼谷/吉隆坡演出情报 #10] 14 Feb: 马思唯 MASIWEI THE LOTTERY TOUR Live in Kuala Lumpur - Star Plane。可借势布局应援纯色与城市主题款。",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ydDdTYjE2dm9GdnVkbzllYWstNEhtcVZSUEE0X0xmdTJIcXR2VnhfdFZUWFV1SmsxbWdBOGxuQ1hIVk1KQk1FVzdRazdGV0dNellSMXJ2RTE?oc=5",
-        "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ydDdTYjE2dm9GdnVkbzllYWstNEhtcVZSUEE0X0xmdTJIcXR2VnhfdFZUWFV1SmsxbWdBOGxuQ1hIVk1KQk1FVzdRazdGV0dNellSMXJ2RTE?oc=5",
-        "ai_verified": true,
-        "opportunity": "应援色块、巡演城市字样与二次元抽象线条T恤（严禁真人肖像/Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
-      },
-      {
-        "rank": 11,
         "title": "Traffic cops gear up for busy weekend - The Star",
         "content": "Traffic cops gear up for busy weekend - The Star",
         "heat": "🔥 曼谷/吉隆坡 KPOP·动漫实时情报",
         "tshirt_opportunity": "应援色块、巡演城市字样与二次元抽象线条T恤（严禁真人肖像/Logo）",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[曼谷/吉隆坡演出情报 #11] Traffic cops gear up for busy weekend - The Star。可借势布局应援纯色与城市主题款。",
+        "ai_summary": "🤖 AI实时解读：[曼谷/吉隆坡演出情报 #10] Traffic cops gear up for busy weekend - The Star。可借势布局应援纯色与城市主题款。",
         "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbDhEN0FWeWc1ZXNfbHVvUmNOSnZuN3dUZy1wZGZveTVIYWtWUHh0THllV2xNSzRJVVNKWVpYbThMbXdyTjN2WXdFWjlvQ2pLdm1pMWx3Y1U4Y0l0OFVHWV9ZYTRyY3BJNlkwZi00NVlKaWZrU3N2Z3VWLXlhYXRYUlhJU2N6ejNpTnlsYmtoX3Y?oc=5",
         "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbDhEN0FWeWc1ZXNfbHVvUmNOSnZuN3dUZy1wZGZveTVIYWtWUHh0THllV2xNSzRJVVNKWVpYbThMbXdyTjN2WXdFWjlvQ2pLdm1pMWx3Y1U4Y0l0OFVHWV9ZYTRyY3BJNlkwZi00NVlKaWZrU3N2Z3VWLXlhYXRYUlhJU2N6ejNpTnlsYmtoX3Y?oc=5",
         "ai_verified": true,
         "opportunity": "应援色块、巡演城市字样与二次元抽象线条T恤（严禁真人肖像/Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
-        "rank": 12,
-        "title": "BTS in Kuala Lumpur: Fans' Travel Guide to Reach Bukit Jalil Stadium - Tempo.co English",
-        "content": "BTS in Kuala Lumpur: Fans' Travel Guide to Reach Bukit Jalil Stadium - Tempo.co English",
+        "rank": 11,
+        "title": "14 Feb: 马思唯 MASIWEI THE LOTTERY TOUR Live in Kuala Lumpur - Star Planet",
+        "content": "14 Feb: 马思唯 MASIWEI THE LOTTERY TOUR Live in Kuala Lumpur - Star Planet",
         "heat": "🔥 曼谷/吉隆坡 KPOP·动漫实时情报",
         "tshirt_opportunity": "应援色块、巡演城市字样与二次元抽象线条T恤（严禁真人肖像/Logo）",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[曼谷/吉隆坡演出情报 #12] BTS in Kuala Lumpur: Fans' Travel Guide to Reach Bukit Jalil Stadium -。可借势布局应援纯色与城市主题款。",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbDN3TnpwTWd4anVOQ3hfR05rcnowVG1ZYXN2NWJfWEVOcldvdHNsWVpPd2RxbXMyQ2xGekEzRWdYcU1xOExSRUFJU3NIRk9tMGZWVi1WR2M5YW5jUF9MYTlnbG9TWllfQm0talMzdktKb2NSSmJLY0p0VXpJV2V4TW1JTUVKT2JTN0VfbzJVVkhqYzBNemZ1enlKaF94NGVK?oc=5",
-        "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbDN3TnpwTWd4anVOQ3hfR05rcnowVG1ZYXN2NWJfWEVOcldvdHNsWVpPd2RxbXMyQ2xGekEzRWdYcU1xOExSRUFJU3NIRk9tMGZWVi1WR2M5YW5jUF9MYTlnbG9TWllfQm0talMzdktKb2NSSmJLY0p0VXpJV2V4TW1JTUVKT2JTN0VfbzJVVkhqYzBNemZ1enlKaF94NGVK?oc=5",
+        "ai_summary": "🤖 AI实时解读：[曼谷/吉隆坡演出情报 #11] 14 Feb: 马思唯 MASIWEI THE LOTTERY TOUR Live in Kuala Lumpur - Star Plane。可借势布局应援纯色与城市主题款。",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ydDdTYjE2dm9GdnVkbzllYWstNEhtcVZSUEE0X0xmdTJIcXR2VnhfdFZUWFV1SmsxbWdBOGxuQ1hIVk1KQk1FVzdRazdGV0dNellSMXJ2RTE?oc=5",
+        "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ydDdTYjE2dm9GdnVkbzllYWstNEhtcVZSUEE0X0xmdTJIcXR2VnhfdFZUWFV1SmsxbWdBOGxuQ1hIVk1KQk1FVzdRazdGV0dNellSMXJ2RTE?oc=5",
         "ai_verified": true,
         "opportunity": "应援色块、巡演城市字样与二次元抽象线条T恤（严禁真人肖像/Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
-        "rank": 13,
+        "rank": 12,
         "title": "[Notice] “INTO THE WISH : Face Our WISH” IN KUALA LUMPUR NCTzen WISH Membership (GL) Pre-Sale Information - Weverse",
         "content": "[Notice] “INTO THE WISH : Face Our WISH” IN KUALA LUMPUR NCTzen WISH Membership (GL) Pre-Sale Information - Weverse",
         "heat": "🔥 曼谷/吉隆坡 KPOP·动漫实时情报",
         "tshirt_opportunity": "应援色块、巡演城市字样与二次元抽象线条T恤（严禁真人肖像/Logo）",
         "date": "2026-12-24",
-        "ai_summary": "🤖 AI实时解读：[曼谷/吉隆坡演出情报 #13] [Notice] “INTO THE WISH : Face Our WISH” IN KUALA LUMPUR NCTzen WISH M。可借势布局应援纯色与城市主题款。",
+        "ai_summary": "🤖 AI实时解读：[曼谷/吉隆坡演出情报 #12] [Notice] “INTO THE WISH : Face Our WISH” IN KUALA LUMPUR NCTzen WISH M。可借势布局应援纯色与城市主题款。",
         "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xN3d2aVZ5MFoyei1OSklqVDVUcUVyb2p0b0xKLVFuTnFDMkxLT0Fvb2l5V2p1ODRQRmpjMC1NQ1F4NS1OUS1TZUgtUWNoUkl4?oc=5",
         "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xN3d2aVZ5MFoyei1OSklqVDVUcUVyb2p0b0xKLVFuTnFDMkxLT0Fvb2l5V2p1ODRQRmpjMC1NQ1F4NS1OUS1TZUgtUWNoUkl4?oc=5",
         "ai_verified": true,
         "opportunity": "应援色块、巡演城市字样与二次元抽象线条T恤（严禁真人肖像/Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
+      },
+      {
+        "rank": 13,
+        "title": "BTS in Kuala Lumpur: Fans' Travel Guide to Reach Bukit Jalil Stadium - Tempo.co English",
+        "content": "BTS in Kuala Lumpur: Fans' Travel Guide to Reach Bukit Jalil Stadium - Tempo.co English",
+        "heat": "🔥 曼谷/吉隆坡 KPOP·动漫实时情报",
+        "tshirt_opportunity": "应援色块、巡演城市字样与二次元抽象线条T恤（严禁真人肖像/Logo）",
+        "date": "2026-12-24",
+        "ai_summary": "🤖 AI实时解读：[曼谷/吉隆坡演出情报 #13] BTS in Kuala Lumpur: Fans' Travel Guide to Reach Bukit Jalil Stadium -。可借势布局应援纯色与城市主题款。",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbDN3TnpwTWd4anVOQ3hfR05rcnowVG1ZYXN2NWJfWEVOcldvdHNsWVpPd2RxbXMyQ2xGekEzRWdYcU1xOExSRUFJU3NIRk9tMGZWVi1WR2M5YW5jUF9MYTlnbG9TWllfQm0talMzdktKb2NSSmJLY0p0VXpJV2V4TW1JTUVKT2JTN0VfbzJVVkhqYzBNemZ1enlKaF94NGVK?oc=5",
+        "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbDN3TnpwTWd4anVOQ3hfR05rcnowVG1ZYXN2NWJfWEVOcldvdHNsWVpPd2RxbXMyQ2xGekEzRWdYcU1xOExSRUFJU3NIRk9tMGZWVi1WR2M5YW5jUF9MYTlnbG9TWllfQm0talMzdktKb2NSSmJLY0p0VXpJV2V4TW1JTUVKT2JTN0VfbzJVVkhqYzBNemZ1enlKaF94NGVK?oc=5",
+        "ai_verified": true,
+        "opportunity": "应援色块、巡演城市字样与二次元抽象线条T恤（严禁真人肖像/Logo）",
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 14,
@@ -5523,7 +5523,7 @@ window.DASHBOARD_DATA = {
         "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOS01SNnlzdjUySS1iU2lEdV8tdWxZZWtma3M1REJ0cGxWY29ZS21XVjEzVE14QkFFM2FIdFJaWmZGa3RwcEtqVjlhS2FpcUlTY25LcnVuQV9VNU1LV3lEVGlXaC1YclgtSEVxWlV5MmNpcng4OVgwUFNQOVdxQks1ZmltNTh2VDVOTERDZzZaeHdpMUFZT2JRQ2NKLV9NTnU0VnZudl9fYmZtZW5MUFE?oc=5",
         "ai_verified": true,
         "opportunity": "应援色块、巡演城市字样与二次元抽象线条T恤（严禁真人肖像/Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       },
       {
         "rank": 15,
@@ -5537,7 +5537,7 @@ window.DASHBOARD_DATA = {
         "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVjA2ejVnTzBrQ0hSRlczZlBjeFowQUhpUWRkMDFCbTFqS1RZZFpOdS1aQ3FFZjZ3RHRFSGlpeGtyTmNYMm85TXY0ODhnYzRJU1pnaDJsQW1hNDBaT0lXQVRGVDd2V1JYTHFtY19uS3ZfS29KWmhnNnFaWXlzM1RvYzdUQ2NZTzk4U2huXzhUOGdFazVGbVptckFscGdPTzRCVjRXSHRFbmJnSDJ5VUxWRmhPdldMOGszMWs5RWhqandLcXlla2szNm9DMnI?oc=5",
         "ai_verified": true,
         "opportunity": "应援色块、巡演城市字样与二次元抽象线条T恤（严禁真人肖像/Logo）",
-        "normalized_at": "2026-12-24 00:57:40"
+        "normalized_at": "2026-12-24 16:01:31"
       }
     ]
   },
@@ -5609,7 +5609,7 @@ window.DASHBOARD_DATA = {
       "ai_summary": "CloudJoi 公开活动页：Mek Mulung Urban in Concert: Puteri Darah Putih，开始 2026-12-26，Black Box, DPAC, Empire Damansara, Selangor",
       "evidence_status": "official",
       "date_kind": "event_date",
-      "observed_at": "2026-12-24 00:56:21",
+      "observed_at": "2026-12-24 16:00:10",
       "verification": "CloudJoi 票务公开页（日期以票务页为准）"
     },
     {
@@ -5626,7 +5626,7 @@ window.DASHBOARD_DATA = {
       "ai_summary": "CloudJoi 公开活动页：Jamiroquai Night!，开始 2026-12-26，BoboKL",
       "evidence_status": "official",
       "date_kind": "event_date",
-      "observed_at": "2026-12-24 00:56:21",
+      "observed_at": "2026-12-24 16:00:10",
       "verification": "CloudJoi 票务公开页（日期以票务页为准）"
     },
     {
@@ -5643,7 +5643,7 @@ window.DASHBOARD_DATA = {
       "ai_summary": "CloudJoi 公开活动页：Christmas Carols at Bobo!，开始 2026-12-27，BoboKL",
       "evidence_status": "official",
       "date_kind": "event_date",
-      "observed_at": "2026-12-24 00:56:21",
+      "observed_at": "2026-12-24 16:00:10",
       "verification": "CloudJoi 票务公开页（日期以票务页为准）"
     },
     {
@@ -5675,7 +5675,7 @@ window.DASHBOARD_DATA = {
       "ai_summary": "CloudJoi 公开活动页：70s, 80s & 90s : The Ultimate Soul Mixtape with Jo Lixian，开始 2026-12-29，BoboKL",
       "evidence_status": "official",
       "date_kind": "event_date",
-      "observed_at": "2026-12-24 00:56:21",
+      "observed_at": "2026-12-24 16:00:10",
       "verification": "CloudJoi 票务公开页（日期以票务页为准）"
     },
     {
@@ -5692,7 +5692,7 @@ window.DASHBOARD_DATA = {
       "ai_summary": "CloudJoi 公开活动页：RESPECT - A Celebration of the woman who made music history，开始 2026-12-30，BoboKL",
       "evidence_status": "official",
       "date_kind": "event_date",
-      "observed_at": "2026-12-24 00:56:21",
+      "observed_at": "2026-12-24 16:00:10",
       "verification": "CloudJoi 票务公开页（日期以票务页为准）"
     },
     {
@@ -5709,7 +5709,7 @@ window.DASHBOARD_DATA = {
       "ai_summary": "CloudJoi 公开活动页：柒时·伴 Seven Years In Bloom，开始 2026-12-31，Permaisuri Zarith Sofiah Opera House 苏丹后查丽苏菲雅歌剧院",
       "evidence_status": "official",
       "date_kind": "event_date",
-      "observed_at": "2026-12-24 00:56:21",
+      "observed_at": "2026-12-24 16:00:10",
       "verification": "CloudJoi 票务公开页（日期以票务页为准）"
     },
     {
@@ -5726,7 +5726,7 @@ window.DASHBOARD_DATA = {
       "ai_summary": "CloudJoi 公开活动页：NEW YEAR's EVE with Al Terry's Blues Syndicate，开始 2026-12-31，BoboKL",
       "evidence_status": "official",
       "date_kind": "event_date",
-      "observed_at": "2026-12-24 00:56:21",
+      "observed_at": "2026-12-24 16:00:10",
       "verification": "CloudJoi 票务公开页（日期以票务页为准）"
     },
     {
@@ -5758,7 +5758,7 @@ window.DASHBOARD_DATA = {
       "ai_summary": "CloudJoi 公开活动页：SPOTLIGHT featuring the Elite Soloist Ensemble，开始 2027-01-02，Permaisuri Zarith Sofiah Opera House 苏丹后查丽苏菲雅歌剧院",
       "evidence_status": "official",
       "date_kind": "event_date",
-      "observed_at": "2026-12-24 00:56:21",
+      "observed_at": "2026-12-24 16:00:10",
       "verification": "CloudJoi 票务公开页（日期以票务页为准）"
     },
     {
@@ -5775,7 +5775,7 @@ window.DASHBOARD_DATA = {
       "ai_summary": "CloudJoi 公开活动页：The Golden Age of Cantopop & Mandopop from the 80s & 90s，开始 2027-01-05，BoboKL",
       "evidence_status": "official",
       "date_kind": "event_date",
-      "observed_at": "2026-12-24 00:56:21",
+      "observed_at": "2026-12-24 16:00:10",
       "verification": "CloudJoi 票务公开页（日期以票务页为准）"
     },
     {
@@ -5792,7 +5792,7 @@ window.DASHBOARD_DATA = {
       "ai_summary": "CloudJoi 公开活动页：CHEAPEST IN TOWN! Yap SomeMore : TELL ME A JOKE RETURNS! Live WEDNESDAYS & THURSDAYS night | 8.30PM at KL Comedy Corner Sunway | Malaysia Vibes Near Me Lesgoooo，开始 2027-01-06，KL Comedy Corner",
       "evidence_status": "official",
       "date_kind": "event_date",
-      "observed_at": "2026-12-24 00:56:21",
+      "observed_at": "2026-12-24 16:00:10",
       "verification": "CloudJoi 票务公开页（日期以票务页为准）"
     },
     {
@@ -5809,7 +5809,7 @@ window.DASHBOARD_DATA = {
       "ai_summary": "CloudJoi 公开活动页：Lal Meri : A Special Restaging，开始 2027-01-08，BoboKL",
       "evidence_status": "official",
       "date_kind": "event_date",
-      "observed_at": "2026-12-24 00:56:21",
+      "observed_at": "2026-12-24 16:00:10",
       "verification": "CloudJoi 票务公开页（日期以票务页为准）"
     },
     {
@@ -5935,7 +5935,7 @@ window.DASHBOARD_DATA = {
       "ai_summary": "CloudJoi 公开活动页：<Let’s KIIRAS>KIIRAS 1st KUALA LUMPUR FAN CONCERT 2027，开始 2027-01-16，Pentas 2, The Kuala Lumpur Performing Arts Centre (klpac)",
       "evidence_status": "official",
       "date_kind": "event_date",
-      "observed_at": "2026-12-24 00:56:21",
+      "observed_at": "2026-12-24 16:00:10",
       "verification": "CloudJoi 票务公开页（日期以票务页为准）"
     },
     {
@@ -5952,7 +5952,7 @@ window.DASHBOARD_DATA = {
       "ai_summary": "CloudJoi 公开活动页：Gig : Pesta Sobat Padi 2027，开始 2027-01-16，Sarang Suara Studio",
       "evidence_status": "official",
       "date_kind": "event_date",
-      "observed_at": "2026-12-24 00:56:21",
+      "observed_at": "2026-12-24 16:00:10",
       "verification": "CloudJoi 票务公开页（日期以票务页为准）"
     },
     {
@@ -5969,7 +5969,24 @@ window.DASHBOARD_DATA = {
       "ai_summary": "CloudJoi 公开活动页：Turn Up & Sing - UNWRITTEN，开始 2027-01-17，A Place Where - APW",
       "evidence_status": "official",
       "date_kind": "event_date",
-      "observed_at": "2026-12-24 00:56:21",
+      "observed_at": "2026-12-24 16:00:10",
+      "verification": "CloudJoi 票务公开页（日期以票务页为准）"
+    },
+    {
+      "date": "2027-01-18",
+      "type": "演唱会",
+      "name": "Soundtrack of Becoming with Melissa Indot",
+      "location": "BoboKL",
+      "site": "马来西亚站",
+      "source": "CloudJoi（票务公开页）",
+      "source_url": "https://www.cloudjoi.com/shows/8074-soundtrack-of-becoming-with-melissa-indot",
+      "official_url": "https://www.cloudjoi.com/shows/8074-soundtrack-of-becoming-with-melissa-indot",
+      "url": "https://www.cloudjoi.com/shows/8074-soundtrack-of-becoming-with-melissa-indot",
+      "opportunity": "结合演出主题做应援/氛围款（避免艺人肖像与官方 Logo）",
+      "ai_summary": "CloudJoi 公开活动页：Soundtrack of Becoming with Melissa Indot，开始 2027-01-18，BoboKL",
+      "evidence_status": "official",
+      "date_kind": "event_date",
+      "observed_at": "2026-12-24 16:00:10",
       "verification": "CloudJoi 票务公开页（日期以票务页为准）"
     },
     {
@@ -5986,6 +6003,23 @@ window.DASHBOARD_DATA = {
       "date_kind": "event_date",
       "evidence_status": "reported",
       "observed_at": "2026-11-13 16:10:03"
+    },
+    {
+      "date": "2027-01-21",
+      "type": "演唱会",
+      "name": "Juliette Music Sinfonia: Inaugural Concert",
+      "location": "Alliance Française de Kuala Lumpur",
+      "site": "马来西亚站",
+      "source": "CloudJoi（票务公开页）",
+      "source_url": "https://www.cloudjoi.com/shows/8070-juliette-music-sinfonia-inaugural-concert",
+      "official_url": "https://www.cloudjoi.com/shows/8070-juliette-music-sinfonia-inaugural-concert",
+      "url": "https://www.cloudjoi.com/shows/8070-juliette-music-sinfonia-inaugural-concert",
+      "opportunity": "结合演出主题做应援/氛围款（避免艺人肖像与官方 Logo）",
+      "ai_summary": "CloudJoi 公开活动页：Juliette Music Sinfonia: Inaugural Concert，开始 2027-01-21，Alliance Française de Kuala Lumpur",
+      "evidence_status": "official",
+      "date_kind": "event_date",
+      "observed_at": "2026-12-24 16:00:10",
+      "verification": "CloudJoi 票务公开页（日期以票务页为准）"
     },
     {
       "date": "2027-01-22",
@@ -6031,7 +6065,7 @@ window.DASHBOARD_DATA = {
       "ai_summary": "CloudJoi 公开活动页：Classical for Kids: The Magic Orchestra Map，开始 2027-01-23，Pentas 1, The Kuala Lumpur Performing Arts Centre (klpac)",
       "evidence_status": "official",
       "date_kind": "event_date",
-      "observed_at": "2026-12-24 00:56:21",
+      "observed_at": "2026-12-24 16:00:10",
       "verification": "CloudJoi 票务公开页（日期以票务页为准）"
     },
     {
@@ -6065,7 +6099,58 @@ window.DASHBOARD_DATA = {
       "ai_summary": "CloudJoi 公开活动页：Farah's Choice - A Celebration of Life Through Song & Dance，开始 2027-01-23，D Theatre Malaysia",
       "evidence_status": "official",
       "date_kind": "event_date",
-      "observed_at": "2026-12-24 00:56:21",
+      "observed_at": "2026-12-24 16:00:10",
+      "verification": "CloudJoi 票务公开页（日期以票务页为准）"
+    },
+    {
+      "date": "2027-01-23",
+      "type": "演唱会",
+      "name": "Under the Moonlight",
+      "location": "BoboKL",
+      "site": "马来西亚站",
+      "source": "CloudJoi（票务公开页）",
+      "source_url": "https://www.cloudjoi.com/shows/8073-under-the-moonlight",
+      "official_url": "https://www.cloudjoi.com/shows/8073-under-the-moonlight",
+      "url": "https://www.cloudjoi.com/shows/8073-under-the-moonlight",
+      "opportunity": "结合演出主题做应援/氛围款（避免艺人肖像与官方 Logo）",
+      "ai_summary": "CloudJoi 公开活动页：Under the Moonlight，开始 2027-01-23，BoboKL",
+      "evidence_status": "official",
+      "date_kind": "event_date",
+      "observed_at": "2026-12-24 16:00:10",
+      "verification": "CloudJoi 票务公开页（日期以票务页为准）"
+    },
+    {
+      "date": "2027-01-23",
+      "type": "演唱会",
+      "name": "UNWRITTEN MOTION -  The Art of Jazz Improvisation (Concert)",
+      "location": "Juliette Music & Arts Academy",
+      "site": "马来西亚站",
+      "source": "CloudJoi（票务公开页）",
+      "source_url": "https://www.cloudjoi.com/shows/8072-unwritten-motion-the-art-of-jazz-improvisation-concert",
+      "official_url": "https://www.cloudjoi.com/shows/8072-unwritten-motion-the-art-of-jazz-improvisation-concert",
+      "url": "https://www.cloudjoi.com/shows/8072-unwritten-motion-the-art-of-jazz-improvisation-concert",
+      "opportunity": "结合演出主题做应援/氛围款（避免艺人肖像与官方 Logo）",
+      "ai_summary": "CloudJoi 公开活动页：UNWRITTEN MOTION -  The Art of Jazz Improvisation (Concert)，开始 2027-01-23，Juliette Music & Arts Academy",
+      "evidence_status": "official",
+      "date_kind": "event_date",
+      "observed_at": "2026-12-24 16:00:10",
+      "verification": "CloudJoi 票务公开页（日期以票务页为准）"
+    },
+    {
+      "date": "2027-01-23",
+      "type": "演唱会",
+      "name": "Unwritten Motion - The Art of Jazz Improvisation (Workshop)",
+      "location": "Juliette Music & Arts Academy",
+      "site": "马来西亚站",
+      "source": "CloudJoi（票务公开页）",
+      "source_url": "https://www.cloudjoi.com/shows/8071-unwritten-motion-the-art-of-jazz-improvisation-workshop",
+      "official_url": "https://www.cloudjoi.com/shows/8071-unwritten-motion-the-art-of-jazz-improvisation-workshop",
+      "url": "https://www.cloudjoi.com/shows/8071-unwritten-motion-the-art-of-jazz-improvisation-workshop",
+      "opportunity": "结合演出主题做应援/氛围款（避免艺人肖像与官方 Logo）",
+      "ai_summary": "CloudJoi 公开活动页：Unwritten Motion - The Art of Jazz Improvisation (Workshop)，开始 2027-01-23，Juliette Music & Arts Academy",
+      "evidence_status": "official",
+      "date_kind": "event_date",
+      "observed_at": "2026-12-24 16:00:10",
       "verification": "CloudJoi 票务公开页（日期以票务页为准）"
     },
     {
@@ -6406,7 +6491,7 @@ window.DASHBOARD_DATA = {
       "ai_summary": "CloudJoi 公开活动页：Dimensions of Expression: Vincent Ong Piano Recital，开始 2027-03-27，Permaisuri Zarith Sofiah Opera House 苏丹后查丽苏菲雅歌剧院",
       "evidence_status": "official",
       "date_kind": "event_date",
-      "observed_at": "2026-12-24 00:56:21",
+      "observed_at": "2026-12-24 16:00:10",
       "verification": "CloudJoi 票务公开页（日期以票务页为准）"
     },
     {
@@ -6678,238 +6763,238 @@ window.DASHBOARD_DATA = {
       "kind": "潮玩萌宠",
       "region": "全球 / 东南亚首位",
       "wiki_title": "Pop_Mart",
-      "views_30d": 8103,
+      "views_30d": 8361,
       "news_7d": "15 篇",
-      "growth": "-2%",
+      "growth": "+3%",
       "opportunity": "暗黑怪萌森林精灵风 / 搪胶脸二创印花 / 恶搞手办插画款",
       "notes": "泰国顶流现象级 IP，Lisa 社交网络多次上身带火，全东南亚门店断货，T 恤潮流印花第一梯队。",
-      "views_prev": 8291,
+      "views_prev": 8103,
       "views_30d_asof": "2026-12-23",
-      "fetched_at": "2026-12-24 00:56:21"
+      "fetched_at": "2026-12-24 16:00:10"
     },
     {
       "name": "Moo Deng (弹跳猪)",
       "kind": "潮玩萌宠",
       "region": "泰国本土 / 全球病毒式",
       "wiki_title": "Moo_Deng",
-      "views_30d": 35174,
+      "views_30d": 35689,
       "news_7d": "95+ 篇",
-      "growth": "-5%",
+      "growth": "+1%",
       "opportunity": "水光嘟嘟脸萌系表情包 / 暴躁发脾气反差萌 / 泰文搞笑字母印花",
       "notes": "芭提雅野生动物园全球爆火侏儒河马，海外社媒二创播放破 8 亿，适合宽松慵懒风打底 T 恤。",
-      "views_prev": 36860,
+      "views_prev": 35174,
       "views_30d_asof": "2026-12-23",
-      "fetched_at": "2026-12-24 00:56:21"
+      "fetched_at": "2026-12-24 16:00:10"
     },
     {
       "name": "Chiikawa (吉伊卡哇)",
       "kind": "潮玩萌宠",
       "region": "东南亚超高渗透率",
       "wiki_title": "Chiikawa",
-      "views_30d": 34851,
+      "views_30d": 36897,
       "news_7d": "15 篇",
-      "growth": "-3%",
+      "growth": "+6%",
       "opportunity": "乌萨奇怪叫挥刀 / 飞头小八委屈落泪 / 治愈系小插画口袋印花",
       "notes": "日韩与泰马年轻女性受众第一热度，情绪共鸣强烈，小巧胸前刺绣/数码直喷出单极快。",
-      "views_prev": 35912,
+      "views_prev": 34851,
       "views_30d_asof": "2026-12-23",
-      "fetched_at": "2026-12-24 00:56:21"
+      "fetched_at": "2026-12-24 16:00:10"
     },
     {
       "name": "Kuromi / Sanrio (库洛米 · 三丽鸥)",
       "kind": "潮玩萌宠",
       "region": "全球 / 东南亚常青",
       "wiki_title": "Kuromi",
-      "views_30d": 18005,
+      "views_30d": 18552,
       "news_7d": "52 篇",
-      "growth": "-4%",
+      "growth": "+3%",
       "opportunity": "暗黑甜酷少女风 / 哥特骷髅蝴蝶结 / 紫黑撞色拼接长短袖",
       "notes": "东南亚少女及机车甜酷风核心基本盘，长青印花类目，受众复购率极高。",
-      "views_prev": 18752,
+      "views_prev": 18005,
       "views_30d_asof": "2026-12-23",
-      "fetched_at": "2026-12-24 00:56:21"
+      "fetched_at": "2026-12-24 16:00:10"
     },
     {
       "name": "Capybara (水豚卡皮巴拉)",
       "kind": "潮玩萌宠",
       "region": "全球泛流行",
       "wiki_title": "Capybara",
-      "views_30d": 84550,
+      "views_30d": 87462,
       "news_7d": "45 篇",
-      "growth": "-4%",
+      "growth": "+3%",
       "opportunity": "头顶橘子泡澡 / 情绪稳定佛系摆烂 / 慵懒中性风印花",
       "notes": "年轻人情绪表达第一符号，适合居家、情侣装、中性廓形纯棉短袖。",
-      "views_prev": 87729,
+      "views_prev": 84550,
       "views_30d_asof": "2026-12-23",
-      "fetched_at": "2026-12-24 00:56:21"
+      "fetched_at": "2026-12-24 16:00:10"
     },
     {
       "name": "Venom (毒液: 最后一舞)",
       "kind": "电影大片",
       "region": "泰马院线票房榜首",
       "wiki_title": "Venom:_The_Last_Dance",
-      "views_30d": 43712,
+      "views_30d": 45568,
       "news_7d": "86 篇",
-      "growth": "-3%",
+      "growth": "+4%",
       "opportunity": "液态金属反光印花 / 大面积暗黑獠牙后背印花 / 机能风水洗重磅 T",
       "notes": "漫威反英雄完结篇，泰马院线公映中，男性受众极佳热销题材。",
-      "views_prev": 45149,
+      "views_prev": 43712,
       "views_30d_asof": "2026-12-23",
-      "fetched_at": "2026-12-24 00:56:21"
+      "fetched_at": "2026-12-24 16:00:10"
     },
     {
       "name": "Gladiator II (角斗士 2)",
       "kind": "电影大片",
       "region": "泰马院线 11 月公映",
       "wiki_title": "Gladiator_II",
-      "views_30d": 115448,
+      "views_30d": 118334,
       "news_7d": "1 篇",
-      "growth": "-2%",
+      "growth": "+2%",
       "opportunity": "古罗马大理石雕塑破损风 / 油画复古做旧 / 战损版重磅粗织纯棉",
       "notes": "雷德利·斯科特年度史诗巨制，复古街头风设计最佳载体。",
-      "views_prev": 118250,
+      "views_prev": 115448,
       "views_30d_asof": "2026-12-23",
-      "fetched_at": "2026-12-24 00:56:21"
+      "fetched_at": "2026-12-24 16:00:10"
     },
     {
       "name": "Squid Game 2 (鱿鱼游戏 第二季)",
       "kind": "热门剧集",
       "region": "全球 / 东南亚预期峰值",
       "wiki_title": "Squid_Game_season_2",
-      "views_30d": 13252,
+      "views_30d": 13763,
       "news_7d": "7 篇",
-      "growth": "-3%",
+      "growth": "+4%",
       "opportunity": "456 绿色运动号码服二创 / 经典几何圆三角方块 / 悬疑暗黑插画",
       "notes": "Netflix 12 月全球上映预热顶流，东南亚现象级爆款，预售应援需求巨大。",
-      "views_prev": 13687,
+      "views_prev": 13252,
       "views_30d_asof": "2026-12-23",
-      "fetched_at": "2026-12-24 00:56:21"
+      "fetched_at": "2026-12-24 16:00:10"
     },
     {
       "name": "Wednesday (星期三 · 亚当斯一家)",
       "kind": "热门剧集",
       "region": "全球",
       "wiki_title": "Wednesday_(TV_series)",
-      "views_30d": 72734,
+      "views_30d": 74913,
       "news_7d": "27 篇",
-      "growth": "-4%",
+      "growth": "+3%",
       "opportunity": "黑白条纹学院风 / 哥特怪诞古着插画 / 孤僻酷女孩态度标语",
       "notes": "欧美及东南亚女装长青印花系列，黑五与秋冬长袖核心主推款。",
-      "views_prev": 75570,
+      "views_prev": 72734,
       "views_30d_asof": "2026-12-23",
-      "fetched_at": "2026-12-24 00:56:21"
+      "fetched_at": "2026-12-24 16:00:10"
     },
     {
       "name": "Spider-Man (漫威蜘蛛侠)",
       "kind": "美漫长青",
       "region": "全球",
       "wiki_title": "Spider-Man",
-      "views_30d": 125679,
+      "views_30d": 130762,
       "news_7d": "1 篇",
-      "growth": "-3%",
+      "growth": "+4%",
       "opportunity": "美漫分镜复古网点印花 / 蜘蛛丝极简线条 / 街头滑板涂鸦二创",
       "notes": "全年龄段通吃长青 IP，男童、情侣、街头青年受众无死角。",
-      "views_prev": 129222,
+      "views_prev": 125679,
       "views_30d_asof": "2026-12-23",
-      "fetched_at": "2026-12-24 00:56:21"
+      "fetched_at": "2026-12-24 16:00:10"
     },
     {
       "name": "Stüssy (斯图西风向标)",
       "kind": "街头潮流",
       "region": "全球 / 东南亚青年",
       "wiki_title": "Stüssy",
-      "views_30d": 10069,
+      "views_30d": 10378,
       "news_7d": "39 篇",
-      "growth": "-4%",
+      "growth": "+3%",
       "opportunity": "美式复古手写签名体 / 8号球 / 骰子 / 冲浪滑板街头涂鸦",
       "notes": "东南亚街头文化核心审美源泉，借鉴其构图排版与复古美学，T 恤出单极具保障。",
-      "views_prev": 10456,
+      "views_prev": 10069,
       "views_30d_asof": "2026-12-23",
-      "fetched_at": "2026-12-24 00:56:21"
+      "fetched_at": "2026-12-24 16:00:10"
     },
     {
       "name": "Chrome Hearts (克罗心美学)",
       "kind": "潮流风格",
       "region": "全球 / 亚文化顶流",
       "wiki_title": "Chrome_Hearts",
-      "views_30d": 16543,
+      "views_30d": 17020,
       "news_7d": "34 篇",
-      "growth": "-3%",
+      "growth": "+3%",
       "opportunity": "哥特中世纪十字架 / 鸢尾花藤蔓花纹 / 马蹄铁环形字母排版",
       "notes": "东南亚朋克、机能、夜店穿搭标志性元素，适合重磅黑白灰大面积后背印花。",
-      "views_prev": 17077,
+      "views_prev": 16543,
       "views_30d_asof": "2026-12-23",
-      "fetched_at": "2026-12-24 00:56:21"
+      "fetched_at": "2026-12-24 16:00:10"
     },
     {
       "name": "Chainsaw Man (电锯人 蕾塞篇)",
       "kind": "热血动漫",
       "region": "全球 / 泰马极高期待",
       "wiki_title": "Chainsaw_Man",
-      "views_30d": 47681,
+      "views_30d": 49677,
       "news_7d": "1 篇",
-      "growth": "-3%",
+      "growth": "+4%",
       "opportunity": "电锯齿轮机械线条 / 炸弹少女波普风波点 / 暴力美学撞色设计",
       "notes": "剧场版全球预热中，东南亚漫迷应援热度极高。",
-      "views_prev": 49357,
+      "views_prev": 47681,
       "views_30d_asof": "2026-12-23",
-      "fetched_at": "2026-12-24 00:56:21"
+      "fetched_at": "2026-12-24 16:00:10"
     },
     {
       "name": "Demon Slayer (鬼灭之刃 无限城篇)",
       "kind": "热血动漫",
       "region": "全球院线霸主",
       "wiki_title": "Demon_Slayer:_Kimetsu_no_Yaiba",
-      "views_30d": 57334,
+      "views_30d": 59258,
       "news_7d": "3 篇",
-      "growth": "-3%",
+      "growth": "+3%",
       "opportunity": "日式和风浮世绘水浪 / 烈火刀光几何纹路 / 黑色重磅落肩款",
       "notes": "院线剧场版三部曲首部制作中，家庭与青年通吃级长红选品题材。",
-      "views_prev": 59375,
+      "views_prev": 57334,
       "views_30d_asof": "2026-12-23",
-      "fetched_at": "2026-12-24 00:56:21"
+      "fetched_at": "2026-12-24 16:00:10"
     },
     {
       "name": "One Piece (海贼王 · 太阳神尼卡)",
       "kind": "热血动漫",
       "region": "全球",
       "wiki_title": "One_Piece",
-      "views_30d": 108973,
+      "views_30d": 111806,
       "news_7d": "77 篇",
-      "growth": "-4%",
+      "growth": "+3%",
       "opportunity": "白色太阳神尼卡云雾剪影 / 自由奔跑大线条 / 复古通缉令做旧",
       "notes": "二十年长青第一动漫，东南亚男性消费主力，版型宜走宽松街头风。",
-      "views_prev": 113276,
+      "views_prev": 108973,
       "views_30d_asof": "2026-12-23",
-      "fetched_at": "2026-12-24 00:56:21"
+      "fetched_at": "2026-12-24 16:00:10"
     }
   ],
   "fx": {
     "TH": {
       "usd_thb": "34.07",
       "thb_cny": "0.1969",
-      "as_of": "2026-12-24 00:56"
+      "as_of": "2026-12-24 16:00"
     },
     "MY": {
-      "usd_myr": "4.18",
-      "myr_cny": "1.6053",
-      "as_of": "2026-12-24 00:56"
+      "usd_myr": "4.17",
+      "myr_cny": "1.6091",
+      "as_of": "2026-12-24 16:00"
     }
   },
   "weather": {
     "TH": {
       "city": "曼谷",
-      "temp": "27.2°C",
+      "temp": "33.3°C",
       "rain": "0%",
       "advice": "常规纯棉款可推",
-      "source_time": "2026-12-24T00:56"
+      "source_time": "2026-12-24T16:00"
     },
     "MY": {
       "city": "吉隆坡",
-      "temp": "25.0°C",
-      "rain": "18%",
-      "advice": "常规纯棉款可推",
-      "source_time": "2026-12-24T00:56"
+      "temp": "29.9°C",
+      "rain": "100%",
+      "advice": "降雨概率高，建议快干/防水款并提前备货",
+      "source_time": "2026-12-24T16:00"
     }
   },
   "store_status": [
@@ -7376,17 +7461,17 @@ window.DASHBOARD_DATA = {
     },
     {
       "rank": 2,
-      "name": "The Odyssey (2026)",
-      "artist": "Christopher Nolan",
+      "name": "Skyfall",
+      "artist": "Sam Mendes",
       "kind": "动作冒险",
       "site": "🇹🇭 泰国站",
-      "cinema": "Apple TH 实时榜 #2 · Christopher Nolan",
-      "release_date": "2026-07-17",
+      "cinema": "Apple TH 实时榜 #2 · Sam Mendes",
+      "release_date": "2012-10-23",
       "date": "2026-12-24",
       "hot_score": "🔥 实时排名 #2",
-      "opportunity": "提取「The Odyssey (2026)」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-      "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #2] 「The Odyssey (2026)」（Action & Adventure），发行/更新 2026-07-17。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-      "url": "https://itunes.apple.com/th/movie/the-odyssey-2026/id6822007631?uo=2",
+      "opportunity": "提取「Skyfall」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+      "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #2] 「Skyfall」（Action & Adventure），发行/更新 2012-10-23。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+      "url": "https://itunes.apple.com/th/movie/skyfall/id598856950?uo=2",
       "verified": "✓ Apple官方实时接口",
       "kind_en": "Action & Adventure",
       "date_basis": "original_release",
@@ -7412,19 +7497,19 @@ window.DASHBOARD_DATA = {
     },
     {
       "rank": 3,
-      "name": "Skyfall",
-      "artist": "Sam Mendes",
-      "kind": "动作冒险",
+      "name": "The Shawshank Redemption",
+      "artist": "Frank Darabont",
+      "kind": "剧情",
       "site": "🇹🇭 泰国站",
-      "cinema": "Apple TH 实时榜 #3 · Sam Mendes",
-      "release_date": "2012-10-23",
+      "cinema": "Apple TH 实时榜 #3 · Frank Darabont",
+      "release_date": "1994-09-23",
       "date": "2026-12-24",
       "hot_score": "🔥 实时排名 #3",
-      "opportunity": "提取「Skyfall」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-      "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #3] 「Skyfall」（Action & Adventure），发行/更新 2012-10-23。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-      "url": "https://itunes.apple.com/th/movie/skyfall/id598856950?uo=2",
+      "opportunity": "提取「The Shawshank Rede」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+      "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #3] 「The Shawshank Redemption」（Drama），发行/更新 1994-09-23。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+      "url": "https://itunes.apple.com/th/movie/the-shawshank-redemption/id282875479?uo=2",
       "verified": "✓ Apple官方实时接口",
-      "kind_en": "Action & Adventure",
+      "kind_en": "Drama",
       "date_basis": "original_release",
       "chart_date": "2026-12-24"
     },
@@ -7448,106 +7533,34 @@ window.DASHBOARD_DATA = {
     },
     {
       "rank": 4,
-      "name": "The Shawshank Redemption",
-      "artist": "Frank Darabont",
-      "kind": "剧情",
-      "site": "🇹🇭 泰国站",
-      "cinema": "Apple TH 实时榜 #4 · Frank Darabont",
-      "release_date": "1994-09-23",
-      "date": "2026-12-24",
-      "hot_score": "🔥 实时排名 #4",
-      "opportunity": "提取「The Shawshank Rede」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-      "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #4] 「The Shawshank Redemption」（Drama），发行/更新 1994-09-23。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-      "url": "https://itunes.apple.com/th/movie/the-shawshank-redemption/id282875479?uo=2",
-      "verified": "✓ Apple官方实时接口",
-      "kind_en": "Drama",
-      "date_basis": "original_release",
-      "chart_date": "2026-12-24"
-    },
-    {
-      "rank": 4,
-      "name": "Obsession (2026)",
-      "artist": "Curry Barker",
-      "kind": "恐怖",
-      "site": "🇲🇾 马来西亚站",
-      "cinema": "Apple MY 实时榜 #4 · Curry Barker",
-      "release_date": "2026-05-15",
-      "date": "2026-12-24",
-      "hot_score": "🔥 实时排名 #4",
-      "opportunity": "提取「Obsession (2026)」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-      "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #4] 「Obsession (2026)」（Horror），发行/更新 2026-05-15。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-      "url": "https://itunes.apple.com/my/movie/obsession-2026/id6795652739?uo=2",
-      "verified": "✓ Apple官方实时接口",
-      "kind_en": "Horror",
-      "date_basis": "original_release",
-      "chart_date": "2026-12-24"
-    },
-    {
-      "rank": 5,
-      "name": "Challengers",
-      "artist": "Luca Guadagnino",
-      "kind": "剧情",
-      "site": "🇹🇭 泰国站",
-      "cinema": "Apple TH 实时榜 #5 · Luca Guadagnino",
-      "release_date": "2024-06-20",
-      "date": "2026-12-24",
-      "hot_score": "🔥 实时排名 #5",
-      "opportunity": "提取「Challengers」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-      "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #5] 「Challengers」（Drama），发行/更新 2024-06-20。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-      "url": "https://itunes.apple.com/th/movie/challengers/id1738954838?uo=2",
-      "verified": "✓ Apple官方实时接口",
-      "kind_en": "Drama",
-      "date_basis": "original_release",
-      "chart_date": "2026-12-24"
-    },
-    {
-      "rank": 5,
-      "name": "Skyfall",
-      "artist": "Sam Mendes",
+      "name": "The Odyssey (2026)",
+      "artist": "Christopher Nolan",
       "kind": "动作冒险",
-      "site": "🇲🇾 马来西亚站",
-      "cinema": "Apple MY 实时榜 #5 · Sam Mendes",
-      "release_date": "2012-10-23",
+      "site": "🇹🇭 泰国站",
+      "cinema": "Apple TH 实时榜 #4 · Christopher Nolan",
+      "release_date": "2026-07-17",
       "date": "2026-12-24",
-      "hot_score": "🔥 实时排名 #5",
-      "opportunity": "提取「Skyfall」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-      "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #5] 「Skyfall」（Action & Adventure），发行/更新 2012-10-23。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-      "url": "https://itunes.apple.com/my/movie/skyfall/id598856950?uo=2",
+      "hot_score": "🔥 实时排名 #4",
+      "opportunity": "提取「The Odyssey (2026)」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+      "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #4] 「The Odyssey (2026)」（Action & Adventure），发行/更新 2026-07-17。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+      "url": "https://itunes.apple.com/th/movie/the-odyssey-2026/id6822007631?uo=2",
       "verified": "✓ Apple官方实时接口",
       "kind_en": "Action & Adventure",
       "date_basis": "original_release",
       "chart_date": "2026-12-24"
     },
     {
-      "rank": 6,
-      "name": "The Green Mile",
-      "artist": "Frank Darabont",
-      "kind": "剧情",
-      "site": "🇹🇭 泰国站",
-      "cinema": "Apple TH 实时榜 #6 · Frank Darabont",
-      "release_date": "1999-12-10",
-      "date": "2026-12-24",
-      "hot_score": "🔥 实时排名 #6",
-      "opportunity": "提取「The Green Mile」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-      "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #6] 「The Green Mile」（Drama），发行/更新 1999-12-10。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-      "url": "https://itunes.apple.com/th/movie/the-green-mile/id1598232840?uo=2",
-      "verified": "✓ Apple官方实时接口",
-      "kind_en": "Drama",
-      "date_basis": "original_release",
-      "chart_date": "2026-12-24"
-    },
-    {
-      "rank": 6,
+      "rank": 4,
       "name": "Jumanji: The Next Level",
       "artist": "Jake Kasdan",
       "kind": "动作冒险",
       "site": "🇲🇾 马来西亚站",
-      "cinema": "Apple MY 实时榜 #6 · Jake Kasdan",
+      "cinema": "Apple MY 实时榜 #4 · Jake Kasdan",
       "release_date": "2019-12-05",
       "date": "2026-12-24",
-      "hot_score": "🔥 实时排名 #6",
+      "hot_score": "🔥 实时排名 #4",
       "opportunity": "提取「Jumanji: The Next 」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-      "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #6] 「Jumanji: The Next Level」（Action & Adventure），发行/更新 2019-12-05。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+      "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #4] 「Jumanji: The Next Level」（Action & Adventure），发行/更新 2019-12-05。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
       "url": "https://itunes.apple.com/my/movie/jumanji-the-next-level/id1497830292?uo=2",
       "verified": "✓ Apple官方实时接口",
       "kind_en": "Action & Adventure",
@@ -7555,17 +7568,17 @@ window.DASHBOARD_DATA = {
       "chart_date": "2026-12-24"
     },
     {
-      "rank": 7,
+      "rank": 5,
       "name": "Unforgiven",
       "artist": "Unknown",
       "kind": "西部",
       "site": "🇹🇭 泰国站",
-      "cinema": "Apple TH 实时榜 #7 · Unknown",
+      "cinema": "Apple TH 实时榜 #5 · Unknown",
       "release_date": "1993-04-24",
       "date": "2026-12-24",
-      "hot_score": "🔥 实时排名 #7",
+      "hot_score": "🔥 实时排名 #5",
       "opportunity": "提取「Unforgiven」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-      "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #7] 「Unforgiven」（Western），发行/更新 1993-04-24。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+      "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #5] 「Unforgiven」（Western），发行/更新 1993-04-24。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
       "url": "https://itunes.apple.com/th/movie/unforgiven/id516227533?uo=2",
       "verified": "✓ Apple官方实时接口",
       "kind_en": "Western",
@@ -7573,38 +7586,92 @@ window.DASHBOARD_DATA = {
       "chart_date": "2026-12-24"
     },
     {
-      "rank": 7,
-      "name": "The Hunger Games: The Ballad of Songbirds & Snakes",
-      "artist": "Francis Lawrence",
-      "kind": "动作冒险",
+      "rank": 5,
+      "name": "Resident Evil (2026)",
+      "artist": "Zach Cregger",
+      "kind": "恐怖",
       "site": "🇲🇾 马来西亚站",
-      "cinema": "Apple MY 实时榜 #7 · Francis Lawrence",
-      "release_date": "2023-11-15",
+      "cinema": "Apple MY 实时榜 #5 · Zach Cregger",
+      "release_date": "2026-09-16",
       "date": "2026-12-24",
-      "hot_score": "🔥 实时排名 #7",
-      "opportunity": "提取「The Hunger Games: 」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-      "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #7] 「The Hunger Games: The Ballad of Songbirds & Snakes」（Action & Adventure），发行/更新 2023-11-15。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-      "url": "https://itunes.apple.com/my/movie/the-hunger-games-the-ballad-of-songbirds-snakes/id1740919148?uo=2",
+      "hot_score": "🔥 实时排名 #5",
+      "opportunity": "提取「Resident Evil (202」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+      "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #5] 「Resident Evil (2026)」（Horror），发行/更新 2026-09-16。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+      "url": "https://itunes.apple.com/my/movie/resident-evil-2026/id6822733532?uo=2",
       "verified": "✓ Apple官方实时接口",
-      "kind_en": "Action & Adventure",
+      "kind_en": "Horror",
       "date_basis": "original_release",
       "chart_date": "2026-12-24"
     },
     {
-      "rank": 8,
-      "name": "One Flew Over The Cuckoo's Nest",
-      "artist": "Miloš Forman",
-      "kind": "喜剧",
+      "rank": 6,
+      "name": "Challengers",
+      "artist": "Luca Guadagnino",
+      "kind": "剧情",
       "site": "🇹🇭 泰国站",
-      "cinema": "Apple TH 实时榜 #8 · Miloš Forman",
-      "release_date": "2025-11-11",
+      "cinema": "Apple TH 实时榜 #6 · Luca Guadagnino",
+      "release_date": "2024-06-20",
       "date": "2026-12-24",
-      "hot_score": "🔥 实时排名 #8",
-      "opportunity": "提取「One Flew Over The 」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-      "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #8] 「One Flew Over The Cuckoo's Nest」（Comedy），发行/更新 2025-11-11。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-      "url": "https://itunes.apple.com/th/movie/one-flew-over-the-cuckoos-nest/id278291787?uo=2",
+      "hot_score": "🔥 实时排名 #6",
+      "opportunity": "提取「Challengers」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+      "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #6] 「Challengers」（Drama），发行/更新 2024-06-20。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+      "url": "https://itunes.apple.com/th/movie/challengers/id1738954838?uo=2",
+      "verified": "✓ Apple官方实时接口",
+      "kind_en": "Drama",
+      "date_basis": "original_release",
+      "chart_date": "2026-12-24"
+    },
+    {
+      "rank": 6,
+      "name": "Tropic Thunder",
+      "artist": "Ben Stiller",
+      "kind": "喜剧",
+      "site": "🇲🇾 马来西亚站",
+      "cinema": "Apple MY 实时榜 #6 · Ben Stiller",
+      "release_date": "2008-10-23",
+      "date": "2026-12-24",
+      "hot_score": "🔥 实时排名 #6",
+      "opportunity": "提取「Tropic Thunder」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+      "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #6] 「Tropic Thunder」（Comedy），发行/更新 2008-10-23。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+      "url": "https://itunes.apple.com/my/movie/tropic-thunder/id291563909?uo=2",
       "verified": "✓ Apple官方实时接口",
       "kind_en": "Comedy",
+      "date_basis": "original_release",
+      "chart_date": "2026-12-24"
+    },
+    {
+      "rank": 7,
+      "name": "Tropic Thunder",
+      "artist": "Ben Stiller",
+      "kind": "喜剧",
+      "site": "🇹🇭 泰国站",
+      "cinema": "Apple TH 实时榜 #7 · Ben Stiller",
+      "release_date": "2008-08-13",
+      "date": "2026-12-24",
+      "hot_score": "🔥 实时排名 #7",
+      "opportunity": "提取「Tropic Thunder」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+      "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #7] 「Tropic Thunder」（Comedy），发行/更新 2008-08-13。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+      "url": "https://itunes.apple.com/th/movie/tropic-thunder/id291563909?uo=2",
+      "verified": "✓ Apple官方实时接口",
+      "kind_en": "Comedy",
+      "date_basis": "original_release",
+      "chart_date": "2026-12-24"
+    },
+    {
+      "rank": 7,
+      "name": "Obsession (2026)",
+      "artist": "Curry Barker",
+      "kind": "恐怖",
+      "site": "🇲🇾 马来西亚站",
+      "cinema": "Apple MY 实时榜 #7 · Curry Barker",
+      "release_date": "2026-05-15",
+      "date": "2026-12-24",
+      "hot_score": "🔥 实时排名 #7",
+      "opportunity": "提取「Obsession (2026)」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+      "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #7] 「Obsession (2026)」（Horror），发行/更新 2026-05-15。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+      "url": "https://itunes.apple.com/my/movie/obsession-2026/id6795652739?uo=2",
+      "verified": "✓ Apple官方实时接口",
+      "kind_en": "Horror",
       "date_basis": "original_release",
       "chart_date": "2026-12-24"
     },
@@ -7613,34 +7680,52 @@ window.DASHBOARD_DATA = {
       "name": "Resident Evil (2026)",
       "artist": "Zach Cregger",
       "kind": "恐怖",
-      "site": "🇲🇾 马来西亚站",
-      "cinema": "Apple MY 实时榜 #8 · Zach Cregger",
-      "release_date": "2026-09-16",
+      "site": "🇹🇭 泰国站",
+      "cinema": "Apple TH 实时榜 #8 · Zach Cregger",
+      "release_date": "2026-09-24",
       "date": "2026-12-24",
       "hot_score": "🔥 实时排名 #8",
       "opportunity": "提取「Resident Evil (202」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-      "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #8] 「Resident Evil (2026)」（Horror），发行/更新 2026-09-16。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-      "url": "https://itunes.apple.com/my/movie/resident-evil-2026/id6822733532?uo=2",
+      "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #8] 「Resident Evil (2026)」（Horror），发行/更新 2026-09-24。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+      "url": "https://itunes.apple.com/th/movie/resident-evil-2026/id6807575287?uo=2",
       "verified": "✓ Apple官方实时接口",
       "kind_en": "Horror",
       "date_basis": "original_release",
       "chart_date": "2026-12-24"
     },
     {
+      "rank": 8,
+      "name": "The Hunger Games: The Ballad of Songbirds & Snakes",
+      "artist": "Francis Lawrence",
+      "kind": "动作冒险",
+      "site": "🇲🇾 马来西亚站",
+      "cinema": "Apple MY 实时榜 #8 · Francis Lawrence",
+      "release_date": "2023-11-15",
+      "date": "2026-12-24",
+      "hot_score": "🔥 实时排名 #8",
+      "opportunity": "提取「The Hunger Games: 」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+      "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #8] 「The Hunger Games: The Ballad of Songbirds & Snakes」（Action & Adventure），发行/更新 2023-11-15。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+      "url": "https://itunes.apple.com/my/movie/the-hunger-games-the-ballad-of-songbirds-snakes/id1740919148?uo=2",
+      "verified": "✓ Apple官方实时接口",
+      "kind_en": "Action & Adventure",
+      "date_basis": "original_release",
+      "chart_date": "2026-12-24"
+    },
+    {
       "rank": 9,
-      "name": "The Departed",
-      "artist": "Martin Scorsese",
-      "kind": "剧情",
+      "name": "The Fugitive",
+      "artist": "Andrew Davis",
+      "kind": "动作冒险",
       "site": "🇹🇭 泰国站",
-      "cinema": "Apple TH 实时榜 #9 · Martin Scorsese",
-      "release_date": "2006-10-12",
+      "cinema": "Apple TH 实时榜 #9 · Andrew Davis",
+      "release_date": "1993-11-20",
       "date": "2026-12-24",
       "hot_score": "🔥 实时排名 #9",
-      "opportunity": "提取「The Departed」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-      "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #9] 「The Departed」（Drama），发行/更新 2006-10-12。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-      "url": "https://itunes.apple.com/th/movie/the-departed/id1725357603?uo=2",
+      "opportunity": "提取「The Fugitive」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+      "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #9] 「The Fugitive」（Action & Adventure），发行/更新 1993-11-20。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+      "url": "https://itunes.apple.com/th/movie/the-fugitive/id282551004?uo=2",
       "verified": "✓ Apple官方实时接口",
-      "kind_en": "Drama",
+      "kind_en": "Action & Adventure",
       "date_basis": "original_release",
       "chart_date": "2026-12-24"
     },
@@ -7664,88 +7749,16 @@ window.DASHBOARD_DATA = {
     },
     {
       "rank": 10,
-      "name": "12 Angry Men (1957)",
-      "artist": "Sidney Lumet",
-      "kind": "剧情",
-      "site": "🇹🇭 泰国站",
-      "cinema": "Apple TH 实时榜 #10 · Sidney Lumet",
-      "release_date": "1957-04-20",
-      "date": "2026-12-24",
-      "hot_score": "🔥 实时排名 #10",
-      "opportunity": "提取「12 Angry Men (1957」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-      "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #10] 「12 Angry Men (1957)」（Drama），发行/更新 1957-04-20。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-      "url": "https://itunes.apple.com/th/movie/12-angry-men-1957/id299020164?uo=2",
-      "verified": "✓ Apple官方实时接口",
-      "kind_en": "Drama",
-      "date_basis": "original_release",
-      "chart_date": "2026-12-24"
-    },
-    {
-      "rank": 10,
-      "name": "The Shawshank Redemption",
-      "artist": "Frank Darabont",
-      "kind": "剧情",
-      "site": "🇲🇾 马来西亚站",
-      "cinema": "Apple MY 实时榜 #10 · Frank Darabont",
-      "release_date": "1995-06-03",
-      "date": "2026-12-24",
-      "hot_score": "🔥 实时排名 #10",
-      "opportunity": "提取「The Shawshank Rede」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-      "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #10] 「The Shawshank Redemption」（Drama），发行/更新 1995-06-03。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-      "url": "https://itunes.apple.com/my/movie/the-shawshank-redemption/id282875479?uo=2",
-      "verified": "✓ Apple官方实时接口",
-      "kind_en": "Drama",
-      "date_basis": "original_release",
-      "chart_date": "2026-12-24"
-    },
-    {
-      "rank": 11,
-      "name": "Resident Evil (2026)",
-      "artist": "Zach Cregger",
-      "kind": "恐怖",
-      "site": "🇹🇭 泰国站",
-      "cinema": "Apple TH 实时榜 #11 · Zach Cregger",
-      "release_date": "2026-09-24",
-      "date": "2026-12-24",
-      "hot_score": "🔥 实时排名 #11",
-      "opportunity": "提取「Resident Evil (202」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-      "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #11] 「Resident Evil (2026)」（Horror），发行/更新 2026-09-24。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-      "url": "https://itunes.apple.com/th/movie/resident-evil-2026/id6807575287?uo=2",
-      "verified": "✓ Apple官方实时接口",
-      "kind_en": "Horror",
-      "date_basis": "original_release",
-      "chart_date": "2026-12-24"
-    },
-    {
-      "rank": 11,
-      "name": "The Godfather",
-      "artist": "Francis Ford Coppola",
-      "kind": "剧情",
-      "site": "🇲🇾 马来西亚站",
-      "cinema": "Apple MY 实时榜 #11 · Francis Ford Coppola",
-      "release_date": "1972-03-15",
-      "date": "2026-12-24",
-      "hot_score": "🔥 实时排名 #11",
-      "opportunity": "提取「The Godfather」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-      "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #11] 「The Godfather」（Drama），发行/更新 1972-03-15。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-      "url": "https://itunes.apple.com/my/movie/the-godfather/id534906082?uo=2",
-      "verified": "✓ Apple官方实时接口",
-      "kind_en": "Drama",
-      "date_basis": "original_release",
-      "chart_date": "2026-12-24"
-    },
-    {
-      "rank": 12,
       "name": "The Godfather",
       "artist": "Francis Ford Coppola",
       "kind": "剧情",
       "site": "🇹🇭 泰国站",
-      "cinema": "Apple TH 实时榜 #12 · Francis Ford Coppola",
+      "cinema": "Apple TH 实时榜 #10 · Francis Ford Coppola",
       "release_date": "1972-03-15",
       "date": "2026-12-24",
-      "hot_score": "🔥 实时排名 #12",
+      "hot_score": "🔥 实时排名 #10",
       "opportunity": "提取「The Godfather」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-      "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #12] 「The Godfather」（Drama），发行/更新 1972-03-15。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+      "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #10] 「The Godfather」（Drama），发行/更新 1972-03-15。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
       "url": "https://itunes.apple.com/th/movie/the-godfather/id534906082?uo=2",
       "verified": "✓ Apple官方实时接口",
       "kind_en": "Drama",
@@ -7753,53 +7766,89 @@ window.DASHBOARD_DATA = {
       "chart_date": "2026-12-24"
     },
     {
-      "rank": 12,
-      "name": "Heart of the Beast",
-      "artist": "David Ayer",
+      "rank": 10,
+      "name": "Skyfall",
+      "artist": "Sam Mendes",
       "kind": "动作冒险",
       "site": "🇲🇾 马来西亚站",
-      "cinema": "Apple MY 实时榜 #12 · David Ayer",
-      "release_date": "2026-09-25",
+      "cinema": "Apple MY 实时榜 #10 · Sam Mendes",
+      "release_date": "2012-10-23",
       "date": "2026-12-24",
-      "hot_score": "🔥 实时排名 #12",
-      "opportunity": "提取「Heart of the Beast」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-      "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #12] 「Heart of the Beast」（Action & Adventure），发行/更新 2026-09-25。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-      "url": "https://itunes.apple.com/my/movie/heart-of-the-beast/id6812460052?uo=2",
+      "hot_score": "🔥 实时排名 #10",
+      "opportunity": "提取「Skyfall」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+      "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #10] 「Skyfall」（Action & Adventure），发行/更新 2012-10-23。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+      "url": "https://itunes.apple.com/my/movie/skyfall/id598856950?uo=2",
       "verified": "✓ Apple官方实时接口",
       "kind_en": "Action & Adventure",
       "date_basis": "original_release",
       "chart_date": "2026-12-24"
     },
     {
-      "rank": 13,
-      "name": "Creed II",
-      "artist": "Steven Caple Jr.",
+      "rank": 11,
+      "name": "The Outlaw Josey Wales",
+      "artist": "Clint Eastwood",
       "kind": "剧情",
       "site": "🇹🇭 泰国站",
-      "cinema": "Apple TH 实时榜 #13 · Steven Caple Jr.",
-      "release_date": "2018-11-21",
+      "cinema": "Apple TH 实时榜 #11 · Clint Eastwood",
+      "release_date": "2016-01-01",
       "date": "2026-12-24",
-      "hot_score": "🔥 实时排名 #13",
-      "opportunity": "提取「Creed II」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-      "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #13] 「Creed II」（Drama），发行/更新 2018-11-21。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-      "url": "https://itunes.apple.com/th/movie/creed-ii/id1440204355?uo=2",
+      "hot_score": "🔥 实时排名 #11",
+      "opportunity": "提取「The Outlaw Josey W」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+      "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #11] 「The Outlaw Josey Wales」（Drama），发行/更新 2016-01-01。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+      "url": "https://itunes.apple.com/th/movie/the-outlaw-josey-wales/id434807033?uo=2",
       "verified": "✓ Apple官方实时接口",
       "kind_en": "Drama",
       "date_basis": "original_release",
       "chart_date": "2026-12-24"
     },
     {
-      "rank": 13,
+      "rank": 11,
+      "name": "A Fistful of Dollars",
+      "artist": "Sergio Leone",
+      "kind": "西部",
+      "site": "🇲🇾 马来西亚站",
+      "cinema": "Apple MY 实时榜 #11 · Sergio Leone",
+      "release_date": "1967-01-18",
+      "date": "2026-12-24",
+      "hot_score": "🔥 实时排名 #11",
+      "opportunity": "提取「A Fistful of Dolla」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+      "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #11] 「A Fistful of Dollars」（Western），发行/更新 1967-01-18。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+      "url": "https://itunes.apple.com/my/movie/a-fistful-of-dollars/id279238067?uo=2",
+      "verified": "✓ Apple官方实时接口",
+      "kind_en": "Western",
+      "date_basis": "original_release",
+      "chart_date": "2026-12-24"
+    },
+    {
+      "rank": 12,
+      "name": "Flight",
+      "artist": "Robert Zemeckis",
+      "kind": "剧情",
+      "site": "🇹🇭 泰国站",
+      "cinema": "Apple TH 实时榜 #12 · Robert Zemeckis",
+      "release_date": "2013-02-21",
+      "date": "2026-12-24",
+      "hot_score": "🔥 实时排名 #12",
+      "opportunity": "提取「Flight」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+      "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #12] 「Flight」（Drama），发行/更新 2013-02-21。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+      "url": "https://itunes.apple.com/th/movie/flight/id599634996?uo=2",
+      "verified": "✓ Apple官方实时接口",
+      "kind_en": "Drama",
+      "date_basis": "original_release",
+      "chart_date": "2026-12-24"
+    },
+    {
+      "rank": 12,
       "name": "The Fighter",
       "artist": "David O. Russell",
       "kind": "剧情",
       "site": "🇲🇾 马来西亚站",
-      "cinema": "Apple MY 实时榜 #13 · David O. Russell",
+      "cinema": "Apple MY 实时榜 #12 · David O. Russell",
       "release_date": "2010-01-01",
       "date": "2026-12-24",
-      "hot_score": "🔥 实时排名 #13",
+      "hot_score": "🔥 实时排名 #12",
       "opportunity": "提取「The Fighter」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-      "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #13] 「The Fighter」（Drama），发行/更新 2010-01-01。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+      "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #12] 「The Fighter」（Drama），发行/更新 2010-01-01。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
       "url": "https://itunes.apple.com/my/movie/the-fighter/id1546054269?uo=2",
       "verified": "✓ Apple官方实时接口",
       "kind_en": "Drama",
@@ -7807,18 +7856,36 @@ window.DASHBOARD_DATA = {
       "chart_date": "2026-12-24"
     },
     {
-      "rank": 14,
-      "name": "Rain Man",
-      "artist": "Barry Levinson",
+      "rank": 13,
+      "name": "Fargo (1996)",
+      "artist": "Joel Coen",
       "kind": "剧情",
       "site": "🇹🇭 泰国站",
-      "cinema": "Apple TH 实时榜 #14 · Barry Levinson",
-      "release_date": "1988-12-16",
+      "cinema": "Apple TH 实时榜 #13 · Joel Coen",
+      "release_date": "1996-03-08",
       "date": "2026-12-24",
-      "hot_score": "🔥 实时排名 #14",
-      "opportunity": "提取「Rain Man」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-      "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #14] 「Rain Man」（Drama），发行/更新 1988-12-16。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-      "url": "https://itunes.apple.com/th/movie/rain-man/id303821283?uo=2",
+      "hot_score": "🔥 实时排名 #13",
+      "opportunity": "提取「Fargo (1996)」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+      "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #13] 「Fargo (1996)」（Drama），发行/更新 1996-03-08。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+      "url": "https://itunes.apple.com/th/movie/fargo-1996/id341289724?uo=2",
+      "verified": "✓ Apple官方实时接口",
+      "kind_en": "Drama",
+      "date_basis": "original_release",
+      "chart_date": "2026-12-24"
+    },
+    {
+      "rank": 13,
+      "name": "The Shawshank Redemption",
+      "artist": "Frank Darabont",
+      "kind": "剧情",
+      "site": "🇲🇾 马来西亚站",
+      "cinema": "Apple MY 实时榜 #13 · Frank Darabont",
+      "release_date": "1995-06-03",
+      "date": "2026-12-24",
+      "hot_score": "🔥 实时排名 #13",
+      "opportunity": "提取「The Shawshank Rede」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+      "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #13] 「The Shawshank Redemption」（Drama），发行/更新 1995-06-03。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+      "url": "https://itunes.apple.com/my/movie/the-shawshank-redemption/id282875479?uo=2",
       "verified": "✓ Apple官方实时接口",
       "kind_en": "Drama",
       "date_basis": "original_release",
@@ -7826,55 +7893,72 @@ window.DASHBOARD_DATA = {
     },
     {
       "rank": 14,
-      "name": "A.I. Artificial Intelligence",
-      "artist": "Steven Spielberg",
-      "kind": "动作冒险",
-      "site": "🇲🇾 马来西亚站",
-      "cinema": "Apple MY 实时榜 #14 · Steven Spielberg",
-      "release_date": "2001-09-06",
+      "name": "Dirty Harry",
+      "artist": "Don Siegel",
+      "kind": "惊悚",
+      "site": "🇹🇭 泰国站",
+      "cinema": "Apple TH 实时榜 #14 · Don Siegel",
+      "release_date": "2016-01-01",
       "date": "2026-12-24",
       "hot_score": "🔥 实时排名 #14",
-      "opportunity": "提取「A.I. Artificial In」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-      "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #14] 「A.I. Artificial Intelligence」（Action & Adventure），发行/更新 2001-09-06。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-      "url": "https://itunes.apple.com/my/movie/a-i-artificial-intelligence/id551696927?uo=2",
+      "opportunity": "提取「Dirty Harry」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+      "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #14] 「Dirty Harry」（Thriller），发行/更新 2016-01-01。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+      "url": "https://itunes.apple.com/th/movie/dirty-harry/id530783541?uo=2",
       "verified": "✓ Apple官方实时接口",
-      "kind_en": "Action & Adventure",
+      "kind_en": "Thriller",
       "date_basis": "original_release",
       "chart_date": "2026-12-24"
     },
     {
-      "rank": 15,
-      "name": "The Fugitive",
-      "artist": "Andrew Davis",
-      "kind": "动作冒险",
-      "site": "🇹🇭 泰国站",
-      "cinema": "Apple TH 实时榜 #15 · Andrew Davis",
-      "release_date": "1993-11-20",
-      "date": "2026-12-24",
-      "hot_score": "🔥 实时排名 #15",
-      "opportunity": "提取「The Fugitive」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-      "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #15] 「The Fugitive」（Action & Adventure），发行/更新 1993-11-20。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-      "url": "https://itunes.apple.com/th/movie/the-fugitive/id282551004?uo=2",
-      "verified": "✓ Apple官方实时接口",
-      "kind_en": "Action & Adventure",
-      "date_basis": "original_release",
-      "chart_date": "2026-12-24"
-    },
-    {
-      "rank": 15,
-      "name": "Spider-Man: Brand New Day",
-      "artist": "Destin Daniel Cretton",
-      "kind": "动作冒险",
+      "rank": 14,
+      "name": "Harry Potter and the Philosopher’s Stone",
+      "artist": "Chris Columbus",
+      "kind": "Kids & Family",
       "site": "🇲🇾 马来西亚站",
-      "cinema": "Apple MY 实时榜 #15 · Destin Daniel Cretton",
-      "release_date": "2026-07-30",
+      "cinema": "Apple MY 实时榜 #14 · Chris Columbus",
+      "release_date": "2001-11-16",
+      "date": "2026-12-24",
+      "hot_score": "🔥 实时排名 #14",
+      "opportunity": "提取「Harry Potter and t」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+      "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #14] 「Harry Potter and the Philosopher’s Stone」（Kids & Family），发行/更新 2001-11-16。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+      "url": "https://itunes.apple.com/my/movie/harry-potter-and-the-philosophers-stone/id271469503?uo=2",
+      "verified": "✓ Apple官方实时接口",
+      "date_basis": "original_release",
+      "chart_date": "2026-12-24"
+    },
+    {
+      "rank": 15,
+      "name": "The Godfather, Part II",
+      "artist": "Unknown",
+      "kind": "剧情",
+      "site": "🇹🇭 泰国站",
+      "cinema": "Apple TH 实时榜 #15 · Unknown",
+      "release_date": "1974-12-12",
       "date": "2026-12-24",
       "hot_score": "🔥 实时排名 #15",
-      "opportunity": "提取「Spider-Man: Brand 」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
-      "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #15] 「Spider-Man: Brand New Day」（Action & Adventure），发行/更新 2026-07-30。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
-      "url": "https://itunes.apple.com/my/movie/spider-man-brand-new-day/id6815377034?uo=2",
+      "opportunity": "提取「The Godfather, Par」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+      "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国站 今日官方实时榜 #15] 「The Godfather, Part II」（Drama），发行/更新 1974-12-12。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+      "url": "https://itunes.apple.com/th/movie/the-godfather-part-ii/id534960656?uo=2",
       "verified": "✓ Apple官方实时接口",
-      "kind_en": "Action & Adventure",
+      "kind_en": "Drama",
+      "date_basis": "original_release",
+      "chart_date": "2026-12-24"
+    },
+    {
+      "rank": 15,
+      "name": "Rain Man",
+      "artist": "Barry Levinson",
+      "kind": "剧情",
+      "site": "🇲🇾 马来西亚站",
+      "cinema": "Apple MY 实时榜 #15 · Barry Levinson",
+      "release_date": "1988-12-16",
+      "date": "2026-12-24",
+      "hot_score": "🔥 实时排名 #15",
+      "opportunity": "提取「Rain Man」核心配色/经典台词或氛围感视觉，采用风格化矢量插画二创纯棉T恤",
+      "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚站 今日官方实时榜 #15] 「Rain Man」（Drama），发行/更新 1988-12-16。属于高版权关注度内容，严禁印原海报或真人脸，建议用文字排版/抽象线条切入。",
+      "url": "https://itunes.apple.com/my/movie/rain-man/id303821283?uo=2",
+      "verified": "✓ Apple官方实时接口",
+      "kind_en": "Drama",
       "date_basis": "original_release",
       "chart_date": "2026-12-24"
     }
@@ -7883,842 +7967,922 @@ window.DASHBOARD_DATA = {
     "TH": [
       {
         "rank": 1,
-        "title": "ซาอุดิอาระเบีย ซูเปอร์ คัพ",
+        "title": "happy new year",
         "traffic": "100+",
-        "url": "https://www.google.com/search?q=%E0%B8%8B%E0%B8%B2%E0%B8%AD%E0%B8%B8%E0%B8%94%E0%B8%B4%E0%B8%AD%E0%B8%B2%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%9A%E0%B8%B5%E0%B8%A2%20%E0%B8%8B%E0%B8%B9%E0%B9%80%E0%B8%9B%E0%B8%AD%E0%B8%A3%E0%B9%8C%20%E0%B8%84%E0%B8%B1%E0%B8%9E&gl=th",
+        "url": "https://www.google.com/search?q=happy%20new%20year&gl=th",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 2,
-        "title": "อัลอะฮ์ลีอัสซะอูดี พบ อัล นาสร์ ริยาด",
-        "traffic": "2000+",
-        "url": "https://www.google.com/search?q=%E0%B8%AD%E0%B8%B1%E0%B8%A5%E0%B8%AD%E0%B8%B0%E0%B8%AE%E0%B9%8C%E0%B8%A5%E0%B8%B5%E0%B8%AD%E0%B8%B1%E0%B8%AA%E0%B8%8B%E0%B8%B0%E0%B8%AD%E0%B8%B9%E0%B8%94%E0%B8%B5%20%E0%B8%9E%E0%B8%9A%20%E0%B8%AD%E0%B8%B1%E0%B8%A5%20%E0%B8%99%E0%B8%B2%E0%B8%AA%E0%B8%A3%E0%B9%8C%20%E0%B8%A3%E0%B8%B4%E0%B8%A2%E0%B8%B2%E0%B8%94&gl=th",
+        "title": "งบประมาณ",
+        "traffic": "200+",
+        "url": "https://www.google.com/search?q=%E0%B8%87%E0%B8%9A%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%B2%E0%B8%93&gl=th",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 3,
-        "title": "อัลนาสเซอร์",
-        "traffic": "500+",
-        "url": "https://www.google.com/search?q=%E0%B8%AD%E0%B8%B1%E0%B8%A5%E0%B8%99%E0%B8%B2%E0%B8%AA%E0%B9%80%E0%B8%8B%E0%B8%AD%E0%B8%A3%E0%B9%8C&gl=th",
+        "title": "นิคเคอิ 225",
+        "traffic": "100+",
+        "url": "https://www.google.com/search?q=%E0%B8%99%E0%B8%B4%E0%B8%84%E0%B9%80%E0%B8%84%E0%B8%AD%E0%B8%B4%20225&gl=th",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 4,
-        "title": "เวียดนาม",
-        "traffic": "200+",
-        "url": "https://www.google.com/search?q=%E0%B9%80%E0%B8%A7%E0%B8%B5%E0%B8%A2%E0%B8%94%E0%B8%99%E0%B8%B2%E0%B8%A1&gl=th",
+        "title": "พิธีกรพีเค",
+        "traffic": "100+",
+        "url": "https://www.google.com/search?q=%E0%B8%9E%E0%B8%B4%E0%B8%98%E0%B8%B5%E0%B8%81%E0%B8%A3%E0%B8%9E%E0%B8%B5%E0%B9%80%E0%B8%84&gl=th",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 5,
-        "title": "หวยลาว23/12/69",
-        "traffic": "5000+",
-        "url": "https://www.google.com/search?q=%E0%B8%AB%E0%B8%A7%E0%B8%A2%E0%B8%A5%E0%B8%B2%E0%B8%A723/12/69&gl=th",
+        "title": "clippers vs warriors",
+        "traffic": "100+",
+        "url": "https://www.google.com/search?q=clippers%20vs%20warriors&gl=th",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 6,
-        "title": "อีเห็นโอว์สตัน",
-        "traffic": "200+",
-        "url": "https://www.google.com/search?q=%E0%B8%AD%E0%B8%B5%E0%B9%80%E0%B8%AB%E0%B9%87%E0%B8%99%E0%B9%82%E0%B8%AD%E0%B8%A7%E0%B9%8C%E0%B8%AA%E0%B8%95%E0%B8%B1%E0%B8%99&gl=th",
+        "title": "เตอร์กิช คัพ",
+        "traffic": "100+",
+        "url": "https://www.google.com/search?q=%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%81%E0%B8%B4%E0%B8%8A%20%E0%B8%84%E0%B8%B1%E0%B8%9E&gl=th",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 7,
-        "title": "super full moon",
-        "traffic": "500+",
-        "url": "https://www.google.com/search?q=super%20full%20moon&gl=th",
+        "title": "lakers vs nuggets",
+        "traffic": "200+",
+        "url": "https://www.google.com/search?q=lakers%20vs%20nuggets&gl=th",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 8,
-        "title": "ตารางคะแนนไทยลีก",
-        "traffic": "2000+",
-        "url": "https://www.google.com/search?q=%E0%B8%95%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B8%B0%E0%B9%81%E0%B8%99%E0%B8%99%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%A5%E0%B8%B5%E0%B8%81&gl=th",
+        "title": "เลเกอส์ พบ นักเก็ตส์",
+        "traffic": "500+",
+        "url": "https://www.google.com/search?q=%E0%B9%80%E0%B8%A5%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%AA%E0%B9%8C%20%E0%B8%9E%E0%B8%9A%20%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B9%80%E0%B8%81%E0%B9%87%E0%B8%95%E0%B8%AA%E0%B9%8C&gl=th",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 9,
-        "title": "สสบุญญาพร",
-        "traffic": "500+",
-        "url": "https://www.google.com/search?q=%E0%B8%AA%E0%B8%AA%E0%B8%9A%E0%B8%B8%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%9E%E0%B8%A3&gl=th",
+        "title": "kex",
+        "traffic": "100+",
+        "url": "https://www.google.com/search?q=kex&gl=th",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 10,
-        "title": "อาฒยา ฐิติกุล",
-        "traffic": "100+",
-        "url": "https://www.google.com/search?q=%E0%B8%AD%E0%B8%B2%E0%B8%92%E0%B8%A2%E0%B8%B2%20%E0%B8%90%E0%B8%B4%E0%B8%95%E0%B8%B4%E0%B8%81%E0%B8%B8%E0%B8%A5&gl=th",
+        "title": "กพ",
+        "traffic": "200+",
+        "url": "https://www.google.com/search?q=%E0%B8%81%E0%B8%9E&gl=th",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       }
     ],
     "MY": [
       {
         "rank": 1,
-        "title": "al-nassr fc",
-        "traffic": "100+",
-        "url": "https://www.google.com/search?q=al-nassr%20fc&gl=my",
+        "title": "jewel changi airport",
+        "traffic": "200+",
+        "url": "https://www.google.com/search?q=jewel%20changi%20airport&gl=my",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 2,
-        "title": "christmas eve",
-        "traffic": "200+",
-        "url": "https://www.google.com/search?q=christmas%20eve&gl=my",
+        "title": "ayob khan mydin pitchay",
+        "traffic": "2000+",
+        "url": "https://www.google.com/search?q=ayob%20khan%20mydin%20pitchay&gl=my",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 3,
-        "title": "cliff booth",
-        "traffic": "100+",
-        "url": "https://www.google.com/search?q=cliff%20booth&gl=my",
+        "title": "rhb",
+        "traffic": "2000+",
+        "url": "https://www.google.com/search?q=rhb&gl=my",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 4,
-        "title": "al ahli saudi fc lwn al-nassr",
-        "traffic": "1000+",
-        "url": "https://www.google.com/search?q=al%20ahli%20saudi%20fc%20lwn%20al-nassr&gl=my",
+        "title": "sbs gayo daejeon 2026",
+        "traffic": "100+",
+        "url": "https://www.google.com/search?q=sbs%20gayo%20daejeon%202026&gl=my",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 5,
-        "title": "al-ahli vs al-nassr",
-        "traffic": "10000+",
-        "url": "https://www.google.com/search?q=al-ahli%20vs%20al-nassr&gl=my",
+        "title": "dr hamid arshat",
+        "traffic": "200+",
+        "url": "https://www.google.com/search?q=dr%20hamid%20arshat&gl=my",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 6,
-        "title": "bn ministers resign asyraf",
-        "traffic": "1000+",
-        "url": "https://www.google.com/search?q=bn%20ministers%20resign%20asyraf&gl=my",
+        "title": "zohran mamdani",
+        "traffic": "100+",
+        "url": "https://www.google.com/search?q=zohran%20mamdani&gl=my",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 7,
-        "title": "simu liu",
-        "traffic": "200+",
-        "url": "https://www.google.com/search?q=simu%20liu&gl=my",
+        "title": "kings vs mavericks",
+        "traffic": "100+",
+        "url": "https://www.google.com/search?q=kings%20vs%20mavericks&gl=my",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 8,
-        "title": "jang dong joo",
-        "traffic": "100+",
-        "url": "https://www.google.com/search?q=jang%20dong%20joo&gl=my",
+        "title": "zahid hadi after bn exit",
+        "traffic": "5000+",
+        "url": "https://www.google.com/search?q=zahid%20hadi%20after%20bn%20exit&gl=my",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 9,
-        "title": "former ministers retrieving personal items",
-        "traffic": "200+",
-        "url": "https://www.google.com/search?q=former%20ministers%20retrieving%20personal%20items&gl=my",
+        "title": "快船 - 勇士",
+        "traffic": "100+",
+        "url": "https://www.google.com/search?q=%E5%BF%AB%E8%88%B9%20-%20%E5%8B%87%E5%A3%AB&gl=my",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 10,
-        "title": "arrival card",
-        "traffic": "1000+",
-        "url": "https://www.google.com/search?q=arrival%20card&gl=my",
+        "title": "湖人 - 掘金",
+        "traffic": "100+",
+        "url": "https://www.google.com/search?q=%E6%B9%96%E4%BA%BA%20-%20%E6%8E%98%E9%87%91&gl=my",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       }
     ],
     "SG": [
       {
         "rank": 1,
-        "title": "al-ahli vs al-nassr",
-        "traffic": "2000+",
-        "url": "https://www.google.com/search?q=al-ahli%20vs%20al-nassr&gl=sg",
+        "title": "domestic worker",
+        "traffic": "100+",
+        "url": "https://www.google.com/search?q=domestic%20worker&gl=sg",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 2,
-        "title": "jang dong-joo",
-        "traffic": "200+",
-        "url": "https://www.google.com/search?q=jang%20dong-joo&gl=sg",
+        "title": "megaspeed",
+        "traffic": "1000+",
+        "url": "https://www.google.com/search?q=megaspeed&gl=sg",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 3,
-        "title": "singapore airlines",
-        "traffic": "200+",
-        "url": "https://www.google.com/search?q=singapore%20airlines&gl=sg",
+        "title": "christmas",
+        "traffic": "100+",
+        "url": "https://www.google.com/search?q=christmas&gl=sg",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 4,
-        "title": "cte bus",
-        "traffic": "5000+",
-        "url": "https://www.google.com/search?q=cte%20bus&gl=sg",
+        "title": "singapore police stolen crypto recovery",
+        "traffic": "1000+",
+        "url": "https://www.google.com/search?q=singapore%20police%20stolen%20crypto%20recovery&gl=sg",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 5,
-        "title": "mdac",
-        "traffic": "10000+",
-        "url": "https://www.google.com/search?q=mdac&gl=sg",
+        "title": "yang di-pertuan agong",
+        "traffic": "500+",
+        "url": "https://www.google.com/search?q=yang%20di-pertuan%20agong&gl=sg",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 6,
-        "title": "shopping",
+        "title": "clippers vs warriors",
         "traffic": "1000+",
-        "url": "https://www.google.com/search?q=shopping&gl=sg",
+        "url": "https://www.google.com/search?q=clippers%20vs%20warriors&gl=sg",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 7,
-        "title": "johor darul ta'zim vs selangor",
-        "traffic": "1000+",
-        "url": "https://www.google.com/search?q=johor%20darul%20ta%27zim%20vs%20selangor&gl=sg",
+        "title": "cdc",
+        "traffic": "200+",
+        "url": "https://www.google.com/search?q=cdc&gl=sg",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 8,
-        "title": "malaysian defence minister khaled stepping down",
-        "traffic": "2000+",
-        "url": "https://www.google.com/search?q=malaysian%20defence%20minister%20khaled%20stepping%20down&gl=sg",
+        "title": "lakers vs nuggets",
+        "traffic": "1000+",
+        "url": "https://www.google.com/search?q=lakers%20vs%20nuggets&gl=sg",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 9,
-        "title": "stomp",
-        "traffic": "500+",
-        "url": "https://www.google.com/search?q=stomp&gl=sg",
+        "title": "minister",
+        "traffic": "5000+",
+        "url": "https://www.google.com/search?q=minister&gl=sg",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 10,
-        "title": "vehicle",
-        "traffic": "1000+",
-        "url": "https://www.google.com/search?q=vehicle&gl=sg",
+        "title": "commuting",
+        "traffic": "2000+",
+        "url": "https://www.google.com/search?q=commuting&gl=sg",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       }
     ],
     "ID": [
       {
         "rank": 1,
-        "title": "edouard mendy",
-        "traffic": "100+",
-        "url": "https://www.google.com/search?q=edouard%20mendy&gl=id",
+        "title": "www ancol com tiket gratis 2026",
+        "traffic": "1000+",
+        "url": "https://www.google.com/search?q=www%20ancol%20com%20tiket%20gratis%202026&gl=id",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 2,
-        "title": "florence pugh",
-        "traffic": "100+",
-        "url": "https://www.google.com/search?q=florence%20pugh&gl=id",
+        "title": "gta vi",
+        "traffic": "200+",
+        "url": "https://www.google.com/search?q=gta%20vi&gl=id",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 3,
-        "title": "pyramids fc",
-        "traffic": "100+",
-        "url": "https://www.google.com/search?q=pyramids%20fc&gl=id",
+        "title": "kemacetan",
+        "traffic": "200+",
+        "url": "https://www.google.com/search?q=kemacetan&gl=id",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 4,
-        "title": "ancol gratis",
-        "traffic": "1000+",
-        "url": "https://www.google.com/search?q=ancol%20gratis&gl=id",
+        "title": "kocaelispor",
+        "traffic": "100+",
+        "url": "https://www.google.com/search?q=kocaelispor&gl=id",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 5,
-        "title": "el zamalek",
-        "traffic": "100+",
-        "url": "https://www.google.com/search?q=el%20zamalek&gl=id",
+        "title": "ousmane sonko",
+        "traffic": "200+",
+        "url": "https://www.google.com/search?q=ousmane%20sonko&gl=id",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 6,
-        "title": "al nasr",
-        "traffic": "2000+",
-        "url": "https://www.google.com/search?q=al%20nasr&gl=id",
+        "title": "lakers vs denver nuggets",
+        "traffic": "200+",
+        "url": "https://www.google.com/search?q=lakers%20vs%20denver%20nuggets&gl=id",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 7,
-        "title": "spiderman",
+        "title": "harry potter",
         "traffic": "100+",
-        "url": "https://www.google.com/search?q=spiderman&gl=id",
+        "url": "https://www.google.com/search?q=harry%20potter&gl=id",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 8,
-        "title": "spiderman brand new day",
+        "title": "cara daftar perlinsos",
         "traffic": "100+",
-        "url": "https://www.google.com/search?q=spiderman%20brand%20new%20day&gl=id",
+        "url": "https://www.google.com/search?q=cara%20daftar%20perlinsos&gl=id",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 9,
-        "title": "caykur rizespor",
-        "traffic": "100+",
-        "url": "https://www.google.com/search?q=caykur%20rizespor&gl=id",
+        "title": "pesawat pelita air",
+        "traffic": "500+",
+        "url": "https://www.google.com/search?q=pesawat%20pelita%20air&gl=id",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 10,
-        "title": "bbm naik",
-        "traffic": "500+",
-        "url": "https://www.google.com/search?q=bbm%20naik&gl=id",
+        "title": "dana untuk transaksi 11 hari dari 24 desember hingga 3 januari, didukung layanan brimo",
+        "traffic": "100+",
+        "url": "https://www.google.com/search?q=dana%20untuk%20transaksi%2011%20hari%20dari%2024%20desember%20hingga%203%20januari%2C%20didukung%20layanan%20brimo&gl=id",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       }
     ],
     "PH": [
       {
         "rank": 1,
-        "title": "cold moon supermoon",
-        "traffic": "1000+",
-        "url": "https://www.google.com/search?q=cold%20moon%20supermoon&gl=ph",
+        "title": "armed forces of the philippines",
+        "traffic": "500+",
+        "url": "https://www.google.com/search?q=armed%20forces%20of%20the%20philippines&gl=ph",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 2,
-        "title": "al-ahli vs al-nassr",
+        "title": "vanessa kirby",
         "traffic": "200+",
-        "url": "https://www.google.com/search?q=al-ahli%20vs%20al-nassr&gl=ph",
+        "url": "https://www.google.com/search?q=vanessa%20kirby&gl=ph",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 3,
-        "title": "xiaomi redmi note 18",
-        "traffic": "1000+",
-        "url": "https://www.google.com/search?q=xiaomi%20redmi%20note%2018&gl=ph",
+        "title": "kobe sanders",
+        "traffic": "100+",
+        "url": "https://www.google.com/search?q=kobe%20sanders&gl=ph",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 4,
-        "title": "mmff",
+        "title": "brook lopez",
         "traffic": "200+",
-        "url": "https://www.google.com/search?q=mmff&gl=ph",
+        "url": "https://www.google.com/search?q=brook%20lopez&gl=ph",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 5,
-        "title": "secretary of national defense of philippines",
-        "traffic": "500+",
-        "url": "https://www.google.com/search?q=secretary%20of%20national%20defense%20of%20philippines&gl=ph",
+        "title": "mmff 2026 entries",
+        "traffic": "100+",
+        "url": "https://www.google.com/search?q=mmff%202026%20entries&gl=ph",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 6,
-        "title": "nlex vs tnt game 4",
-        "traffic": "2000+",
-        "url": "https://www.google.com/search?q=nlex%20vs%20tnt%20game%204&gl=ph",
+        "title": "darius acuff jr.",
+        "traffic": "200+",
+        "url": "https://www.google.com/search?q=darius%20acuff%20jr.&gl=ph",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 7,
-        "title": "lotto result dec 23 2026",
-        "traffic": "10000+",
-        "url": "https://www.google.com/search?q=lotto%20result%20dec%2023%202026&gl=ph",
+        "title": "darius garland",
+        "traffic": "200+",
+        "url": "https://www.google.com/search?q=darius%20garland&gl=ph",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 8,
-        "title": "cliff booth",
-        "traffic": "200+",
-        "url": "https://www.google.com/search?q=cliff%20booth&gl=ph",
+        "title": "max strus",
+        "traffic": "500+",
+        "url": "https://www.google.com/search?q=max%20strus&gl=ph",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 9,
-        "title": "kanlaon volcano eruption",
-        "traffic": "200+",
-        "url": "https://www.google.com/search?q=kanlaon%20volcano%20eruption&gl=ph",
+        "title": "united arab emirates",
+        "traffic": "2000+",
+        "url": "https://www.google.com/search?q=united%20arab%20emirates&gl=ph",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 10,
-        "title": "philippines",
-        "traffic": "1000+",
-        "url": "https://www.google.com/search?q=philippines&gl=ph",
+        "title": "gsw vs clippers",
+        "traffic": "500+",
+        "url": "https://www.google.com/search?q=gsw%20vs%20clippers&gl=ph",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       }
     ],
     "US": [
       {
         "rank": 1,
-        "title": "michelle yeoh",
-        "traffic": "200+",
-        "url": "https://www.google.com/search?q=michelle%20yeoh&gl=us",
+        "title": "friday",
+        "traffic": "100+",
+        "url": "https://www.google.com/search?q=friday&gl=us",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 2,
-        "title": "supercopa de arabia saudita",
+        "title": "remodeling",
         "traffic": "200+",
-        "url": "https://www.google.com/search?q=supercopa%20de%20arabia%20saudita&gl=us",
+        "url": "https://www.google.com/search?q=remodeling&gl=us",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 3,
-        "title": "bobby shantz",
-        "traffic": "200+",
-        "url": "https://www.google.com/search?q=bobby%20shantz&gl=us",
+        "title": "nicki minaj",
+        "traffic": "100+",
+        "url": "https://www.google.com/search?q=nicki%20minaj&gl=us",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 4,
-        "title": "walb",
+        "title": "isabel may",
         "traffic": "200+",
-        "url": "https://www.google.com/search?q=walb&gl=us",
+        "url": "https://www.google.com/search?q=isabel%20may&gl=us",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 5,
-        "title": "werewulf",
-        "traffic": "2000+",
-        "url": "https://www.google.com/search?q=werewulf&gl=us",
+        "title": "white",
+        "traffic": "500+",
+        "url": "https://www.google.com/search?q=white&gl=us",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 6,
-        "title": "covid flu rsv",
-        "traffic": "500+",
-        "url": "https://www.google.com/search?q=covid%20flu%20rsv&gl=us",
+        "title": "elsa pataky",
+        "traffic": "100+",
+        "url": "https://www.google.com/search?q=elsa%20pataky&gl=us",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 7,
-        "title": "devin royal",
-        "traffic": "500+",
-        "url": "https://www.google.com/search?q=devin%20royal&gl=us",
+        "title": "costco price reductions tariff refunds",
+        "traffic": "200+",
+        "url": "https://www.google.com/search?q=costco%20price%20reductions%20tariff%20refunds&gl=us",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 8,
-        "title": "kelce reaction chiefs patriots game",
-        "traffic": "500+",
-        "url": "https://www.google.com/search?q=kelce%20reaction%20chiefs%20patriots%20game&gl=us",
+        "title": "texans vs eagles",
+        "traffic": "200+",
+        "url": "https://www.google.com/search?q=texans%20vs%20eagles&gl=us",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 9,
-        "title": "werwulf",
-        "traffic": "5000+",
-        "url": "https://www.google.com/search?q=werwulf&gl=us",
+        "title": "kiyan anthony",
+        "traffic": "100+",
+        "url": "https://www.google.com/search?q=kiyan%20anthony&gl=us",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 10,
-        "title": "schd dividend growth slowing",
-        "traffic": "1000+",
-        "url": "https://www.google.com/search?q=schd%20dividend%20growth%20slowing&gl=us",
+        "title": "toyotarou",
+        "traffic": "500+",
+        "url": "https://www.google.com/search?q=toyotarou&gl=us",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       }
     ],
     "GB": [
       {
         "rank": 1,
-        "title": "exeter northampton draw referee decisions",
-        "traffic": "100+",
-        "url": "https://www.google.com/search?q=exeter%20northampton%20draw%20referee%20decisions&gl=gb",
+        "title": "news",
+        "traffic": "2000+",
+        "url": "https://www.google.com/search?q=news&gl=gb",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 2,
-        "title": "rangers f.c.",
-        "traffic": "1000+",
-        "url": "https://www.google.com/search?q=rangers%20f.c.&gl=gb",
+        "title": "bishop",
+        "traffic": "200+",
+        "url": "https://www.google.com/search?q=bishop&gl=gb",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 3,
-        "title": "tyson fury anthony joshua analysis",
-        "traffic": "200+",
-        "url": "https://www.google.com/search?q=tyson%20fury%20anthony%20joshua%20analysis&gl=gb",
+        "title": "bitcoin zcash price rally anthropic",
+        "traffic": "100+",
+        "url": "https://www.google.com/search?q=bitcoin%20zcash%20price%20rally%20anthropic&gl=gb",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 4,
-        "title": "oxford united fee restriction",
-        "traffic": "200+",
-        "url": "https://www.google.com/search?q=oxford%20united%20fee%20restriction&gl=gb",
+        "title": "starlink",
+        "traffic": "100+",
+        "url": "https://www.google.com/search?q=starlink&gl=gb",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 5,
-        "title": "m56",
-        "traffic": "200+",
-        "url": "https://www.google.com/search?q=m56&gl=gb",
+        "title": "hospital ship",
+        "traffic": "100+",
+        "url": "https://www.google.com/search?q=hospital%20ship&gl=gb",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 6,
-        "title": "fidelity international data theft",
-        "traffic": "100+",
-        "url": "https://www.google.com/search?q=fidelity%20international%20data%20theft&gl=gb",
+        "title": "ricky gervais bbc licence fee",
+        "traffic": "500+",
+        "url": "https://www.google.com/search?q=ricky%20gervais%20bbc%20licence%20fee&gl=gb",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 7,
-        "title": "tom holland",
-        "traffic": "500+",
-        "url": "https://www.google.com/search?q=tom%20holland&gl=gb",
+        "title": "m&s",
+        "traffic": "1000+",
+        "url": "https://www.google.com/search?q=m%26s&gl=gb",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 8,
-        "title": "kotor remake game pass leak",
+        "title": "ben wallace",
         "traffic": "100+",
-        "url": "https://www.google.com/search?q=kotor%20remake%20game%20pass%20leak&gl=gb",
+        "url": "https://www.google.com/search?q=ben%20wallace&gl=gb",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 9,
-        "title": "quincy promes",
+        "title": "2026",
         "traffic": "100+",
-        "url": "https://www.google.com/search?q=quincy%20promes&gl=gb",
+        "url": "https://www.google.com/search?q=2026&gl=gb",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 10,
-        "title": "al nassr",
-        "traffic": "2000+",
-        "url": "https://www.google.com/search?q=al%20nassr&gl=gb",
+        "title": "richard madeley",
+        "traffic": "100+",
+        "url": "https://www.google.com/search?q=richard%20madeley&gl=gb",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       }
     ],
     "JP": [
       {
         "rank": 1,
-        "title": "al-ahli vs al-nassr",
-        "traffic": "1000+",
-        "url": "https://www.google.com/search?q=al-ahli%20vs%20al-nassr&gl=jp",
+        "title": "月 今日",
+        "traffic": "200+",
+        "url": "https://www.google.com/search?q=%E6%9C%88%20%E4%BB%8A%E6%97%A5&gl=jp",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 2,
-        "title": "現金",
+        "title": "石井ゆかり 2027",
         "traffic": "500+",
-        "url": "https://www.google.com/search?q=%E7%8F%BE%E9%87%91&gl=jp",
+        "url": "https://www.google.com/search?q=%E7%9F%B3%E4%BA%95%E3%82%86%E3%81%8B%E3%82%8A%202027&gl=jp",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 3,
-        "title": "ユナイテッドアローズ",
-        "traffic": "500+",
-        "url": "https://www.google.com/search?q=%E3%83%A6%E3%83%8A%E3%82%A4%E3%83%86%E3%83%83%E3%83%89%E3%82%A2%E3%83%AD%E3%83%BC%E3%82%BA&gl=jp",
+        "title": "大腸",
+        "traffic": "1000+",
+        "url": "https://www.google.com/search?q=%E5%A4%A7%E8%85%B8&gl=jp",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 4,
-        "title": "tbs",
-        "traffic": "100+",
-        "url": "https://www.google.com/search?q=tbs&gl=jp",
+        "title": "レジオネラ",
+        "traffic": "200+",
+        "url": "https://www.google.com/search?q=%E3%83%AC%E3%82%B8%E3%82%AA%E3%83%8D%E3%83%A9&gl=jp",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 5,
-        "title": "田中稔",
-        "traffic": "1000+",
-        "url": "https://www.google.com/search?q=%E7%94%B0%E4%B8%AD%E7%A8%94&gl=jp",
+        "title": "前田穂南",
+        "traffic": "100+",
+        "url": "https://www.google.com/search?q=%E5%89%8D%E7%94%B0%E7%A9%82%E5%8D%97&gl=jp",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 6,
-        "title": "クリスヘムズワース",
+        "title": "西村優菜",
         "traffic": "100+",
-        "url": "https://www.google.com/search?q=%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%98%E3%83%A0%E3%82%BA%E3%83%AF%E3%83%BC%E3%82%B9&gl=jp",
+        "url": "https://www.google.com/search?q=%E8%A5%BF%E6%9D%91%E5%84%AA%E8%8F%9C&gl=jp",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 7,
-        "title": "豊永阿紀",
-        "traffic": "100+",
-        "url": "https://www.google.com/search?q=%E8%B1%8A%E6%B0%B8%E9%98%BF%E7%B4%80&gl=jp",
+        "title": "き ゅ ん パス 2027",
+        "traffic": "1000+",
+        "url": "https://www.google.com/search?q=%E3%81%8D%20%E3%82%85%20%E3%82%93%20%E3%83%91%E3%82%B9%202027&gl=jp",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 8,
-        "title": "佐藤佳奈",
-        "traffic": "100+",
-        "url": "https://www.google.com/search?q=%E4%BD%90%E8%97%A4%E4%BD%B3%E5%A5%88&gl=jp",
+        "title": "六本木ヒルズ",
+        "traffic": "200+",
+        "url": "https://www.google.com/search?q=%E5%85%AD%E6%9C%AC%E6%9C%A8%E3%83%92%E3%83%AB%E3%82%BA&gl=jp",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 9,
-        "title": "キッセイ薬品",
-        "traffic": "200+",
-        "url": "https://www.google.com/search?q=%E3%82%AD%E3%83%83%E3%82%BB%E3%82%A4%E8%96%AC%E5%93%81&gl=jp",
+        "title": "物価",
+        "traffic": "100+",
+        "url": "https://www.google.com/search?q=%E7%89%A9%E4%BE%A1&gl=jp",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 10,
-        "title": "マユリカ",
-        "traffic": "100+",
-        "url": "https://www.google.com/search?q=%E3%83%9E%E3%83%A6%E3%83%AA%E3%82%AB&gl=jp",
+        "title": "京成 線 脱線",
+        "traffic": "1000+",
+        "url": "https://www.google.com/search?q=%E4%BA%AC%E6%88%90%20%E7%B7%9A%20%E8%84%B1%E7%B7%9A&gl=jp",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       }
     ],
     "KR": [
       {
         "rank": 1,
-        "title": "알아흘리 사우디 대 알나스르",
-        "traffic": "1000+",
-        "url": "https://www.google.com/search?q=%EC%95%8C%EC%95%84%ED%9D%98%EB%A6%AC%20%EC%82%AC%EC%9A%B0%EB%94%94%20%EB%8C%80%20%EC%95%8C%EB%82%98%EC%8A%A4%EB%A5%B4&gl=kr",
+        "title": "스파이더맨",
+        "traffic": "500+",
+        "url": "https://www.google.com/search?q=%EC%8A%A4%ED%8C%8C%EC%9D%B4%EB%8D%94%EB%A7%A8&gl=kr",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 2,
-        "title": "이언주",
+        "title": "sbs",
         "traffic": "200+",
-        "url": "https://www.google.com/search?q=%EC%9D%B4%EC%96%B8%EC%A3%BC&gl=kr",
+        "url": "https://www.google.com/search?q=sbs&gl=kr",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 3,
-        "title": "연세대",
-        "traffic": "100+",
-        "url": "https://www.google.com/search?q=%EC%97%B0%EC%84%B8%EB%8C%80&gl=kr",
+        "title": "김연아",
+        "traffic": "500+",
+        "url": "https://www.google.com/search?q=%EA%B9%80%EC%97%B0%EC%95%84&gl=kr",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 4,
-        "title": "심형탁",
-        "traffic": "100+",
-        "url": "https://www.google.com/search?q=%EC%8B%AC%ED%98%95%ED%83%81&gl=kr",
+        "title": "패션",
+        "traffic": "500+",
+        "url": "https://www.google.com/search?q=%ED%8C%A8%EC%85%98&gl=kr",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 5,
-        "title": "김희애",
+        "title": "스테픈 커리",
         "traffic": "200+",
-        "url": "https://www.google.com/search?q=%EA%B9%80%ED%9D%AC%EC%95%A0&gl=kr",
+        "url": "https://www.google.com/search?q=%EC%8A%A4%ED%85%8C%ED%94%88%20%EC%BB%A4%EB%A6%AC&gl=kr",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 6,
-        "title": "제주대 학생회장",
-        "traffic": "1000+",
-        "url": "https://www.google.com/search?q=%EC%A0%9C%EC%A3%BC%EB%8C%80%20%ED%95%99%EC%83%9D%ED%9A%8C%EC%9E%A5&gl=kr",
+        "title": "조석래",
+        "traffic": "500+",
+        "url": "https://www.google.com/search?q=%EC%A1%B0%EC%84%9D%EB%9E%98&gl=kr",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 7,
-        "title": "항공 승무원",
-        "traffic": "100+",
-        "url": "https://www.google.com/search?q=%ED%95%AD%EA%B3%B5%20%EC%8A%B9%EB%AC%B4%EC%9B%90&gl=kr",
+        "title": "더중앙플러스",
+        "traffic": "200+",
+        "url": "https://www.google.com/search?q=%EB%8D%94%EC%A4%91%EC%95%99%ED%94%8C%EB%9F%AC%EC%8A%A4&gl=kr",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 8,
-        "title": "허경영",
-        "traffic": "200+",
-        "url": "https://www.google.com/search?q=%ED%97%88%EA%B2%BD%EC%98%81&gl=kr",
+        "title": "압구정 현대아파트",
+        "traffic": "10000+",
+        "url": "https://www.google.com/search?q=%EC%95%95%EA%B5%AC%EC%A0%95%20%ED%98%84%EB%8C%80%EC%95%84%ED%8C%8C%ED%8A%B8&gl=kr",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 9,
-        "title": "보육",
-        "traffic": "100+",
-        "url": "https://www.google.com/search?q=%EB%B3%B4%EC%9C%A1&gl=kr",
+        "title": "나 홀로 집에",
+        "traffic": "200+",
+        "url": "https://www.google.com/search?q=%EB%82%98%20%ED%99%80%EB%A1%9C%20%EC%A7%91%EC%97%90&gl=kr",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       },
       {
         "rank": 10,
-        "title": "배구",
-        "traffic": "2000+",
-        "url": "https://www.google.com/search?q=%EB%B0%B0%EA%B5%AC&gl=kr",
+        "title": "김지민",
+        "traffic": "200+",
+        "url": "https://www.google.com/search?q=%EA%B9%80%EC%A7%80%EB%AF%BC&gl=kr",
         "t": "2026-12-24",
-        "fetched_at": "2026-12-24 00:56:21"
+        "fetched_at": "2026-12-24 16:00:10"
       }
     ]
   },
   "news_feed": {
-    "updated": "2026-12-24 00:56:22",
+    "updated": "2026-12-24 16:00:11",
     "items": [
       {
-        "title": "5 things foreigners miss about Thailand, from QR codes to 7-Eleven",
-        "url": "https://thethaiger.com/hot-news/tourism/what-foreigners-miss-about-thailand-qr-codes-7-eleven",
+        "title": "Pattaya officials raid host bar for operating without licence",
+        "url": "https://thethaiger.com/news/pattaya/pattaya-officials-raid-host-bar-for-operating-without-licence",
         "source": "The Thaiger (泰国本土)",
         "country": "泰国",
         "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 13:07:15 +0000",
+        "pub_raw": "Thu, 24 Dec 2026 07:10:02 +0000",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "Avengers: Doomsday’s opening song has an old Thai version few expats know",
-        "url": "https://thethaiger.com/thai-life/entertainment/avengers-doomsday-song-the-end-of-the-world-thai-version-sin-rak-sin-lok",
+        "title": "Indian passenger faces customs action over undeclared cash",
+        "url": "https://thethaiger.com/news/bangkok/indian-passenger-faces-customs-action-over-undeclared-cash",
         "source": "The Thaiger (泰国本土)",
         "country": "泰国",
         "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 11:59:16 +0000",
+        "pub_raw": "Thu, 24 Dec 2026 06:40:16 +0000",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "A $4 toll left two tourists walking the last stretch to Siem Reap airport",
-        "url": "https://thethaiger.com/news/world/siem-reap-airport-taxi-tourists-walk-road-toll",
+        "title": "Bangkok’s Mahakan Fort lights up for Christmas with 3 nights of free shows",
+        "url": "https://thethaiger.com/guides/best-of/things-to-do/mahakan-fort-christmas-lights-bangkok-2026",
         "source": "The Thaiger (泰国本土)",
         "country": "泰国",
         "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 11:15:44 +0000",
+        "pub_raw": "Thu, 24 Dec 2026 06:30:00 +0000",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "Where to celebrate Christmas in Koh Samui 2026",
-        "url": "https://thethaiger.com/guides/best-of/things-to-do/where-to-celebrate-christmas-in-koh-samui-2024",
+        "title": "Transferred Phuket governor lodges defamation complaint",
+        "url": "https://thethaiger.com/news/phuket/phuket-governor-defamation-complaint",
         "source": "The Thaiger (泰国本土)",
         "country": "泰国",
         "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 10:43:44 +0000",
+        "pub_raw": "Thu, 24 Dec 2026 06:19:06 +0000",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "Chinese man arrested in Pattaya for job scam, swindling 32,000 yuan from Chinese woman",
-        "url": "https://thethaiger.com/news/pattaya/chinese-man-arrested-in-pattaya-over-job-scam",
+        "title": "Songkhla police held for sexually assaulting 20 year old man",
+        "url": "https://thethaiger.com/hot-news/crime/songkhla-police-held-for-sexually-assaulting-20-year-old-man",
         "source": "The Thaiger (泰国本土)",
         "country": "泰国",
         "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 10:41:54 +0000",
+        "pub_raw": "Thu, 24 Dec 2026 06:07:51 +0000",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "5 things to do in Phuket this weekend (December 25 to 27)",
-        "url": "https://thethaiger.com/guides/best-of/things-to-do/things-to-do-phuket-december-25-to-27",
+        "title": "Plus-size flyers can take exit row seats, but a belt extender may bar them",
+        "url": "https://thethaiger.com/news/world/aviation/emergency-exit-row-plus-size-passengers-thailand",
         "source": "The Thaiger (泰国本土)",
         "country": "泰国",
         "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 10:35:00 +0000",
+        "pub_raw": "Thu, 24 Dec 2026 06:00:00 +0000",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "‘Mafia myna’ birds become viral for targeting people on Rangsit footbridge",
-        "url": "https://thethaiger.com/news/central-thailand/mafia-myna-birds-become-viral-for-targeting-people-on-rangsit-footbridge",
+        "title": "Police map 12 routes out of Bangkok as New Year rush peaks December 30",
+        "url": "https://thethaiger.com/hot-news/transport/new-year-2027-traffic-alternative-routes-bangkok",
         "source": "The Thaiger (泰国本土)",
         "country": "泰国",
         "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 10:08:57 +0000",
+        "pub_raw": "Thu, 24 Dec 2026 05:00:00 +0000",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "Bank of Thailand holds rate at 1%, raises 2027 growth forecast to 2.4%",
-        "url": "https://thethaiger.com/hot-news/economy/bank-of-thailand-holds-rate-1-percent-raises-2027-growth-forecast",
+        "title": "Thailand video news | Phang Nga officer shot dead chasing drug suspect, Doctor’s cancer bill raises questions over civil servant cover, Taxi driver hands back half a million baht",
+        "url": "https://thethaiger.com/video-podcasts/thailand-video-news-24-12-2026",
         "source": "The Thaiger (泰国本土)",
         "country": "泰国",
         "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 09:54:48 +0000",
+        "pub_raw": "Thu, 24 Dec 2026 04:12:08 +0000",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "5 things to do in Bangkok this weekend (December 25 to 27)",
-        "url": "https://thethaiger.com/guides/best-of/things-to-do/things-to-do-bangkok-december-25-to-27",
+        "title": "Foreign man reportedly rats food leftovers in Chiang Mai",
+        "url": "https://thethaiger.com/news/chiang-mai/foreign-man-reportedly-rats-food-leftovers-in-chiang-mai",
         "source": "The Thaiger (泰国本土)",
         "country": "泰国",
         "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 09:53:10 +0000",
+        "pub_raw": "Thu, 24 Dec 2026 04:11:18 +0000",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "Scottish fitness trainer in coma after accident in Phuket",
-        "url": "https://thethaiger.com/news/phuket/scottish-fitness-trainer-in-coma-after-accident-in-phuket",
+        "title": "Famous volunteer Gun Jompalang held for alleged donation fraud",
+        "url": "https://thethaiger.com/hot-news/crime/famous-volunteer-gun-jompalang-held-for-alleged-donation-fraud",
         "source": "The Thaiger (泰国本土)",
         "country": "泰国",
         "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 09:34:38 +0000",
+        "pub_raw": "Thu, 24 Dec 2026 03:34:23 +0000",
+        "category": "实时情报",
+        "tshirt_relevance": "高（东南亚本土实时热点）"
+      },
+      {
+        "title": "Martell Noblige Swift Festival Returns This Jan With Genre-Defying Shows & New-Gen DJs",
+        "url": "https://worldofbuzz.com/martell-noblige-swift-festival-returns-this-jan-with-genre-defying-shows-new-gen-djs/",
+        "source": "World of Buzz (大马病毒热梗)",
+        "country": "马来西亚",
+        "published": "2026-12-24",
+        "pub_raw": "Thu, 24 Dec 2026 07:09:25 +0000",
+        "category": "实时情报",
+        "tshirt_relevance": "高（东南亚本土实时热点）"
+      },
+      {
+        "title": "YouTube, Facebook, Instagram & TikTok to Roll Out Multi-Layered Age Verification for Under-16s in M’sia From Jan 1",
+        "url": "https://worldofbuzz.com/youtube-facebook-instagram-tiktok-to-roll-out-multi-layered-age-verification-for-under-16s-in-msia-from-jan-1/",
+        "source": "World of Buzz (大马病毒热梗)",
+        "country": "马来西亚",
+        "published": "2026-12-24",
+        "pub_raw": "Thu, 24 Dec 2026 04:48:29 +0000",
+        "category": "实时情报",
+        "tshirt_relevance": "高（东南亚本土实时热点）"
+      },
+      {
+        "title": "“Blessings come in different ways” – Uniform Brand Surprises Syed Saddiq With RM140K Uniforms Donation After Viral Video With Bella & Kids",
+        "url": "https://worldofbuzz.com/blessings-come-in-different-ways-uniform-brand-surprises-syed-saddiq-with-rm140k-uniforms-donation-after-viral-video-with-bella-kids/",
+        "source": "World of Buzz (大马病毒热梗)",
+        "country": "马来西亚",
+        "published": "2026-12-24",
+        "pub_raw": "Thu, 24 Dec 2026 04:29:34 +0000",
+        "category": "实时情报",
+        "tshirt_relevance": "高（东南亚本土实时热点）"
+      },
+      {
+        "title": "Victim’s Son Among 3 Arrested in Murder Probe After Woman Found Dead With Cement-Filled Bucket Tied to Waist in Kelantan River",
+        "url": "https://worldofbuzz.com/victims-son-among-3-arrested-in-murder-probe-after-woman-found-dead-with-cement-filled-bucket-tied-to-waist-in-kelantan-river/",
+        "source": "World of Buzz (大马病毒热梗)",
+        "country": "马来西亚",
+        "published": "2026-12-24",
+        "pub_raw": "Thu, 24 Dec 2026 03:28:58 +0000",
+        "category": "实时情报",
+        "tshirt_relevance": "高（东南亚本土实时热点）"
+      },
+      {
+        "title": "niko and … Opens Its First M’sian Store at 1 Utama Shopping Centre: Come Mix It, Style It, Make It Yours",
+        "url": "https://worldofbuzz.com/niko-and-opens-its-first-msian-store-at-1-utama-shopping-centre-come-mix-it-style-it-make-it-yours/",
+        "source": "World of Buzz (大马病毒热梗)",
+        "country": "马来西亚",
+        "published": "2026-12-24",
+        "pub_raw": "Thu, 24 Dec 2026 02:49:20 +0000",
+        "category": "实时情报",
+        "tshirt_relevance": "高（东南亚本土实时热点）"
+      },
+      {
+        "title": "King Orders All Ministers & Deputy Ministers to Remain in Government Until End of Term",
+        "url": "https://worldofbuzz.com/king-orders-all-ministers-deputy-ministers-to-remain-in-government-until-end-of-term/",
+        "source": "World of Buzz (大马病毒热梗)",
+        "country": "马来西亚",
+        "published": "2026-12-24",
+        "pub_raw": "Thu, 24 Dec 2026 02:36:00 +0000",
+        "category": "实时情报",
+        "tshirt_relevance": "高（东南亚本土实时热点）"
+      },
+      {
+        "title": "“Now she hates me” – Dad Hires Men to Kidnap 31yo Daughter & Send Her to Gaming Addiction Camp, She Claims Instructors Beat Her Daily",
+        "url": "https://worldofbuzz.com/now-she-hates-me-dad-hires-men-to-kidnap-31yo-daughter-send-her-to-gaming-addiction-camp-she-claims-instructors-beat-her-daily/",
+        "source": "World of Buzz (大马病毒热梗)",
+        "country": "马来西亚",
+        "published": "2026-12-24",
+        "pub_raw": "Thu, 24 Dec 2026 02:22:26 +0000",
+        "category": "实时情报",
+        "tshirt_relevance": "高（东南亚本土实时热点）"
+      },
+      {
+        "title": "2026’s Biggest Supermoon Is Happening Tonight! Here’s When & How M’sians Can Catch It",
+        "url": "https://worldofbuzz.com/2026s-biggest-supermoon-is-happening-tonight-heres-when-how-msians-can-catch-it/",
+        "source": "World of Buzz (大马病毒热梗)",
+        "country": "马来西亚",
+        "published": "2026-12-24",
+        "pub_raw": "Wed, 23 Dec 2026 17:03:30 +0000",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
@@ -8763,182 +8927,122 @@ window.DASHBOARD_DATA = {
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "Shah Alam High Court Orders Two Women to Pay M’sian Teacher RM400K Over Affairs With Her Husband",
-        "url": "https://worldofbuzz.com/shah-alam-high-court-orders-two-women-to-pay-msian-teacher-rm400k-over-affairs-with-her-husband/",
-        "source": "World of Buzz (大马病毒热梗)",
-        "country": "马来西亚",
-        "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 08:08:34 +0000",
-        "category": "实时情报",
-        "tshirt_relevance": "高（东南亚本土实时热点）"
-      },
-      {
-        "title": "Washout or Warning? Bitcoin’s Worst November Since 2018 Leaves Malaysian Crypto Traders Divided",
-        "url": "https://worldofbuzz.com/washout-or-warning-bitcoins-worst-november-since-2018-leaves-malaysian-crypto-traders-divided/",
-        "source": "World of Buzz (大马病毒热梗)",
-        "country": "马来西亚",
-        "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 07:43:43 +0000",
-        "category": "实时情报",
-        "tshirt_relevance": "高（东南亚本土实时热点）"
-      },
-      {
-        "title": "S’porean Woman Jailed for 2 Years After Using Twin Sister’s Passport Without Her Knowledge to Travel Between S’pore & M’sia 12 Times",
-        "url": "https://worldofbuzz.com/sporean-woman-jailed-for-2-years-after-using-twin-sisters-passport-without-her-knowledge-to-travel-between-spore-msia-12-times/",
-        "source": "World of Buzz (大马病毒热梗)",
-        "country": "马来西亚",
-        "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 07:10:48 +0000",
-        "category": "实时情报",
-        "tshirt_relevance": "高（东南亚本土实时热点）"
-      },
-      {
-        "title": "Male Patient Dies After Reportedly Falling From Penang Hospital Ward Building, Police Probe Underway",
-        "url": "https://worldofbuzz.com/male-patient-dies-after-reportedly-falling-from-penang-hospital-ward-building-police-probe-underway/",
-        "source": "World of Buzz (大马病毒热梗)",
-        "country": "马来西亚",
-        "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 06:20:44 +0000",
-        "category": "实时情报",
-        "tshirt_relevance": "高（东南亚本土实时热点）"
-      },
-      {
-        "title": "Armin van Buuren to Headline A State of Trance Festival as It Returns to Malaysia in 2027",
-        "url": "https://worldofbuzz.com/armin-van-buuren-to-headline-a-state-of-trance-festival-as-it-returns-to-malaysia-in-2027/",
-        "source": "World of Buzz (大马病毒热梗)",
-        "country": "马来西亚",
-        "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 03:13:31 +0000",
-        "category": "实时情报",
-        "tshirt_relevance": "高（东南亚本土实时热点）"
-      },
-      {
-        "title": "Man Found Naked Beside Rubbish Bin After Alleged Abandonment Passes Away 3 Days After M’sian Activist Sent Him To Hospital",
-        "url": "https://worldofbuzz.com/man-found-naked-beside-rubbish-bin-after-alleged-abandonment-passes-away-3-days-after-msian-activist-sent-him-to-hospital/",
-        "source": "World of Buzz (大马病毒热梗)",
-        "country": "马来西亚",
-        "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 02:04:37 +0000",
-        "category": "实时情报",
-        "tshirt_relevance": "高（东南亚本土实时热点）"
-      },
-      {
-        "title": "M’sians Who Lose Their MyKad Can Now Have It Automatically Deactivated After Filing Police Report",
-        "url": "https://worldofbuzz.com/msians-who-lose-their-mykad-can-now-have-it-automatically-deactivated-after-filing-police-report/",
-        "source": "World of Buzz (大马病毒热梗)",
-        "country": "马来西亚",
-        "published": "2026-12-24",
-        "pub_raw": "Tue, 22 Dec 2026 08:11:29 +0000",
-        "category": "实时情报",
-        "tshirt_relevance": "高（东南亚本土实时热点）"
-      },
-      {
-        "title": "51yo Woman Found Dead Floating in River With Bucket of Cement Tied Around Her Waist in Kelantan",
-        "url": "https://worldofbuzz.com/51yo-woman-found-dead-floating-in-river-with-bucket-of-cement-tied-around-her-waist-in-kelantan/",
-        "source": "World of Buzz (大马病毒热梗)",
-        "country": "马来西亚",
-        "published": "2026-12-24",
-        "pub_raw": "Tue, 22 Dec 2026 07:12:04 +0000",
-        "category": "实时情报",
-        "tshirt_relevance": "高（东南亚本土实时热点）"
-      },
-      {
-        "title": "TOMOHISA YAMASHITA IN BANGKOK คอนเสิร์ตของ ‘ยามะพี’ ที่แฟนๆ รอคอยกว่า 15 ปี - thestandard.co",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95OGt5M1doMkxiVjQyb0lRLXQ2Ykk5UkhkaVpFMDVwQzdxTkZiWndLNEVhZFFyU0hyUDU3RFNDVHR0TmxjOGQwek5XSEtKNHVaZkNPOFZVaXRwZ01CSjFTdVFRLXhNQXlaNmpwR2psa2dSXzQwT3c?oc=5",
+        "title": "ประกันภัยไทยวิวัฒน์ รับเทรนด์ Well Being 2027 ชู Active Health เปลี่ยนพฤติกรรมสุขภาพให้เป็นส่วนลดเบี้ยประกัน - Share2Trade",
+        "url": "https://news.google.com/rss/articles/CBMigAhBVV95cUxOSV9xSHFFb2x6TkF0Y0plaTM3UEs2dTJ2eFRWNjZ5REZacm02T0VuMzlDUWprVzVIekRuZEpYbE1sQzkwb25RQ0pQWEdEQkotaGdzdjlzSmYtVy1ud3paTjl5V00xUUpMUEhnd1VjUjVPcW1PS0NQSVhLZ0RqNVVuUlUyRnAxckFiUlVhTm85MTFPNzYzT2dmeG5CN2t2ckdfaW1kbzgwVWJ0VkxTYWc0SjRvTHhWY2hRY0JMcmFuYzl2NEplMllfcXN4U015ajg5a1EzS2Q2UEo1RzY1TmZHa21XN2FEVkJuc1ZjcFoxMUlSeVZhZ0UzRVVPQjBoOUlBQV9tVEdXeUNlN1p0UFk3b29kazRTNUE3cTdlX1JFaGQ4eDY4VE1pWGZvT3M0WUhWUlRIUjdCQUdxUkY1ZHN3ZUJRamlVVmRudzlaQU9OTWYxS0w3XzdxeEtMTk5HMXREbEJ2MDFtOEhUWW5DbGVfSFNwcTE0RjVTWFJJM3kwSThsX0M4RzN5OUJqdERCU0Y5TUlxWllfcnJQY0JBbkU1T3V4ZWp5TnVvazBtc1JYZkVrQndCUzBhdmVPUGhUcTBwTGhaVVdhU2JmWlpnNWFVTVIwMTB5VzV1NlliRXRpRGRodUpIUmh4SEN4R0p5MVl1aFVvX3ppdmlxUDhZNmFteV9TTWw3NURtMWV2MjdjeU43Y2ZBUFA4RHRWNU5Sa2hqN1RNTXZNWWpyQ05CQzFQMlJ4Umw3U1liSE9WRjJmTWVhczZ1aElBV2h3NzRfME1RY2pxRENQa1k4Nm5DQUlLcFJpWkVINGpHZFZYckpjeFNGaG1peWpITUp4ZTVmakZZU0ZlT0ZqdlB2R19YRlRZcm1RUEtwTTZqT2VrQms3RklNd0Vtc2daZTFvbGUySDR5cXF3R1hpSFhKWVUxdlhybW95YldxYzE5bTFRTlZTbTB4eXdzcnVCVmtyUXhPWjRianRiejNNYXl6UkZNcVBTWUZaZmlQd3pGbkc3YzFMRUNjX1hFRkpXU1dmNEphSU8xdG1KMUJiZ3NFVlZGY2pFV093UXBvazZ1VHl5YXhFMHJfcjkybGdvQUE3S1dSUHFwZXVqbXlZR0tlXzJVUHEwS0N0Rng3em5QeTduT1lOZUpQVVBSYXItOHhZRWVQbmUxTzBzeUIyc2RaSnExckVCSEZnb2l3dExVTE1EYVcwdVN2ZTllTWNhZ3RpRm9OVmxkVmIyYWhGUkVLZjJlNGk5cC0tRld6ekI2aTNTTGsxZmsxMVRvSUlvQjg5S2dSWWE1eDlQX2lfRy03MUk5YmoxTVIydXp0OXM0amJQYjRtV0xEQ3lsV245d3dPdHo3YkZU?oc=5",
         "source": "Google News 泰语时尚/T恤",
         "country": "泰国",
         "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 09:34:12 GMT",
+        "pub_raw": "Thu, 24 Dec 2026 06:11:24 GMT",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "10 เทรนด์เด่น 2027 ที่ Pinterest ทำนายไว้ ปีแห่งสีสันและการเป็นตัวเอง - Marketeer Online",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE83LVpzYnljRWZjV0l1RExNZjRMWmlfM19GTjlfNWRLSUozdWZubzk3Tl9oc1RBY3A5UHRic29YNVViYjFsNUhKR0hoYmJrVEgxSTJNVw?oc=5",
+        "title": "แบงค์ ปรีติ ปักหมุดคอนเสิร์ตใหญ่ ‘อินดอร์ สเตเดียม หัวหมาก’ 13 มี.ค. | The Bangkok Insight - LINE TODAY",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2dGtrNVdfLUpfZEJWMU5QcDhkSkVKN1Z6b1R3UGlrUm5DTG8wZzdXZEhMdFQxOWtsUkE4aV9oOGxrNkpCTlpfZ1Bkdmd6MkVUdU04cEZ3?oc=5",
         "source": "Google News 泰语时尚/T恤",
         "country": "泰国",
         "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 06:30:08 GMT",
+        "pub_raw": "Thu, 24 Dec 2026 06:28:30 GMT",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "เปิด 4 เทรนด์ 'Industrial AI' ปี 2570 พลิกเกมการผลิต-แรงงาน - bangkokbiznews",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XZGdrSlQ3TGNlYUdlNXYxc2lKTUF0ZFRpbXJaeTJGUFpOV0Z6QmhSOXAxR19rUFlYNEY1dkVoeDFtS3pTUENlR0ZqUUlHb0hwazVtX0FuRFVOdw?oc=5",
+        "title": "คาเฟ่อินเทรนด์ คาเฟ่โบกี้รถไฟสุคชิก ตู้เสบียง@ไม้หมอน - TrueID Food",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42SXJqLUNxb0FreUQxR3NoZ0VjMVJZakdHNHdMOS1pbkNhNFJfZ1dwTzVqRFQ0YjRWMzJyVHY1cEhTX0x5Nnh4RnRXTlIta3E2WDc2cHl3?oc=5",
         "source": "Google News 泰语时尚/T恤",
         "country": "泰国",
         "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 11:50:00 GMT",
+        "pub_raw": "Thu, 24 Dec 2026 05:44:02 GMT",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "เคาท์ดาวน์ เซ็นทรัลเวิลด์ 2027 / 2570 เที่ยวปีใหม่ คอนเสิร์ต 10 วันเต็ม - TrueID",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ENmxhUnAtMF9HZGpsZ0RKRjEwUWdEZzlTN05IMUJUYVItal96dDl0Z0pFM2lLa29PeVRLUWJiYVdpVTZpYzJHbkJGc0RuSzBpNXI0Tkd5alE?oc=5",
+        "title": "Max Mara เตรียมจัดแฟชั่นโชว์ Resort 2028 ที่กรุงเวียนนา หลังฉลองฉลองครบ 75 ปีที่เซี่ยงไฮ้ - Vogue Thailand",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwVlR0ZENPemNvMC1CVWRNcnFyYXBkR25TWXhkVGJJei1FRlBfbUpTeWVTV3UwUDFfdTh1azE0SFNEUDVBZkRWQ2diM0hiN1FnWm81OWsyNmVDWm13YW5KMS0yTDM3dw?oc=5",
         "source": "Google News 泰语时尚/T恤",
         "country": "泰国",
         "published": "2026-12-24",
-        "pub_raw": "Mon, 21 Dec 2026 04:38:00 GMT",
+        "pub_raw": "Thu, 24 Dec 2026 07:47:58 GMT",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "ย้อนชมลุค 'พีพี-กฤษฏ์' ในลุคสั่งตัดพิเศษจาก Gucci บนเวทีคอนเสิร์ตเดี่ยว - Vogue Thailand",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR29COGJBTXFGV1pBcExaOUk4NGdfSXBQUzlOakdxamZQcmgwUmtPV3F6X2xfZ0pTb043RmkwSk9NLU1iTGgyQjlKbUVxYzY5Sy0zbU03dmhYd0x3WWx5eExHU1hseGFyNlowd1U2YWMwamRxNzlIbHlJbl9WdXJqYUFWWU5aN3lrazJXVDFiTEpfMU9ONUlHZ295S3VjWHN5c29mQg?oc=5",
+        "title": "ผ่าเทรนด์ เครื่องจักรกลเกษตรปี 70 ‘ปั๊มน้ำโซลาร์–แทรกเตอร์ติดแอร์’ มาแรง - thansettakij",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9udFJPN05taUVaR3dMM0NEM1dEeFJNSS1jZ2xUSDctV2F0U0oyNVNQNzlRWm9DdzlGLWJSb0gxYkIzempsd0NuZVZud2RtcFVkZUFMX256X2ZkU0xQOWF0a0ExY1ZyZFhwcC1tdGpR?oc=5",
         "source": "Google News 泰语时尚/T恤",
         "country": "泰国",
         "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 11:56:23 GMT",
+        "pub_raw": "Thu, 24 Dec 2026 06:52:00 GMT",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "ฐานทัพเรือกรุงเทพจัดคอนเสิร์ต “อาภัสราพรหม” โชว์พลังศิลปะการแสดง นักเรียนดุริยางค์ทหารเรือ - www.topnews.co.th",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84S293TUFJak15QnRkZVNyN2pKU2xfdEFmVUlIRk5GSjlPT2VZcXZULWZhNHRjOGlJWXpkVnpycHZTTm9XTFpiNC1SZ1RLa0U?oc=5",
+        "title": "ประกันภัยไทยวิวัฒน์ชู Active Health รับเทรนด์สุขภาพปี 70 ลดเบี้ยสูงสุด 40% - ข่าวหุ้นธุรกิจออนไลน์",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRWUFoTXNmRDVvRk1sN1hVaWFHRVp3YW1neHh3Y0ExcldIUmtNNTNwZUk0aXVCSWdRYmp5d2lTdzUwNllGZDhwdmUyazV1SDg?oc=5",
         "source": "Google News 泰语时尚/T恤",
         "country": "泰国",
         "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 11:42:08 GMT",
+        "pub_raw": "Thu, 24 Dec 2026 05:43:34 GMT",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "“BANK PREETI” ปักหมุดคอนเสิร์ตใหญ่ 13 มีนาคม 2570 | daradaily - LINE TODAY",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53aHdkZndRYXN3VmNGV1Fha29iLVJMM1NwUVB3UHpmcGlfS1g1c1RaYXVGc1hnajJRVWlweFUyZG5HUWNMNWp5TWhyOXVjWloySzE1MXJB?oc=5",
+        "title": "‘มูวา’ แบรนด์ดังจีน ปักหมุดใจกลางสยาม เปิดโลกแฟชั่นเอาใจสายแต่งกระเป๋า - Matichon Online",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4RzNHbm1WVzZKMzdQYTdPQzN0U0t2WjJ2OFF6blJiQ2V6N2pjYTc4bG15Wi1TcDdtOEVSRTA3aC1tOGFtOU1UVV9kQWpKWl9TNE40aHBheGRLTHJLRDZ2MFcxdW5zZ3Vy?oc=5",
         "source": "Google News 泰语时尚/T恤",
         "country": "泰国",
         "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 10:43:23 GMT",
+        "pub_raw": "Thu, 24 Dec 2026 05:21:28 GMT",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "ลองไหม? Speed Dating เทรนด์หาคู่ให้ความรักเกิดขึ้นภายใน 3 นาที - GQThailand",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XRHRCZE1RQkZlUkIzaGk3STRiWHpIVG5sektPbzY1Njl1bXJIb0huNktHcHNhdWVnejBFQXdGMTJtLXZWR3ZPZVZUMDUwcGFOQWZfVW1wdWZzSDNOWHc?oc=5",
+        "title": "สมาคมส่งเสริมผ้าไทยและแฟชั่น ฉลองครบ 1 ปี พร้อมประกาศจัดงาน Siam International Fashion Week 2027 - เดลินิวส์",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9lTkZrQzVubkRkNjRYeEcxSFZYem5uRUg5MVFJTUZGZFJQWFhaZ3pYalRISUJ6clBtU2YzNFJiYXppQldkR2RTODZZZ2UwUUxzODlV?oc=5",
         "source": "Google News 泰语时尚/T恤",
         "country": "泰国",
         "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 05:23:48 GMT",
+        "pub_raw": "Thu, 24 Dec 2026 06:24:00 GMT",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "กรุงศรี ออโต้ เผย 3 เทรนด์การเงินคนมีรถปี 2570 ชี้รถไม่ใช่แค่ยานพาหนะ แต่เป็น “เพื่อนร่วมทาง” ที่ช่วยให้ชีวิตไปต่อได้ - มิติหุ้น | ชี้ชัดทุกการลงทุน - มิติหุ้น",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zQzJHbVpYUUJzbmVWQ0F6UVBybjNqMndoZVVqdzlYSzg3NU5weXFMQnZFZEQyenFsTUI3NUxHRTgtNTBCOWpFZU45d01hOHFqdFpqMGh3?oc=5",
+        "title": "‘PP KRIT’ ระเบิดความแซ่บ เปลี่ยนคอนเสิร์ตเป็นรันเวย์ 64 เมตร แขกรับเชิญจัดเต็ม 2 รอบ - ไทยแทบลอยด์",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1UkowaHhvWEd3YlcycFkzcWh4NWotbkVHUUlnRFA0R21YUHczdGFRTGYyaEg0X1dlSGdKanBDVkp2eVRkZHAwQmRjaW12dmlL?oc=5",
         "source": "Google News 泰语时尚/T恤",
         "country": "泰国",
         "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 06:53:00 GMT",
+        "pub_raw": "Thu, 24 Dec 2026 03:35:59 GMT",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "“เอกา โกลบอล” ชี้เทรนด์บรรจุภัณฑ์อาหารปี 2027 แนะ SME ไทยเร่งนวัตกรรม – ยกระดับคุณภาพ รับตลาดอาหารพร้อมรับประทานและ Pet Food เติบโต - Positioningmag",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE56NnpmeTNlTGlUcWVKUGZPakVmSXdpUy1FMHFZOXM3b3Z5SFJHM3Z4WEh3di1RSDBfeWI5Q2pJSkg5T0lkVVZLN3dGX1ByVG9ZcEFz?oc=5",
+        "title": "คอนเสิร์ต BTS หนุนธุรกิจการท่องเที่ยวและค้าปลีกของสิงคโปร์ - IDNFinancials",
+        "url": "https://news.google.com/rss/articles/CBMi2gVBVV95cUxNdzVYWUFpZzJHOWF1U3J3SG1nQXFkM1ozMWFWUVN3c3c3NHVOWnNUazF0Z2lhMEJSSEhVakxvTVZwMnZBY1JkZ0NFcFAtTkM4RjczNjZudUhUNm1nVXBxbjJLUFdObFJrNFlZTVF0UEdaajNqOEN5YTZmMkJ4UUlpVGFNNEQxRVduSXBsTWtBR1E1STRHQWNjZlc1TkpDRkpwbF9fM2k0dk1DNW41RmYwblQ4SDBtODNpVWVveU1qSFE0Z21KbzdDdXNyUVlnX1ZMRFlpS2dUeUh6Sk5GZjJYUmhsQnlNcUZHN2VnTzlObmlLWUZMWFFmdmhabWZ5V1hYdmVRYTFwd3A4eGtieG1PR2MzWXpNLU8tcDMxOU4yd2FmS1hUb0dRbFFkajFRYXRvWnN5SF93enNIYVI4U0w3b19EMzk3UFNEWmZtdXlQV2FGZ25EaXdsbU5BOG80S3RXN0ctWXR6STF0a0ttMzdXaHQ2WVdSWVVZYkhpcFZDbTRqRjQtaXpOdnpHajY4R0hxTW1yS0ZqX1hTTUNXLWp3U1llSUtNUExLUkEyNkE5R25lbjltT2piaXpZYUcyY2QtNXdxOXJOY1NVWHN6NTE4aGk3Q0NMcllzLVdZWlJfNWJSdGNqN2ZzRGJabkNiYVlsSnVHRFBLbHFvNzBvM1B1a0U3TUg0eFdoUjY3NlZoU2o2ajdZSk42S3BHTVlfUGgxVzVuSVZmYVo3THRncFZNZ3pVb0YydHZRanViTFp6QlhOeF9yS2pWLXpsUEFjSFFsNUUyMHZ3cFg0R1dvU3ZpaW11eXNaOXdsWDBQVFJLLVNZOHJzN2ptVC03NWNqMFJqbUdkaHFrMFZjd08xYzQ4TEkzYVZzZ1RRWkJYOHZtODF6UWpnZm13UTZKUkRySDFLQlFIWkpJNFNOS3hXanFPR2xCS2JTTXpyRExBT1FPQXV2ZzhSQlA1MXpB?oc=5",
         "source": "Google News 泰语时尚/T恤",
         "country": "泰国",
         "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 14:15:01 GMT",
+        "pub_raw": "Thu, 24 Dec 2026 00:30:00 GMT",
+        "category": "实时情报",
+        "tshirt_relevance": "高（东南亚本土实时热点）"
+      },
+      {
+        "title": "จับตา 3 เทรนด์มาแรง จุดเปลี่ยน \"ธุรกิจไทยปี 2570\" คนไทยซื้ออะไร ยอมจ่ายอะไร? - TNN Thailand",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9aaUdQcXVwcm9KaUZSWHd4b3JLU2k4d05OSnRMdEVRN0xKMmh6SElmcUJDRklfV1M0eS03M3BzOThpZUhFa0ZVMl95clNCeDQ5YUQzNGdsS1gybGlMQVlOc2xIbw?oc=5",
+        "source": "Google News 泰语时尚/T恤",
+        "country": "泰国",
+        "published": "2026-12-24",
+        "pub_raw": "Thu, 24 Dec 2026 00:00:00 GMT",
+        "category": "实时情报",
+        "tshirt_relevance": "高（东南亚本土实时热点）"
+      },
+      {
+        "title": "ผลสำรวจชี้คนไทย 4 ใน 5 ชีวิตเร่งรีบ ดันเทรนด์ปี 2570 เน้นนอน-ฟื้นฟู - Thairath.co.th",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02SG0teGRBRk5Qa1FYNmFrekg2VllwVkJYdGNiRGpEVkVoUDRyZGxkblFmM2FrN2tVTktPb1V2TzdMcUNHS1NYZFFRdnZHRlJkMDVJbnNQRy1ZTDFGUVdOTUk0MXFZZXkweVZCNW9BUQ?oc=5",
+        "source": "Google News 泰语时尚/T恤",
+        "country": "泰国",
+        "published": "2026-12-24",
+        "pub_raw": "Thu, 24 Dec 2026 02:12:00 GMT",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
@@ -8953,42 +9057,22 @@ window.DASHBOARD_DATA = {
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "10 โมเมนต์สำคัญที่สร้างปรากฏการณ์และนิยามวงการแฟชั่นตลอดปี 2026 - ELLE Thailand",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oajM4VTc5a2xESE83QlFURk4yaGNLWEdiX0NWUGVzM1U0aFN2NkM2TjRYM2lzSUkwX2xkaFprYlZaUE1FUzM1Vm1wdHJfWEM1OERLbHNEck9DRXFhWmc?oc=5",
+        "title": "Fujii Kaze คัมแบ็กกรุงเทพฯ อีกครั้งกับคอนเสิร์ตวันที่ 1 พ.ค. 2027 ณ สนามศุภชลาศัย - thestandard.co",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBHVy1uLUlBUHF1WnJRQXJyNXp0VUxmZDNDUHVQTWUwVG5WX2VfQWFncnNNWUlrTzM3Sl9uWGlDMGpyTElRMWRPMVRIajlFS0w2T0JObDlMblJmTGFabHNfNi1Jcw?oc=5",
         "source": "Google News 泰语时尚/T恤",
         "country": "泰国",
         "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 10:10:11 GMT",
+        "pub_raw": "Mon, 21 Dec 2026 05:03:36 GMT",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "\"ปฏิทินปีใหม่\" ยังไม่ตกยุค พบเทรนด์คนเกาหลีเชื่อ \"นำโชค-รับทรัพย์\" ดันธนาคารพิมพ์เพิ่ม - Brand Buffet",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWG9oa21CY3F6QUZWYzJld2NlSWI5MHZrOHp3UDY5V0c5VDkxaEZSNzhiSjJOejZBQWExUk1nWXdlQjZyTnFUUVJuc3ZzV0IxN1c2aDhjVWJwelFLNGtmZDdEdjVtRDg5dzVUNDUtczUyUnpzb091aEJOY2dQeUh2Z1ZHU1BVV0FS?oc=5",
+        "title": "ไอโชว์สปีด โผล่เซอร์ไพรส์คอนเสิร์ต BTS ที่สิงคโปร์ เปิดเวทีสุดเดือดก่อนส่งท้าย 4 รอบการแสดง - ผู้จัดการออนไลน์",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxYmNZODhLeUF1MFFmdndSaWMtazRnTVFlTndHTkdjWnRydklMQkZnZUxtSVhCZTEzcG5PbTdXUm1ES18yRkhsWTlZeHZFdnI3NXNSVkNFNk1vaTlKZE1RWjRFQzJZTGc?oc=5",
         "source": "Google News 泰语时尚/T恤",
         "country": "泰国",
         "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 02:39:18 GMT",
-        "category": "实时情报",
-        "tshirt_relevance": "高（东南亚本土实时热点）"
-      },
-      {
-        "title": "รีวิวคอนเสิร์ต 'กาลครั้ง 6 TATTOO STADIUM' ก้าวแรกราชมังฯ ของ TATTOO COLOUR - springnews",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2RExBUVNtRThVbDdtbHpfRkxYaUVqd3lNcXVDUkx2aENTUDd5bHlTaXNZdlkyd1hlMUZONjlkekpWb1pNVFNEbUZFMmxzOWZOTlNQWXduN0tzSGNnd01vWUd1UXBFbzJy?oc=5",
-        "source": "Google News 泰语时尚/T恤",
-        "country": "泰国",
-        "published": "2026-12-24",
-        "pub_raw": "Mon, 21 Dec 2026 03:54:00 GMT",
-        "category": "实时情报",
-        "tshirt_relevance": "高（东南亚本土实时热点）"
-      },
-      {
-        "title": "“ผัดกะเพรา” ขวัญใจนักท่องเที่ยว แกร็บเปิด 8 เทรนด์ฮิตปี 2569 พบคนไทยยุคดิจิทัลใส่ใจสุขภาพ | Thairath Money - LINE TODAY",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DUDN0dUdqY3F4U2dqN1lydXpaSkVRZ2JBUDNWay1ScTlVNXF3LUhudFdxNWE1QlNpNjJvalplRmhLcjgxWWk2NmVjRDczWllaWkZTYTZ3?oc=5",
-        "source": "Google News 泰语时尚/T恤",
-        "country": "泰国",
-        "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 09:58:56 GMT",
+        "pub_raw": "Thu, 24 Dec 2026 02:55:00 GMT",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
@@ -9003,22 +9087,12 @@ window.DASHBOARD_DATA = {
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "M’sia sasar industri konsert sumbang $778j pada 2027 - BeritaHarian.sg",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZVdtWF9wdTBkOEtUWUs3VFl1Q2QyYXFnTjB5UUowVFdOamJZZDBVRXlORGV5UEh5bGlsVGRrblduRlBzV3JrRWpLWkNBaFNDOGdETWtiYTllNGhuOXZ2SjVMOWVfdmE2NUo0UGsyeWFONTdra3VpNzhJd2JMcHIzNU52ZERSNHJwelE?oc=5",
+        "title": "Bakal adakan konsert tetapi berhati-hati pilih penganjur – Nora Ariffin - Utusan Malaysia",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQWQ1Q0xKeWJ2T01BXzh0RjVmbnlwd3VJWF9yaThUWTN4Q2JGY1V1NGUzNURidlhJNVFhVUlheEhRUXB3a3g1Rloxa0RFNGstVE96MTdxejBFM2Vvd1JScE5lanVfQjBGa1EwaUNIdnpWUGJuZ0E0LWNkNVBPUUpuU253Y2hKdmhocm9BR3k4VWZFUl9ZVFUtV0JUNThCWFNHTFlBMlRYdHlWcXNpX0l1dTk4SUJkaHpa?oc=5",
         "source": "Google News 马来语潮流",
         "country": "马来西亚",
         "published": "2026-12-24",
-        "pub_raw": "Sat, 19 Dec 2026 05:04:35 GMT",
-        "category": "实时情报",
-        "tshirt_relevance": "高（东南亚本土实时热点）"
-      },
-      {
-        "title": "Isu konsert The Weeknd: Pemujaan perlu dibuktikan dengan ritual jelas - Utusan Malaysia",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcFZJUzQwdTljbEVnQk5jZFdWMGQwUDNmbTRDekRMc1ZDSUpiMV9YNDNuZE44dzlKV1RqRW55MUloODkzWEFMYm8xSmZNcldfVTc4MlBoRm5BbC1mekwwYUFpOGlRbmY2YVpsWGhUQjZ6N3BEVnJadHdHWUF0SEtMMTdmMEhSbGlNOXAyRWIydy0xSEdxTHdYbDQyTEZKSERleURFSVNOUnRheWNRWHFBa19n?oc=5",
-        "source": "Google News 马来语潮流",
-        "country": "马来西亚",
-        "published": "2026-12-24",
-        "pub_raw": "Tue, 22 Dec 2026 02:00:00 GMT",
+        "pub_raw": "Tue, 22 Dec 2026 05:00:00 GMT",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
@@ -9053,12 +9127,12 @@ window.DASHBOARD_DATA = {
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "Bakal adakan konsert tetapi berhati-hati pilih penganjur – Nora Ariffin - Utusan Malaysia",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQWQ1Q0xKeWJ2T01BXzh0RjVmbnlwd3VJWF9yaThUWTN4Q2JGY1V1NGUzNURidlhJNVFhVUlheEhRUXB3a3g1Rloxa0RFNGstVE96MTdxejBFM2Vvd1JScE5lanVfQjBGa1EwaUNIdnpWUGJuZ0E0LWNkNVBPUUpuU253Y2hKdmhocm9BR3k4VWZFUl9ZVFUtV0JUNThCWFNHTFlBMlRYdHlWcXNpX0l1dTk4SUJkaHpa?oc=5",
+        "title": "Isu konsert The Weeknd: Pemujaan perlu dibuktikan dengan ritual jelas - Utusan Malaysia",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcFZJUzQwdTljbEVnQk5jZFdWMGQwUDNmbTRDekRMc1ZDSUpiMV9YNDNuZE44dzlKV1RqRW55MUloODkzWEFMYm8xSmZNcldfVTc4MlBoRm5BbC1mekwwYUFpOGlRbmY2YVpsWGhUQjZ6N3BEVnJadHdHWUF0SEtMMTdmMEhSbGlNOXAyRWIydy0xSEdxTHdYbDQyTEZKSERleURFSVNOUnRheWNRWHFBa19n?oc=5",
         "source": "Google News 马来语潮流",
         "country": "马来西亚",
         "published": "2026-12-24",
-        "pub_raw": "Tue, 22 Dec 2026 05:00:00 GMT",
+        "pub_raw": "Tue, 22 Dec 2026 02:00:00 GMT",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
@@ -9078,7 +9152,7 @@ window.DASHBOARD_DATA = {
         "source": "Google News 马来语潮流",
         "country": "马来西亚",
         "published": "2026-12-24",
-        "pub_raw": "Tue, 15 Dec 2026 09:45:45 GMT",
+        "pub_raw": "Tue, 15 Dec 2026 08:00:00 GMT",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
@@ -9143,52 +9217,72 @@ window.DASHBOARD_DATA = {
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "Malaysia excludes 7 Olympic sports from 2027 SEA Games programme",
-        "url": "https://www.khaosodenglish.com/news/sports/2026/12/23/malaysia-excludes-7-olympic-sports-from-2027-sea-games-programme/",
-        "source": "Khaosod (曼谷一线)",
-        "country": "泰国",
+        "title": "Malaysia intai kerjasama batik dengan industri fesyen Perancis - Astro Awani",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYW9fOFZGYW1nY2p0Y1hfeFpzWG5NWFcweUFqNHVBMVFLNEtBMFBJUDdkempCbUxOUy1jb3JpOVZQcFgzNWZpVVd4VjgyN2o2ODdJcERSU19Qdjhpb1VSWmFCLS1yMHdvYlVlbldOYmZlSkpRV0lGYkp6cFhjVzlKX3VSdmx4RTJQUUp1NkY2OEtZNFk3RWhlVTlSa0VoZXdpRnAyU1M1aEU?oc=5",
+        "source": "Google News 马来语潮流",
+        "country": "马来西亚",
         "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 11:42:47 +0000",
+        "pub_raw": "Sun, 13 Dec 2026 15:15:00 GMT",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "Chinese man arrested for luring Chinese woman to Thailand with fake job offer and extorting her",
-        "url": "https://www.khaosodenglish.com/news/2026/12/23/chinese-man-arrested-for-luring-chinese-woman-to-thailand-with-fake-job-offer-and-extorting-her/",
+        "title": "Three activists sentenced to two years each in lese-majeste case",
+        "url": "https://www.khaosodenglish.com/featured/2026/12/24/three-activists-sentenced-to-two-years-each-in-lese-majeste-case/",
         "source": "Khaosod (曼谷一线)",
         "country": "泰国",
         "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 10:35:23 +0000",
+        "pub_raw": "Thu, 24 Dec 2026 07:42:55 +0000",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "Siriraj hospital building to house two rail lines under one roof",
-        "url": "https://www.khaosodenglish.com/tech/2026/12/23/siriraj-hospital-building-to-house-two-rail-lines-under-one-roof/",
+        "title": "109 illegal workers caught in Ban Bueng construction site raid",
+        "url": "https://www.khaosodenglish.com/news/2026/12/24/109-illegal-workers-caught-in-ban-bueng-construction-site-raid/",
         "source": "Khaosod (曼谷一线)",
         "country": "泰国",
         "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 10:22:02 +0000",
+        "pub_raw": "Thu, 24 Dec 2026 07:25:21 +0000",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "“Wait for me, babe”: dealer arrested again just 7 months out of prison",
-        "url": "https://www.khaosodenglish.com/news/2026/12/23/wait-for-me-babe-dealer-arrested-again-just-7-months-out-of-prison/",
+        "title": "Traffic police officer dies six days after checkpoint shooting in Nakhon Ratchasima",
+        "url": "https://www.khaosodenglish.com/news/crimecourtscalamity/crime-crime/2026/12/24/traffic-police-officer-dies-six-days-after-checkpoint-shooting-in-nakhon-ratchasima/",
         "source": "Khaosod (曼谷一线)",
         "country": "泰国",
         "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 10:18:58 +0000",
+        "pub_raw": "Thu, 24 Dec 2026 06:00:56 +0000",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "Indian tourist still missing on day 3 after diving off Koh Sak as search continues",
-        "url": "https://www.khaosodenglish.com/featured/2026/12/23/indian-tourist-still-missing-on-day-3-after-diving-off-koh-sak-as-search-continues/",
+        "title": "Who is Gun Jompalang, the activist arrested over alleged donation fraud?",
+        "url": "https://www.khaosodenglish.com/featured/2026/12/24/who-is-kan-jomphalang-the-activist-arrested-over-alleged-donation-fraud/",
         "source": "Khaosod (曼谷一线)",
         "country": "泰国",
         "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 09:12:58 +0000",
+        "pub_raw": "Thu, 24 Dec 2026 06:00:38 +0000",
+        "category": "实时情报",
+        "tshirt_relevance": "高（东南亚本土实时热点）"
+      },
+      {
+        "title": "Foreign man found eating customers’ leftover noodles in Chiang Mai",
+        "url": "https://www.khaosodenglish.com/featured/2026/12/24/foreign-man-found-eating-customers-leftover-noodles-in-chiang-mai/",
+        "source": "Khaosod (曼谷一线)",
+        "country": "泰国",
+        "published": "2026-12-24",
+        "pub_raw": "Thu, 24 Dec 2026 05:48:13 +0000",
+        "category": "实时情报",
+        "tshirt_relevance": "高（东南亚本土实时热点）"
+      },
+      {
+        "title": "Britney Spears defends Justin Timberlake, urges fans to ‘stop hating on him’ after abortion revelations",
+        "url": "https://www.malaymail.com/news/showbiz/2026/12/24/britney-spears-defends-justin-timberlake-urges-fans-to-stop-hating-on-him-after-abortion-revelations/248292",
+        "source": "Malay Mail (大马娱乐)",
+        "country": "马来西亚",
+        "published": "2026-12-24",
+        "pub_raw": "Thu, 24 Dec 2026 10:19:00 +0800",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
@@ -9303,16 +9397,6 @@ window.DASHBOARD_DATA = {
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "‘Avengers: Doomsday’ beats ‘Dune: Part Three’ in ‘Dunesday’ showdown, sets all-time opening record",
-        "url": "https://www.malaymail.com/news/showbiz/2026/12/21/avengers-doomsday-beats-dune-part-three-in-dunesday-showdown-sets-all-time-opening-record/247932",
-        "source": "Malay Mail (大马娱乐)",
-        "country": "马来西亚",
-        "published": "2026-12-24",
-        "pub_raw": "Mon, 21 Dec 2026 08:37:00 +0800",
-        "category": "实时情报",
-        "tshirt_relevance": "高（东南亚本土实时热点）"
-      },
-      {
         "title": "ช้อปปี้ ร่วมกับ กรมพัฒนาชุมชน ยกทัพความสนุกสู่ OTOP City 2026 ขนสินค้าชุมชนกว่า 2,900 ร้านค้า เสริมทัพ Shopee LIVE - Brand Inside",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50SHMzTzkxWTVXNUdKci02ajE0TlVUY2hocmx5cUhpN3plNklObHRiSGUtUkJKOHZvT1VpWnRqOTgtRVZlRzVjRk40bHE4MGZMVE9Ebm5uMXEyZnM?oc=5",
         "source": "Google News 泰国电商",
@@ -9343,16 +9427,6 @@ window.DASHBOARD_DATA = {
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "3 ยักษ์แพลตฟอร์มยอมลด GP พาณิชย์ชี้ช่วยร้านค้า 1.2 ล้านราย - Thai PBS",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56X2k5cEQ4S0o3b0g5bHNuTW5pMl9RS3ktSDRWZjRpa2lReDY2R3VodWRMb1Q1U0FtODNQbkpoMDZhdDhJUmx3eTNkY2pXdUttc21VTzZjb1c?oc=5",
-        "source": "Google News 泰国电商",
-        "country": "泰国",
-        "published": "2026-12-24",
-        "pub_raw": "Tue, 27 Oct 2026 07:00:00 GMT",
-        "category": "实时情报",
-        "tshirt_relevance": "高（东南亚本土实时热点）"
-      },
-      {
         "title": "คุยกับ CEO Lazada ประเทศไทย เมื่อใคร ๆ ก็ซื้อออนไลน์แล้ว แพลตฟอร์มต้องแข่งกันเรื่องอะไร - Marketeer Online",
         "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1UejJsUnlMal9ET01sTEFRN1N4cWEzaGw4RnpWdVVUODNDVkRVNld6cnVlSGR4bk9JYnhJSU96VWszbDUzSE1XOWI5ZmpNNDh0MGRObg?oc=5",
         "source": "Google News 泰国电商",
@@ -9363,12 +9437,12 @@ window.DASHBOARD_DATA = {
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "\"OTOP ไทย โตไกลไปกับ Shopee\" มท.2 \"พลพีร์\" นำทีมลงนาม MOU ร่วม \"มหาดไทย-Shopee\" เดินหน้ายกระดับช่องทางการตลาดออนไลน์ ลดค่าธรรมเนียมเริ่มต้นเพียง 4% ต้นแบบใหม่ความร่วมมือรัฐ-เอกชน เพื่อส่งต่อคุณค่าสินค้า OTOP ชุมชนทั่วไทยให้เติบโตในเศรษฐกิจดิจิทัลอย่างยั่ง - Thaigov",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5QQzVmb28zclJQZjZ5c2lwMGplX3V4OU1wV0VEZlFLcklQeGthVm81ZFBxNUdkRUw4TGdHYWpIQ0Jhb0lBcDFBb3ZPQjhSQQ?oc=5",
+        "title": "3 ยักษ์แพลตฟอร์มยอมลด GP พาณิชย์ชี้ช่วยร้านค้า 1.2 ล้านราย - Thai PBS",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56X2k5cEQ4S0o3b0g5bHNuTW5pMl9RS3ktSDRWZjRpa2lReDY2R3VodWRMb1Q1U0FtODNQbkpoMDZhdDhJUmx3eTNkY2pXdUttc21VTzZjb1c?oc=5",
         "source": "Google News 泰国电商",
         "country": "泰国",
         "published": "2026-12-24",
-        "pub_raw": "Mon, 10 Aug 2026 07:00:00 GMT",
+        "pub_raw": "Tue, 27 Oct 2026 07:00:00 GMT",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
@@ -9383,42 +9457,52 @@ window.DASHBOARD_DATA = {
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "Lazada Thailand เผย ผู้บริโภคไทยเลือกแบรนด์มากกว่าราคา เปลี่ยนผ่านสู่ยุค “Confidence Commerce” - Thairath.co.th",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5TLVY0dlYwbWNiNjNuRnlHc2UtdGZ2S1E1R3ZDLVJ5TG5scGlzUGd4emZFWU5sQ1RMXzhEYVUtV2NpZDQwZzkwOU1CLTU4YWVSX05nVGQ5NmxTVVdPM0c1OWVSbVRTd2RqcWdETDJOZUlNelJC?oc=5",
+        "title": "ถอดรหัส ‘Savvy Shopper’ ดันตลาด E-Commerce ไทยโต 51.8% ลาซาด้าเผยอินไซต์นักช้อปสายเป๊ะ เมื่อ ‘ความชัวร์’ สำคัญกว่า ‘ของถูก’ - Brand Buffet",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcTNHbTVKT211MGtVS3RxZFJSNklxSlRBRVRXdF8xLUJCRHh5NGVyYUtjczRDTkRxMGl6bVB1MjdacXZmV3NRY1psRzJyLXE5aG0zQjJERU53THRTV2lrUEZ3dlo5RGRQallWWHJjUXZ3cTlxSHl6eTlLemo4NHgxaUZ6aldkQ0trcnhrQi1YS29DcWQ2OVFodEk3UFYxNXc1dlgwUmRaNUVuTzJDOVA1NVV3?oc=5",
         "source": "Google News 泰国电商",
         "country": "泰国",
         "published": "2026-12-24",
-        "pub_raw": "Wed, 25 Feb 2026 08:00:00 GMT",
+        "pub_raw": "Tue, 10 Nov 2026 08:00:00 GMT",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "“Lazada Thailand Seller Awards 2025” 35 แบรนด์ - ผู้ขายแห่งปี หนุน Ecosystem เติบโตอย่างยั่งยืน ในยุค Confidence Commerce - Brand Buffet",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5jN0ZyUzFCcDNmYTc2WFQya01UUUQ0dF8yMTR3ZUNEejkydlpDRWhXc2lWU0dwcS1lcHQ1QkZpS2VkdFowX1o1S1hXYl9GVGV6dHZ3QlYxZEQxRzZpNjI3aU1HQ0hTTElRdEo4N2MzbWFaRlFQMFllSUdlY0VNQQ?oc=5",
+        "title": "\"OTOP ไทย โตไกลไปกับ Shopee\" มท.2 \"พลพีร์\" นำทีมลงนาม MOU ร่วม \"มหาดไทย-Shopee\" เดินหน้ายกระดับช่องทางการตลาดออนไลน์ ลดค่าธรรมเนียมเริ่มต้นเพียง 4% ต้นแบบใหม่ความร่วมมือรัฐ-เอกชน เพื่อส่งต่อคุณค่าสินค้า OTOP ชุมชนทั่วไทยให้เติบโตในเศรษฐกิจดิจิทัลอย่างยั่ง - Thaigov",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5QQzVmb28zclJQZjZ5c2lwMGplX3V4OU1wV0VEZlFLcklQeGthVm81ZFBxNUdkRUw4TGdHYWpIQ0Jhb0lBcDFBb3ZPQjhSQQ?oc=5",
         "source": "Google News 泰国电商",
         "country": "泰国",
         "published": "2026-12-24",
-        "pub_raw": "Thu, 23 Apr 2026 07:00:00 GMT",
+        "pub_raw": "Mon, 10 Aug 2026 07:00:00 GMT",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "Shopee ขานรับนโยบายรัฐ ทุ่ม 500 ล้านบาทหนุนรายย่อย “ยกเว้น-ลดหย่อน” ค่าธรรมเนียมการขาย - Forbes Thailand",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcS1pUGZlbE9MbjJtZjFRR0NwVWp1bFFYZEYtRlBoSXhpTDVONTZwbjNIQnFzZk5nUmZrWE9WcTlrZXY4eXQxSTFGZzE5cTNPN1puczVnV0lSNndqakNxQ2VsZ1BJN0hlZE5nUm9XbEROTDBaRkYzc0pTeFFhcmp0STdmS0puVWVBUnpfdE5zLS0yaXVHMUE3R0lqLXoxWk5kRWE3dHR0NS1VXzA?oc=5",
+        "title": "bnb barenbliss Steel Peach Makes Perfect Lip Tint - Howl.link",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5HTnV5dWp5Ti1URXpKOUx3OWVLajN5TkVwTjgyQzJWRlNpbkFCUmJwdmY1UUROc0MxSnlN?oc=5",
         "source": "Google News 泰国电商",
         "country": "泰国",
         "published": "2026-12-24",
-        "pub_raw": "Fri, 03 Jul 2026 07:00:00 GMT",
+        "pub_raw": "Tue, 22 Dec 2026 02:08:46 GMT",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "Lazada Thailand เผย ผู้บริโภคไทยเลือกแบรนด์มากกว่าราคา เปลี่ยนผ่านสู่ยุค “Confidence Commerce” - LINE TODAY",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42NlB4TTlLX1Y2LWpVRHNZTmxLRENXbWRrLTNBMHE5MDVlekdLNEZpb2lfcGp6VmtKc1hhRURKYTFPQzlBMjVQNjhMNGlVek1IRng0LXp3?oc=5",
+        "title": "เปิด 4 เทรนด์ไลฟ์สไตล์ที่สะท้อนตัวตนคนรุ่นใหม่ผ่านแฟชั่น พร้อมช้อปไอเทมฮอตที่ Lazada 11.11 [ADVERTORIAL] - thestandard.co",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iRTNZVGFOYWlkUjJQSzlMWERlUDJzbGNVN0JwUDc4WE9DRkhoRnFZMjRWM1lSN0RXbUh4MFpDRXlLekNzRFl4dHpEaUpTaEIwVnVacUZiQlJkRGVNMjk2Mk1jclpXRllnVFBZTGZR?oc=5",
         "source": "Google News 泰国电商",
         "country": "泰国",
         "published": "2026-12-24",
-        "pub_raw": "Wed, 25 Feb 2026 08:00:00 GMT",
+        "pub_raw": "Fri, 06 Nov 2026 08:00:00 GMT",
+        "category": "实时情报",
+        "tshirt_relevance": "高（东南亚本土实时热点）"
+      },
+      {
+        "title": "Shopee Tiktok Lazada รับปาก พณ. ปรับลดค่าธรรมเนียม GP ไม่ต่ำกว่า 10% จากเดิม 35% - มติชนออนไลน์",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PSHRjRlpQU25oaWZZN2lhejEyMHhXTFRmVllfbHBsM0lVYVVHaWFDNldwZnlzT1hOeHJWOHc4RUp0cmJBd18wYlhuSnhLalRRTWI3R1JYdXJuY1U?oc=5",
+        "source": "Google News 泰国电商",
+        "country": "泰国",
+        "published": "2026-12-24",
+        "pub_raw": "Tue, 27 Oct 2026 07:00:00 GMT",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
@@ -9443,7 +9527,7 @@ window.DASHBOARD_DATA = {
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "Shopee 12.12 Birthday Sale with Mierul Aiman and Zarif Ghazzi Records Over 50% Growth in New Shoppers Against the Same Day Last Year - Sin Chew Daily",
+        "title": "Shopee 12.12 Birthday Sale with Mierul Aiman and Zarif Ghazzi Records Over 50% Growth in New Shoppers Against the Same Day Last Year - Sin Chew",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ydS1uRTBBeDliazlrbDNPdlh2OU1NVkxmT0EwUGdzR1BFeHZhQlZuOFp6M011cDZ0QXBlYS12ZnBZVGY3eEZzUHdwU180MDNoNXgwUFJFY0ZURmZTV2pWWTVUZDk0RUIyNHc?oc=5",
         "source": "Google News 大马电商",
         "country": "马来西亚",
@@ -9493,22 +9577,22 @@ window.DASHBOARD_DATA = {
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "Latest Trending News - The Sun Malaysia",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMTEwRjlZTzhsUHB2aEFYNFZnczcxdWh1dlA2NmtFT1JNd29pTkZPX0xwWEVfNkVuLVRRZFIwT1plTEFaRDlmUURMTzQtMml3YWlBdkFUY0dITnhidzYwckN5Njd5aDZGYklMcEZLU2ZmenpoaGNPWjBzYm9Wd0lGWkJrZFFsOU1TNVctWnZ2YkR4YU1ZSWk1UWhmOFVXZkZScUUydldLbV8ybE52SmNBeThtS0w0MndiV1dLZjM4RDZ3eGllWC1uQkszWXhpRHQtal9vVlBtZXF3a1cxTFd5MHAwOA?oc=5",
-        "source": "Google News 大马电商",
-        "country": "马来西亚",
-        "published": "2026-12-24",
-        "pub_raw": "Thu, 17 Dec 2026 06:28:25 GMT",
-        "category": "实时情报",
-        "tshirt_relevance": "高（东南亚本土实时热点）"
-      },
-      {
         "title": "8 Gadget Gifts for Her on Shopee Malaysia in 2026 - TechBarrista",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5wUHk1UmRELUFydUd5SDdKbTkxWDMtbDc5RFZUTU5xV0ZoaDZObzVBal9CdHVOaktCcWZmbHpGOF9tSDBIMEg5OTF0YTM3bFh2WnNQdUtfZ25WbEllT2NOSG13UjNmTzd1VzlKdTJjb3hOLUky?oc=5",
         "source": "Google News 大马电商",
         "country": "马来西亚",
         "published": "2026-12-24",
         "pub_raw": "Sat, 05 Dec 2026 08:00:00 GMT",
+        "category": "实时情报",
+        "tshirt_relevance": "高（东南亚本土实时热点）"
+      },
+      {
+        "title": "JDT Held to 0-0 Draw by Persib Bandung in Shopee Cup - The Sun Malaysia",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSU51MzcwRmdOZ2JwUUZmQ210cDN2RWFMak9KNnpkd3ZvRVZmS2xPTElOWDdqbmR0WGxLYmg2TGtQckNodTFwNThNMzJydm1KemhGS2FBZEhQVlVOMURHOXl1N1NtOWlrSlhaSmNaR3RnWkItdUJjUUU5MThkRktvOTN3M3E?oc=5",
+        "source": "Google News 大马电商",
+        "country": "马来西亚",
+        "published": "2026-12-24",
+        "pub_raw": "Fri, 18 Dec 2026 12:33:55 GMT",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
@@ -9583,12 +9667,22 @@ window.DASHBOARD_DATA = {
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "Thailand and Cambodia agree to resume bilateral talks without compulsory arbitration - PM - Thai PBS World",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xd3ZVWEJvRUZQMWtyemRmLWNNRC1JRmpTbXpXVlJOaXR2Q3Rwc1NNVnZFakpCY1BIdEM0SDJuLWJvY2VYcDBlaWMwZjZOVkhtdS1N?oc=5",
+        "title": "Thailand tightens up border transit of minerals, uses satellite to pinpoint unregulated mining in Myanmar - Thai PBS World",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pU0FtSEZWejhiMGVLUFdQWEdrTGN1bUVhMDhya0R0clNFSjBGZk5TUkVPTW9LVGJGenZlN1BfT09VdW1uVjN0NV9RdU9ETHNqYzR3?oc=5",
         "source": "Thai PBS (泰国官方)",
         "country": "泰国",
         "published": "2026-12-24",
         "pub_raw": "Sat, 12 Dec 2026 08:00:00 GMT",
+        "category": "实时情报",
+        "tshirt_relevance": "高（东南亚本土实时热点）"
+      },
+      {
+        "title": "Why Thailand’s rental boom threatens wave of elderly homelessness - Thai PBS World",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0TWFPX043YkZTVnpZYTJnRklac2RZVWNLUXBPUHEtXzNmYWhJdTRORVJKcTdXUUk4TUFGVGk5d2VzUjNFaER3Zjd5UHAyelliVlRsQTZOaWJxN2lDVldDUQ?oc=5",
+        "source": "Thai PBS (泰国官方)",
+        "country": "泰国",
+        "published": "2026-12-24",
+        "pub_raw": "Wed, 09 Dec 2026 06:09:43 GMT",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
@@ -9623,6 +9717,26 @@ window.DASHBOARD_DATA = {
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
+        "title": "Thailand seeks China's help over toxic contamination of Sai River - Thai PBS World",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FbUt4cHpLYk5rTW90NGl3YmVqQTlKenhXZ3Bka0s3R29zQjBFY2JaSmdIN0hjb2FmeC0wYTVDTGVaY0ZpNHZmWHJHUXlqdy1lSVo0?oc=5",
+        "source": "Thai PBS (泰国官方)",
+        "country": "泰国",
+        "published": "2026-12-24",
+        "pub_raw": "Fri, 20 Nov 2026 08:00:00 GMT",
+        "category": "实时情报",
+        "tshirt_relevance": "高（东南亚本土实时热点）"
+      },
+      {
+        "title": "Endangered Owston’s palm civet photographed in Thailand for first time - Thai PBS World",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5aNk9jb3hUc0hTMHFEZ1hObWNxNXhoaXlWaU1NTlVaeDBaM0oyTkF0VkFRNEVuSHV3Y1NNSE9qVmViM2dRbkFCZTlJc0wxb2NNQWk5SW00ci16MUl0MHBxUw?oc=5",
+        "source": "Thai PBS (泰国官方)",
+        "country": "泰国",
+        "published": "2026-12-24",
+        "pub_raw": "Thu, 24 Dec 2026 04:10:20 GMT",
+        "category": "实时情报",
+        "tshirt_relevance": "高（东南亚本土实时热点）"
+      },
+      {
         "title": "42 Rohingya, Bangladeshis rescued after being abandoned on Krabi island - Thai PBS World",
         "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKTkd4QzBHWWRJUTZpRGhvWjB1S0Q1Vmo2cXNzbHZUN25zTENhTHIxTmpxLVcyZTRWX0NsX2VJYlFxamdaYnBIUnAxdHlzaThHcXFEMFp6YjExLWFhbzZyaA?oc=5",
         "source": "Thai PBS (泰国官方)",
@@ -9643,152 +9757,132 @@ window.DASHBOARD_DATA = {
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "Storms, gusty winds forecast for northern Thailand, heavy rain in south - Thai PBS World",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRXzRXRUNSZXNNR1VKYlJPc21ELVNnb01rZ3RjMllGNnM0bFdNcFBzYXVfdms3VVFqQzlLbTRtSnR4NU9WSldjekQ4UkNhMEVOSzdjbXZn?oc=5",
-        "source": "Thai PBS (泰国官方)",
+        "title": "KL woman cons friend out of RM335,000 Patek Philippe with ‘Datuk’ deal, hands him fake Rolex",
+        "url": "https://www.malaymail.com/news/malaysia/2026/12/24/kl-woman-cons-friend-out-of-rm335000-patek-philippe-with-datuk-deal-hands-him-fake-rolex/248349",
+        "source": "Malay Mail (大马生活)",
+        "country": "马来西亚",
+        "published": "2026-12-24",
+        "pub_raw": "Thu, 24 Dec 2026 15:43:00 +0800",
+        "category": "实时情报",
+        "tshirt_relevance": "高（东南亚本土实时热点）"
+      },
+      {
+        "title": "Domestic Trade Ministry reminds restaurants to comply with price regulations as visitors spike with ECRL",
+        "url": "https://www.malaymail.com/news/malaysia/2026/12/24/domestic-trade-ministry-reminds-restaurants-to-comply-with-price-regulations-as-visitors-spike-with-ecrl/248348",
+        "source": "Malay Mail (大马生活)",
+        "country": "马来西亚",
+        "published": "2026-12-24",
+        "pub_raw": "Thu, 24 Dec 2026 15:42:00 +0800",
+        "category": "实时情报",
+        "tshirt_relevance": "高（东南亚本土实时热点）"
+      },
+      {
+        "title": "Education minister steps in to fund Nibong Tebal student’s RM20,000 scoliosis surgery",
+        "url": "https://www.malaymail.com/news/malaysia/2026/12/24/education-minister-steps-in-to-fund-nibong-tebal-students-rm20000-scoliosis-surgery/248347",
+        "source": "Malay Mail (大马生活)",
+        "country": "马来西亚",
+        "published": "2026-12-24",
+        "pub_raw": "Thu, 24 Dec 2026 15:23:00 +0800",
+        "category": "实时情报",
+        "tshirt_relevance": "高（东南亚本土实时热点）"
+      },
+      {
+        "title": "Umno declares itself part of Opposition bloc, calls special general assembly for Jan 9",
+        "url": "https://www.malaymail.com/news/malaysia/2026/12/24/umno-declares-itself-part-of-opposition-bloc-calls-special-general-assembly-for-jan-9/248346",
+        "source": "Malay Mail (大马生活)",
+        "country": "马来西亚",
+        "published": "2026-12-24",
+        "pub_raw": "Thu, 24 Dec 2026 15:21:00 +0800",
+        "category": "实时情报",
+        "tshirt_relevance": "高（东南亚本土实时热点）"
+      },
+      {
+        "title": "Christmas songs and decorations draw crowds as Johor Bahru shoppers make last-minute buys",
+        "url": "https://www.malaymail.com/news/malaysia/2026/12/24/christmas-songs-and-decorations-draw-crowds-as-johor-bahru-shoppers-make-last-minute-buys/248344",
+        "source": "Malay Mail (大马生活)",
+        "country": "马来西亚",
+        "published": "2026-12-24",
+        "pub_raw": "Thu, 24 Dec 2026 15:16:00 +0800",
+        "category": "实时情报",
+        "tshirt_relevance": "高（东南亚本土实时热点）"
+      },
+      {
+        "title": "Two men held after pistol and ammunition found in BMW X5 crossing into Malaysia from Thailand",
+        "url": "https://www.malaymail.com/news/malaysia/2026/12/24/two-men-held-after-pistol-and-ammunition-found-in-bmw-x5-crossing-into-malaysia-from-thailand/248343",
+        "source": "Malay Mail (大马生活)",
+        "country": "马来西亚",
+        "published": "2026-12-24",
+        "pub_raw": "Thu, 24 Dec 2026 15:12:00 +0800",
+        "category": "实时情报",
+        "tshirt_relevance": "高（东南亚本土实时热点）"
+      },
+      {
+        "title": "One brother dead, two rescued after fishing boat capsizes off Santubong",
+        "url": "https://www.malaymail.com/news/malaysia/2026/12/24/one-brother-dead-two-rescued-after-fishing-boat-capsizes-off-santubong/248342",
+        "source": "Malay Mail (大马生活)",
+        "country": "马来西亚",
+        "published": "2026-12-24",
+        "pub_raw": "Thu, 24 Dec 2026 15:05:00 +0800",
+        "category": "实时情报",
+        "tshirt_relevance": "高（东南亚本土实时热点）"
+      },
+      {
+        "title": "Fresh legal setback for former Jelebu Undang as Seremban High Court rejects injunction bid",
+        "url": "https://www.malaymail.com/news/malaysia/2026/12/24/fresh-legal-setback-for-former-jelebu-undang-as-seremban-high-court-rejects-injunction-bid/248339",
+        "source": "Malay Mail (大马生活)",
+        "country": "马来西亚",
+        "published": "2026-12-24",
+        "pub_raw": "Thu, 24 Dec 2026 14:59:00 +0800",
+        "category": "实时情报",
+        "tshirt_relevance": "高（东南亚本土实时热点）"
+      },
+      {
+        "title": "Malaysian diplomat remanded over alleged bribes tied to BMS charges on Nepali workers",
+        "url": "https://www.malaymail.com/news/malaysia/2026/12/24/malaysian-diplomat-remanded-over-alleged-bribes-tied-to-bms-charges-on-nepali-workers/248336",
+        "source": "Malay Mail (大马生活)",
+        "country": "马来西亚",
+        "published": "2026-12-24",
+        "pub_raw": "Thu, 24 Dec 2026 14:49:00 +0800",
+        "category": "实时情报",
+        "tshirt_relevance": "高（东南亚本土实时热点）"
+      },
+      {
+        "title": "Abang Johari calls for reflection and renewed resolve as Sarawak looks ahead to 2027",
+        "url": "https://www.malaymail.com/news/malaysia/2026/12/24/abang-johari-calls-for-reflection-and-renewed-resolve-as-sarawak-looks-ahead-to-2027/248335",
+        "source": "Malay Mail (大马生活)",
+        "country": "马来西亚",
+        "published": "2026-12-24",
+        "pub_raw": "Thu, 24 Dec 2026 14:40:00 +0800",
+        "category": "实时情报",
+        "tshirt_relevance": "高（东南亚本土实时热点）"
+      },
+      {
+        "title": "Two women charged with trafficking 15-year-old girl for sexual exploitation at Kelantan homestay",
+        "url": "https://www.malaymail.com/news/malaysia/2026/12/24/two-women-charged-with-trafficking-15-year-old-girl-for-sexual-exploitation-at-kelantan-homestay/248334",
+        "source": "Malay Mail (大马生活)",
+        "country": "马来西亚",
+        "published": "2026-12-24",
+        "pub_raw": "Thu, 24 Dec 2026 14:38:00 +0800",
+        "category": "实时情报",
+        "tshirt_relevance": "高（东南亚本土实时热点）"
+      },
+      {
+        "title": "Bus queue-jumping row turns bloody at Johor Bahru checkpoint, police hunt two men over phone assault",
+        "url": "https://www.malaymail.com/news/malaysia/2026/12/24/bus-queue-jumping-row-turns-bloody-at-johor-bahru-checkpoint-police-hunt-two-men-over-phone-assault/248332",
+        "source": "Malay Mail (大马生活)",
+        "country": "马来西亚",
+        "published": "2026-12-24",
+        "pub_raw": "Thu, 24 Dec 2026 14:31:00 +0800",
+        "category": "实时情报",
+        "tshirt_relevance": "高（东南亚本土实时热点）"
+      },
+      {
+        "title": "สรุปความแตกต่างระหว่าง Visa, Non-B และ Work Permit รวมให้ครบ จบทุกประเด็น - ททบ. 5",
+        "url": "https://news.google.com/rss/articles/CBMimAVBVV95cUxQR3VMSXBaSWt3bUEwQWFOenlRdXphMnpvZ0E5dkl4NXpUUGMzdU1kWXdGSHBjeEFBamhIa3dmcWZlb0RkNDh1aWVMN0xULVM2d285LUhjTUtVVDVmckdBUEFwTy15S3E1NEVlNnNXdXB3YmI0YWg1VkZlZEN0OVlYdlY4Qmk4SUJzSDYzTkE2X0FDYlk4Q0hUeTQta1JCenJLdHBlaWQyeDlWOEVQNG5xS1FLcHE1TjBSM2VwNkJlS2dPZmRhVlQwOHhCT0RzdmFaTjBpNWF0a1h3X1Y1QmRPcnlTWVFHUWMxeU5SZHZqN1NGck1jTzNQV1VKemdnazJ4b2ZuRE9uSi1rZ3hzSmYtN3AzY2pLR1dQajdOZkdEcTFfdHdVeW5UTkUtb0g4NW1QZk1MZFFFU3pxSkVzYVhQRVlSbUtZMmlvTHIyOUJPS0xmT25mWVotZGRuRUhLb2pNZnBCQXhaS0xDQ0lwUnJUYS12U2I3dEF5TGZjdkgtV01BWVRldmhHYU95bzhBek1HNVZqMUR2dFcwRDZDOWRuUHg1NFlpclRoXzkyVGFES0UxRjVYc3ZCQUZIR1MwaVROQVA1Z1VsdWVwRjdPNXVyajJkS3FWMGtJd0FvVDY4MTBmdTF3blhzbW9zcWpMRHQ0ejAyengzeERDazNDRE9NWC1GU3pTdTYtMWVlZDlCTl9KUFJtMm5hYWp0NmZvcDRyVkRYdEVVYm5DUkJGVUJDdTdrZ1RIMXFJOWN5V0JUbktsWmw2ZUhycGZMQ3hTMUZ5WG9IMzRhamM3YmlUUXdVejdYaDFuTjV0aHRSVDZzRllVZEdyY2U4eXY5bjVUNmo3TnFTVEYzcjRjUk14UkpLZlhCWHVraTFa?oc=5",
+        "source": "Google News 泰国娱乐",
         "country": "泰国",
         "published": "2026-12-24",
-        "pub_raw": "Tue, 08 Dec 2026 08:00:00 GMT",
-        "category": "实时情报",
-        "tshirt_relevance": "高（东南亚本土实时热点）"
-      },
-      {
-        "title": "Bank of Thailand holds policy rate steady at 1% - Thai PBS World",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KM29pNy0wVktkLTVEamhINGFNYmViRl9lRVNkWUdwZm84ZXBoeUZoR013NmJGUGpmNWZwV25xSWlWUjJDOWtqM0JGWENkV0NVdlF6MlhR?oc=5",
-        "source": "Thai PBS (泰国官方)",
-        "country": "泰国",
-        "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 10:31:20 GMT",
-        "category": "实时情报",
-        "tshirt_relevance": "高（东南亚本土实时热点）"
-      },
-      {
-        "title": "How to stay safe as Thailand’s seasonal PM2.5 surges - Thai PBS World",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcVZwU2Rsc2pMeC1LTlFISi1HOExUc3FNX1U2NENpdS1yUlNXVnR5RUx1M1Y4VllwcEdvR1lzMXlnWk5xWlI5Q2lBM0xRUmVISVA5UXRTS25tTnNIZ2RsWGctXzZqRXR6MU9abWg1ektCWFVHREFIc19WY25nQUVFSUxOYTRzRW40Z1NFRjVybWlfN0NtUmpBTFE3UXNxemNDUFIyTW5fOVp2OThKajFSYmdn?oc=5",
-        "source": "Thai PBS (泰国官方)",
-        "country": "泰国",
-        "published": "2026-12-24",
-        "pub_raw": "Tue, 22 Dec 2026 07:41:40 GMT",
-        "category": "实时情报",
-        "tshirt_relevance": "高（东南亚本土实时热点）"
-      },
-      {
-        "title": "EKVE’s Ampang-Ukay Perdana stretch opens tomorrow with one month of toll-free travel",
-        "url": "https://www.malaymail.com/news/malaysia/2026/12/23/ekves-ampang-ukay-perdana-stretch-opens-tomorrow-with-one-month-of-toll-free-travel/248263",
-        "source": "Malay Mail (大马生活)",
-        "country": "马来西亚",
-        "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 20:25:00 +0800",
-        "category": "实时情报",
-        "tshirt_relevance": "高（东南亚本土实时热点）"
-      },
-      {
-        "title": "Nine Myanmar refugees charged with terrorism-related offences linked to ARSA in Kelantan",
-        "url": "https://www.malaymail.com/news/malaysia/2026/12/23/nine-myanmar-refugees-charged-with-terrorism-related-offences-linked-to-arsa-in-kelantan/248258",
-        "source": "Malay Mail (大马生活)",
-        "country": "马来西亚",
-        "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 19:22:00 +0800",
-        "category": "实时情报",
-        "tshirt_relevance": "高（东南亚本土实时热点）"
-      },
-      {
-        "title": "Malaysia close to securing full refund for cancelled Norwegian missile deal, says Khaled Nordin",
-        "url": "https://www.malaymail.com/news/malaysia/2026/12/23/malaysia-close-to-securing-full-refund-for-cancelled-norwegian-missile-deal-says-khaled-nordin/248253",
-        "source": "Malay Mail (大马生活)",
-        "country": "马来西亚",
-        "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 18:57:00 +0800",
-        "category": "实时情报",
-        "tshirt_relevance": "高（东南亚本土实时热点）"
-      },
-      {
-        "title": "Ministers and deputies who resigned allowed back into offices to pack up, says PMO",
-        "url": "https://www.malaymail.com/news/malaysia/2026/12/23/ministers-and-deputies-who-resigned-allowed-back-into-offices-to-pack-up-says-pmo/248251",
-        "source": "Malay Mail (大马生活)",
-        "country": "马来西亚",
-        "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 18:34:00 +0800",
-        "category": "实时情报",
-        "tshirt_relevance": "高（东南亚本土实时热点）"
-      },
-      {
-        "title": "Most Malaysian employers rehire retirees but aren’t sure about raising retirement age, MEF survey finds",
-        "url": "https://www.malaymail.com/news/malaysia/2026/12/23/most-malaysian-employers-rehire-retirees-but-arent-sure-about-raising-retirement-age-mef-survey-finds/248244",
-        "source": "Malay Mail (大马生活)",
-        "country": "马来西亚",
-        "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 17:56:00 +0800",
-        "category": "实时情报",
-        "tshirt_relevance": "高（东南亚本土实时热点）"
-      },
-      {
-        "title": "MEF survey: Private sector wages rose over 5pc in 2026, but 2027 outlook is tighter",
-        "url": "https://www.malaymail.com/news/malaysia/2026/12/23/mef-survey-private-sector-wages-rose-over-5pc-in-2026-but-2027-outlook-is-tighter/248239",
-        "source": "Malay Mail (大马生活)",
-        "country": "马来西亚",
-        "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 17:06:00 +0800",
-        "category": "实时情报",
-        "tshirt_relevance": "高（东南亚本土实时热点）"
-      },
-      {
-        "title": "Khaled: Anwar offered me DPM post several times, but I refused without Umno’s nod",
-        "url": "https://www.malaymail.com/news/malaysia/2026/12/23/khaled-anwar-offered-me-dpm-post-several-times-but-i-refused-without-umnos-nod/248237",
-        "source": "Malay Mail (大马生活)",
-        "country": "马来西亚",
-        "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 16:37:00 +0800",
-        "category": "实时情报",
-        "tshirt_relevance": "高（东南亚本土实时热点）"
-      },
-      {
-        "title": "Sarawak govt to temporarily suspend e-payments amid national cybersecurity threat alert",
-        "url": "https://www.malaymail.com/news/malaysia/2026/12/23/sarawak-govt-to-temporarily-suspend-e-payments-amid-national-cybersecurity-threat-alert/248232",
-        "source": "Malay Mail (大马生活)",
-        "country": "马来西亚",
-        "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 15:50:00 +0800",
-        "category": "实时情报",
-        "tshirt_relevance": "高（东南亚本土实时热点）"
-      },
-      {
-        "title": "CNY and Raya 2027: MAG adds 192 flights, offers RM499 capped fares to East Malaysia",
-        "url": "https://www.malaymail.com/news/malaysia/2026/12/23/cny-and-raya-2027-mag-adds-192-flights-offers-rm499-capped-fares-to-east-malaysia/248231",
-        "source": "Malay Mail (大马生活)",
-        "country": "马来西亚",
-        "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 15:46:00 +0800",
-        "category": "实时情报",
-        "tshirt_relevance": "高（东南亚本土实时热点）"
-      },
-      {
-        "title": "Quick-thinking Hospital Raja Permaisuri Bainun guards foil man’s bid to abduct 13-year-old girl in Ipoh",
-        "url": "https://www.malaymail.com/news/malaysia/2026/12/23/quick-thinking-hospital-raja-permaisuri-bainun-guards-foil-mans-bid-to-abduct-13-year-old-girl-in-ipoh/248229",
-        "source": "Malay Mail (大马生活)",
-        "country": "马来西亚",
-        "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 15:42:00 +0800",
-        "category": "实时情报",
-        "tshirt_relevance": "高（东南亚本土实时热点）"
-      },
-      {
-        "title": "Khaled Nordin to resign as defence minister in compliance with Umno decision",
-        "url": "https://www.malaymail.com/news/malaysia/2026/12/23/khaled-nordin-to-resign-as-defence-minister-in-compliance-with-umno-decision/248227",
-        "source": "Malay Mail (大马生活)",
-        "country": "马来西亚",
-        "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 15:16:00 +0800",
-        "category": "实时情报",
-        "tshirt_relevance": "高（东南亚本土实时热点）"
-      },
-      {
-        "title": "MACC chief: Anti-graft efforts to intensify in high-risk areas",
-        "url": "https://www.malaymail.com/news/malaysia/2026/12/23/macc-chief-anti-graft-efforts-to-intensify-in-high-risk-areas/248226",
-        "source": "Malay Mail (大马生活)",
-        "country": "马来西亚",
-        "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 15:13:00 +0800",
+        "pub_raw": "Thu, 24 Dec 2026 03:01:00 GMT",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
@@ -9813,32 +9907,12 @@ window.DASHBOARD_DATA = {
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "VOGUE SCOOP | ย้อนสไตล์ Clint Eastwood ไอคอนฮอลลีวู้ดที่สร้างแรงบันดาลใจด้านแฟชั่นสุดอมตะ - Vogue Thailand",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wdlFpajEydnVWZDBEMEJRaXpqOUJ2TUhQREh5LTJVZjdITE9XYTIzdWpGYUkwVWJLNzZaT1U2Q3c1MGNHRFRDUG4yRkRHMnZfdVVMR0h3b1dhZi1Ya09HR0tDcjlHcnBlSkctdA?oc=5",
+        "title": "\"อุษา เสมคำ\" นักแสดงไทยใน Dear You จดหมายรักถึงอาม่า - TrueVisions",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA1T3Z2SkxsZmt2WU5OUTQ3V0wyRGlEVVhVZG80VmJYVDYtWkRURVFOZTlWTjJ2X1YwZ0hWd3BDdkRfREVES0lEMmdCaVpaTExBam5GYjYyQQ?oc=5",
         "source": "Google News 泰国娱乐",
         "country": "泰国",
         "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 10:40:50 GMT",
-        "category": "实时情报",
-        "tshirt_relevance": "高（东南亚本土实时热点）"
-      },
-      {
-        "title": "\"จินเจียหยู\" ปิดฉากคู่จิ้น \"เบส คำสิงห์\" เผยกังวลใจหลังรู้ Work Permit ทำงานไม่ได้ ยันแชตหลุดเป็นของจริง - ช่อง3",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE00Yl9OVXZ5bVoxNmJ3Um5lNmhtdkhCUVllQVhZdFliZ2pSUzRMNDVtSmJqVjc2aHYtVWFKeWJJNjM2ZE4wazd2c1g2U3VSZDdwSFZiTHVqMlFFZTdwSDRtQTk1OG8?oc=5",
-        "source": "Google News 泰国娱乐",
-        "country": "泰国",
-        "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 10:21:34 GMT",
-        "category": "实时情报",
-        "tshirt_relevance": "高（东南亚本土实时热点）"
-      },
-      {
-        "title": "เหตุผลห้ามพลาด \"Dear You\" (จดหมายรักถึงอาม่า) หนังจีนอบอุ่นที่พาความคิดถึงกลับบ้าน - TrueVisions",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1LTUlLa1JocnpuUTdrQWxuV2tKMUVmVEtxVTVBY2Y1ZC1fMFFERVBGbXhlWnhrVGlWTFpTamJVS29ZLWRtbk5EMlV6a1IzZmE4OVhWQ1NCVQ?oc=5",
-        "source": "Google News 泰国娱乐",
-        "country": "泰国",
-        "published": "2026-12-24",
-        "pub_raw": "Tue, 22 Dec 2026 13:43:00 GMT",
+        "pub_raw": "Wed, 23 Dec 2026 13:45:00 GMT",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
@@ -9853,72 +9927,62 @@ window.DASHBOARD_DATA = {
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "\"บิ๊ก D Gerrard\" แจงดรามา T(K)-POP ชี้เพลงไทยต้องมีจุดยืน ไม่ใช่แค่ตามกระแส - pptvhd36",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPazRKMkl1OHRHNVdOZUxWV3JhWlZSSDZZZkl3aFEtb1d1S3J4V3VtWG81aTBSbUpsNkdkV3BmRFk2aHRoX2U1Y0xGcGR2ckpQYXJxNzRZTVRFZ0x3SVk1ZGUycWtFX3FFVzhkSUR6ZEZVOFlqZ20zRlgtOXVtNDE5Q3d5YWdNUTNoNXpJRzhhcWlmRU40VFZfWGhNUGdsbnpBdlo2Z0lxTXlOM3VVSTN1ME9TZ3UtLVJSM1ZQU2x4Wi0xVFI2RVpldC0xWGVETFVZUVE?oc=5",
+        "title": "บทเรียนอายุยืนแบบ Clint Eastwood ยกเวทมาตั้งแต่อายุ 19 - bangkokbiznews",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WM00xT0lKaEFqbVhnUUZwNmRScUJMcTRua3NrNFdQcW9ONzdKdVBST2VTM0FBZE05QjdQdUsycGtyVFRwUUJQb2VKMExFbG52d1F1ZUJWb2syeW84?oc=5",
         "source": "Google News 泰国娱乐",
         "country": "泰国",
         "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 13:50:00 GMT",
+        "pub_raw": "Thu, 24 Dec 2026 06:00:00 GMT",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "Descendants of the Sun ชีวิตเพื่อชาติ รักนี้เพื่อเธอ - TrueVisions",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB3aGFqVHc4ZGdEQTM2VGo0ZTAwaGRod1d0TWJNN1A1VFcxdXdIRDBIc1VlNG5TY3hXOWFFbElXRTY2Nzh2aEFIbm1HTnVvR1pXbXZ1MjR3MA?oc=5",
+        "title": "เตรียมความพร้อมก่อนดู Jumanji: Open World เมื่อเกมบุกโลกจริง - TrueID InTrend",
+        "url": "https://news.google.com/rss/articles/CBMi1gRBVV95cUxPTjdiM2NDQnp4NU5HZm1wWDd2RklBSXJUWjNRZGdMUF9KOGF6MXJSSC1neGdrUlhsNVlHXy1lMldZbERmNnZDMEhEYklYbjZXRWJoX1BlMGloRHhIWVdFMlp1LVkwTUcwNVdXQ3FoVFlDTW5GQWdRWVZQcFRib3dKcjRXNkNSZl9EaWNtbUFWeUhaN3FJdlVwMnFSSUJub0h4eWZMYV96am1lcUlrVGw4bzlZakhxQ2xpdFlYVHI3TVdPakhKNzZJUTFwa0tYSzJxbmZ4MkNMNngtRXBxNU5PTk9QYm9NeFVjYU9XTHFJRU54b3RKTXlERFplTXJSVEsyT2Qtdmp3WWt3UHJrRjdJNU1FSWhjaUNvMVJ2d183Ry11bmdsaGwtVkFXN1pGSzJUdkJJTkM2MVl4ek80NjlFVHB0ZWpJRUdKbnZKUWdIRC1mOW9EMlJNZnJZMTlOSkVVa0UxWURPUl9ZTGFGNHVDSVFNMFhFTXl0SHBJMUlSOTd3dTNHLU5POGhfOHhsRm9yN3cxNWU1RDZabF9qdTdkbG9FN0J6NExJcC1jc1R1TXhGX3J6MDM1YVpyZ2xmdHItTnpQbzNiQ1ByOVd2QjNOZ3MzZEtaeHU5Wnh3UENWR0trd1B4YmdOUHBFdUJZVFFtVFZVdktkU21jT3NPZWsxOVFJdENTa1YybzMwNndNN0E1ZG1JVTNSb1JoLTBHU2xockdVOWNIVXZ2T053enhjbTNkYkNEODdrVlQwYV9XY3d1LU9sVEF6YVlESmxseFE1ZkszOFhR?oc=5",
         "source": "Google News 泰国娱乐",
         "country": "泰国",
         "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 15:22:12 GMT",
+        "pub_raw": "Thu, 24 Dec 2026 05:14:02 GMT",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "บรรทัดทองแตก! ‘getsunova’ โชว์เปิด Pop-up Show สุดเซอร์ไพรส์อีกครั้ง - แนวหน้า",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmTWlZcUg2RU9FUDhaaU5KNk9aNlZGcGdkWGpwY0c2SUljWlVxeGRHdjlNZXdUNnE3czdEZVRTSFd1Mi1DUnBySk1WU0RTS0RIV3RLOURfY1Q5b0F6aTBzNW5wRGhuQlluanVN?oc=5",
+        "title": "'บิ๊ก D Gerrard' ร่ายยาวชี้แจง หลังทำวงการ T-POP เดือด - thaipost.net",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83dExlMmVOeFIxSVlpRmY3NXpsay1XV0Q3MjlkeHpBelFCVjFCMTVrbzhGNGszeVdyRjlKY250cGRVc25jMkZnT1A5X1M0RzZSdHByVWpOa3BZV3dDMGxZX1J3?oc=5",
         "source": "Google News 泰国娱乐",
         "country": "泰国",
         "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 15:08:51 GMT",
+        "pub_raw": "Thu, 24 Dec 2026 06:07:19 GMT",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "เปิดจักรวาล ‘รามายณะ’ ผ่าน Lecture Bar จาก สำนักพิมพ์มติชน - ประชาชาติธุรกิจ",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zMHlTdFNnbVlhS3J2cGNBaTE1Z0pOckpMUWRDdFFnbDJIVTEzQ0dILXNockloZXZ2eXRiY3RoeWQ2aFVDMnFpRjh2cGNHOXNkV3pjVHgwSEpsNDJpWXZOaTVR?oc=5",
+        "title": "“หนิง ปณิตา” ส่งกำลังใจให้ “พีเค ปิยะวัฒน์” ย้ำคนเก่งยังไงก็ต้องรอด - อมรินทร์ทีวี ช่อง 34",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OZklxWC1pRHc1OFIxaG1ZNTRLM3A4ajczZGRvY2lnMVpyTUJudmlXaDVwSThVVWFzaVEtd2hCR3VvSUlVWFFXWG5yRkZBZGttV3dERTFXTDlldw?oc=5",
         "source": "Google News 泰国娱乐",
         "country": "泰国",
         "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 03:30:00 GMT",
+        "pub_raw": "Thu, 24 Dec 2026 05:25:00 GMT",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "ฉลองเดือนแห่งคิงจูเลียน กับ Julianuary ตลอดเดือนมกราคมนี้ ที่ DreamWorks - TrueVisions",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBlVWgtcFE0VnpxSXg0ZkhLdXlITHVtcEdjSXpLd0xSLUtadDQzTmRHRnoyYmx4bjM5QVNVeU90a0tEU1ptMWUyd3poZnBaQQ?oc=5",
+        "title": "น้ำหนึ่ง มิลิญ เตรียมเม้ามอยกับ SLAMDUCK ในรายการ ON POP | CH7ON ช่อง 7HD - ch7.com",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9sZmN1SnBsSVIxVWJILU5kNDhOM1VrYk82eVROaXp4eDlvNHJiVjJOcWdoVXZQTkxXV19IUVA4cFZ4V3BGdmFWNXlRcw?oc=5",
         "source": "Google News 泰国娱乐",
         "country": "泰国",
         "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 13:55:23 GMT",
+        "pub_raw": "Thu, 24 Dec 2026 01:25:44 GMT",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "‘Avengers: Doomsday’ ทุบสถิติ! กวาดรายได้ทะลุ 1 พันล้านดอลลาร์สหรัฐในเวลาเพียง 6 วัน - Hypebeast",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNnYtVVFqMW5PSVpJTDlCemVhTUtwUkNOYl9NNkpoRDBpZkl2Y2g2b01RZmNxTVptdWN5MTcwdW9hOUphNUdBMW90NGpaNWNYNThGYjFWVVFUak9CcEFCbk5vMF9EZWhVdk4zbVpCeGZCek9FYkZoTUtGdmlFRFpPcnR4ZlZQTkl0Z3VLRjcyVXJ0bWZjMktrMWhJRlozZlR1V2E5cHFnUmFXbFRQdlkwbUhianBmek1uaS11SmxqRWlnQQ?oc=5",
+        "title": "เริ่ดมากแม่! แก้ว อภิรดี เปิดภาพล่าสุดหลังทำหน้าใหม่ วัย 61 ปี สวยหน้าเด็กจนแฟนๆ ตะลึง - Thairath.co.th",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtSkhmR09Sb3JPRFhsd2Q3NTktXzN0OGNfVHlGUWs0RXRBdUVKUDVNVXltMm5TTmNrNWVTbF9kRkl3THRYY3BnX19NZ2NMLXRxRUZZR1FTb1N4b3pHUVE?oc=5",
         "source": "Google News 泰国娱乐",
         "country": "泰国",
         "published": "2026-12-24",
-        "pub_raw": "Wed, 23 Dec 2026 08:43:15 GMT",
-        "category": "实时情报",
-        "tshirt_relevance": "高（东南亚本土实时热点）"
-      },
-      {
-        "title": "BTS fans report influenza A, Covid-19 infections after Kuala Lumpur concerts - The Vibes",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV3NYMktIRUlHTkp0aFRaWnlNMXJBTG1oVklvMWFGYXpCbUNYN2V3VjdRV08tdUJmbExacVdUS1NNTWI2aW1GeFhFUzl6UndKVWk4a09CbUdRNGxBUEN6cmVoY0FlR1VNRnhUVnFBSXJwMzBsbXRQbmJKdEZJcWpEeUI3QlhkQmdLN1EzYXdrVlFvVnBxaUkwODE4UXlPOGx6X3lNTVo0ZjExeUFvd2VXMzlvVWJLUUpzaTduZWZwcHVxUQ?oc=5",
-        "source": "泰马 KPOP/动漫巡演",
-        "country": "泰国/马来",
-        "published": "2026-12-24",
-        "pub_raw": "Fri, 18 Dec 2026 05:36:00 GMT",
+        "pub_raw": "Thu, 24 Dec 2026 06:02:53 GMT",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
@@ -9943,22 +10007,22 @@ window.DASHBOARD_DATA = {
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
+        "title": "BTS fans report influenza A, Covid-19 infections after Kuala Lumpur concerts - The Vibes",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV3NYMktIRUlHTkp0aFRaWnlNMXJBTG1oVklvMWFGYXpCbUNYN2V3VjdRV08tdUJmbExacVdUS1NNTWI2aW1GeFhFUzl6UndKVWk4a09CbUdRNGxBUEN6cmVoY0FlR1VNRnhUVnFBSXJwMzBsbXRQbmJKdEZJcWpEeUI3QlhkQmdLN1EzYXdrVlFvVnBxaUkwODE4UXlPOGx6X3lNTVo0ZjExeUFvd2VXMzlvVWJLUUpzaTduZWZwcHVxUQ?oc=5",
+        "source": "泰马 KPOP/动漫巡演",
+        "country": "泰国/马来",
+        "published": "2026-12-24",
+        "pub_raw": "Fri, 18 Dec 2026 05:36:00 GMT",
+        "category": "实时情报",
+        "tshirt_relevance": "高（东南亚本土实时热点）"
+      },
+      {
         "title": "Through the Lens: BTS-mania sweeps Bangkok and Kuala Lumpur - Nikkei Asia",
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTXBxWmhyc1M0SmFZbElUbGlJV0c1c3lEdjhXdHdjSnlGZjJLUGtocFUwa0UtcXk3LVZWcmNHOUJCcko1MkV0cG1GU3h6d1NMckdBSmlrWkZMbkRiQTF1R0pEek9WalBLM0l0bjltTG1PbVY5enpINVY2ZWIxLXRVUHhzRE5yZ0dLNDd5RmtXZFNkMW8?oc=5",
         "source": "泰马 KPOP/动漫巡演",
         "country": "泰国/马来",
         "published": "2026-12-24",
         "pub_raw": "Sun, 20 Dec 2026 00:52:40 GMT",
-        "category": "实时情报",
-        "tshirt_relevance": "高（东南亚本土实时热点）"
-      },
-      {
-        "title": "Traffic police prepare for busy weekend as major events converge in KL - The Malaysian Reserve",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWHh3U1YwMjVhay1QNXhpZE1wNzdIRlV0elRzUmJzSjZDMXJyNmN6a2plR0JsX2VBVGR3bUZ2OUpSdTFKbnptUUd5WTl5Vjk4SHRSV243U0VoLW40aXh2OW05NDVJSGIwZkhGeDRLUG5aNXVKWXUweXZ6ZFlLMWhMbTgzSnUzdzhEMU1QMzNnWW1ZdF9qU1ZJUzI4WUNEYllnaFVYMWw1dUF4Yk9CdWlZM3FHQTc?oc=5",
-        "source": "泰马 KPOP/动漫巡演",
-        "country": "泰国/马来",
-        "published": "2026-12-24",
-        "pub_raw": "Thu, 10 Dec 2026 08:00:00 GMT",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
@@ -9983,6 +10047,16 @@ window.DASHBOARD_DATA = {
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
+        "title": "Traffic police prepare for busy weekend as major events converge in KL - The Malaysian Reserve",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWHh3U1YwMjVhay1QNXhpZE1wNzdIRlV0elRzUmJzSjZDMXJyNmN6a2plR0JsX2VBVGR3bUZ2OUpSdTFKbnptUUd5WTl5Vjk4SHRSV243U0VoLW40aXh2OW05NDVJSGIwZkhGeDRLUG5aNXVKWXUweXZ6ZFlLMWhMbTgzSnUzdzhEMU1QMzNnWW1ZdF9qU1ZJUzI4WUNEYllnaFVYMWw1dUF4Yk9CdWlZM3FHQTc?oc=5",
+        "source": "泰马 KPOP/动漫巡演",
+        "country": "泰国/马来",
+        "published": "2026-12-24",
+        "pub_raw": "Thu, 10 Dec 2026 08:00:00 GMT",
+        "category": "实时情报",
+        "tshirt_relevance": "高（东南亚本土实时热点）"
+      },
+      {
         "title": "Search concert in Kelantan? State govt cries foul over viral poster with ‘ticket’ QR code that leads to holiday deals - Yahoo",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVFo4SkNvTmEtRmQtYlllS0h6YlZrQ1Q5THBWQTQ1UTlMUWJ1eW40STdzcngzZVVyTmpjZGotMHc5ZUY0endiRFhBSmE1NTdrTklkVWFjb2xnU2VmRVVNWE1hS1A4alNXR3hKSWZiZHhoN1VWVDFSbVg4dXhHSVBBcW5yc05kWWpP?oc=5",
         "source": "泰马 KPOP/动漫巡演",
@@ -10003,16 +10077,6 @@ window.DASHBOARD_DATA = {
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "14 Feb: 马思唯 MASIWEI THE LOTTERY TOUR Live in Kuala Lumpur - Star Planet",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ydDdTYjE2dm9GdnVkbzllYWstNEhtcVZSUEE0X0xmdTJIcXR2VnhfdFZUWFV1SmsxbWdBOGxuQ1hIVk1KQk1FVzdRazdGV0dNellSMXJ2RTE?oc=5",
-        "source": "泰马 KPOP/动漫巡演",
-        "country": "泰国/马来",
-        "published": "2026-12-24",
-        "pub_raw": "Thu, 10 Dec 2026 04:05:19 GMT",
-        "category": "实时情报",
-        "tshirt_relevance": "高（东南亚本土实时热点）"
-      },
-      {
         "title": "Traffic cops gear up for busy weekend - The Star",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbDhEN0FWeWc1ZXNfbHVvUmNOSnZuN3dUZy1wZGZveTVIYWtWUHh0THllV2xNSzRJVVNKWVpYbThMbXdyTjN2WXdFWjlvQ2pLdm1pMWx3Y1U4Y0l0OFVHWV9ZYTRyY3BJNlkwZi00NVlKaWZrU3N2Z3VWLXlhYXRYUlhJU2N6ejNpTnlsYmtoX3Y?oc=5",
         "source": "泰马 KPOP/动漫巡演",
@@ -10023,12 +10087,12 @@ window.DASHBOARD_DATA = {
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "BTS in Kuala Lumpur: Fans' Travel Guide to Reach Bukit Jalil Stadium - Tempo.co English",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbDN3TnpwTWd4anVOQ3hfR05rcnowVG1ZYXN2NWJfWEVOcldvdHNsWVpPd2RxbXMyQ2xGekEzRWdYcU1xOExSRUFJU3NIRk9tMGZWVi1WR2M5YW5jUF9MYTlnbG9TWllfQm0talMzdktKb2NSSmJLY0p0VXpJV2V4TW1JTUVKT2JTN0VfbzJVVkhqYzBNemZ1enlKaF94NGVK?oc=5",
+        "title": "14 Feb: 马思唯 MASIWEI THE LOTTERY TOUR Live in Kuala Lumpur - Star Planet",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ydDdTYjE2dm9GdnVkbzllYWstNEhtcVZSUEE0X0xmdTJIcXR2VnhfdFZUWFV1SmsxbWdBOGxuQ1hIVk1KQk1FVzdRazdGV0dNellSMXJ2RTE?oc=5",
         "source": "泰马 KPOP/动漫巡演",
         "country": "泰国/马来",
         "published": "2026-12-24",
-        "pub_raw": "Thu, 10 Dec 2026 08:00:00 GMT",
+        "pub_raw": "Thu, 10 Dec 2026 04:05:19 GMT",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
@@ -10039,6 +10103,16 @@ window.DASHBOARD_DATA = {
         "country": "泰国/马来",
         "published": "2026-12-24",
         "pub_raw": "Fri, 27 Nov 2026 04:08:50 GMT",
+        "category": "实时情报",
+        "tshirt_relevance": "高（东南亚本土实时热点）"
+      },
+      {
+        "title": "BTS in Kuala Lumpur: Fans' Travel Guide to Reach Bukit Jalil Stadium - Tempo.co English",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbDN3TnpwTWd4anVOQ3hfR05rcnowVG1ZYXN2NWJfWEVOcldvdHNsWVpPd2RxbXMyQ2xGekEzRWdYcU1xOExSRUFJU3NIRk9tMGZWVi1WR2M5YW5jUF9MYTlnbG9TWllfQm0talMzdktKb2NSSmJLY0p0VXpJV2V4TW1JTUVKT2JTN0VfbzJVVkhqYzBNemZ1enlKaF94NGVK?oc=5",
+        "source": "泰马 KPOP/动漫巡演",
+        "country": "泰国/马来",
+        "published": "2026-12-24",
+        "pub_raw": "Thu, 10 Dec 2026 08:00:00 GMT",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
@@ -10063,162 +10137,172 @@ window.DASHBOARD_DATA = {
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "Thai-German brothers seek help after conflict with mother",
-        "url": "https://thethaiger.com/news/national/thai-german-brothers-seek-help-after-conflict-with-mother",
+        "title": "5 things foreigners miss about Thailand, from QR codes to 7-Eleven",
+        "url": "https://thethaiger.com/hot-news/tourism/what-foreigners-miss-about-thailand-qr-codes-7-eleven",
         "source": "The Thaiger (泰国本土)",
         "country": "泰国",
-        "published": "2026-12-23",
-        "pub_raw": "Wed, 23 Dec 2026 07:38:14 +0000",
+        "published": "2026-12-24",
+        "pub_raw": "Wed, 23 Dec 2026 13:07:15 +0000",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "World’s most beautiful airport is in Phnom Penh, but passengers are missing",
-        "url": "https://thethaiger.com/hot-news/economy/techo-international-airport-worlds-most-beautiful-a-third-full",
+        "title": "Avengers: Doomsday’s opening song has an old Thai version few expats know",
+        "url": "https://thethaiger.com/thai-life/entertainment/avengers-doomsday-song-the-end-of-the-world-thai-version-sin-rak-sin-lok",
         "source": "The Thaiger (泰国本土)",
         "country": "泰国",
-        "published": "2026-12-23",
-        "pub_raw": "Wed, 23 Dec 2026 07:28:17 +0000",
+        "published": "2026-12-24",
+        "pub_raw": "Wed, 23 Dec 2026 11:59:16 +0000",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "21 year old Thai man missing in Stockholm, Sweden",
-        "url": "https://thethaiger.com/news/national/thai-family-seeks-help-to-find-missing-man-in-sweden",
+        "title": "A $4 toll left two tourists walking the last stretch to Siem Reap airport",
+        "url": "https://thethaiger.com/news/world/siem-reap-airport-taxi-tourists-walk-road-toll",
         "source": "The Thaiger (泰国本土)",
         "country": "泰国",
-        "published": "2026-12-23",
-        "pub_raw": "Wed, 23 Dec 2026 06:48:57 +0000",
+        "published": "2026-12-24",
+        "pub_raw": "Wed, 23 Dec 2026 11:15:44 +0000",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "Thai doctor has state cover and still pays for her own cancer treatment",
-        "url": "https://thethaiger.com/news/national/thai-doctor-state-cover-pays-for-own-cancer-treatment",
+        "title": "Where to celebrate Christmas in Koh Samui 2026",
+        "url": "https://thethaiger.com/guides/best-of/things-to-do/where-to-celebrate-christmas-in-koh-samui-2024",
         "source": "The Thaiger (泰国本土)",
         "country": "泰国",
-        "published": "2026-12-23",
-        "pub_raw": "2026-12-23",
+        "published": "2026-12-24",
+        "pub_raw": "Wed, 23 Dec 2026 10:43:44 +0000",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "Emperor Emeritus Akihito turns 93 as Japan’s longest-lived monarch",
-        "url": "https://thethaiger.com/news/world/emperor-emeritus-akihito-turns-93-longest-lived-japan",
+        "title": "Chinese man arrested in Pattaya for job scam, swindling 32,000 yuan from Chinese woman",
+        "url": "https://thethaiger.com/news/pattaya/chinese-man-arrested-in-pattaya-over-job-scam",
         "source": "The Thaiger (泰国本土)",
         "country": "泰国",
-        "published": "2026-12-23",
-        "pub_raw": "Wed, 23 Dec 2026 05:43:58 +0000",
+        "published": "2026-12-24",
+        "pub_raw": "Wed, 23 Dec 2026 10:41:54 +0000",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "Bangkok Planetarium to reopen next year after major 8K upgrade",
-        "url": "https://thethaiger.com/news/bangkok/bangkok-planetarium-to-reopen-next-year-after-major-8k-upgrade",
+        "title": "5 things to do in Phuket this weekend (December 25 to 27)",
+        "url": "https://thethaiger.com/guides/best-of/things-to-do/things-to-do-phuket-december-25-to-27",
         "source": "The Thaiger (泰国本土)",
         "country": "泰国",
-        "published": "2026-12-23",
-        "pub_raw": "Wed, 23 Dec 2026 04:58:50 +0000",
+        "published": "2026-12-24",
+        "pub_raw": "Wed, 23 Dec 2026 10:35:00 +0000",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "Chinese superstar death at 26 fuels 72-hour shoot rumours, family stays silent",
-        "url": "https://thethaiger.com/thai-life/entertainment/chinese-superstar-death-at-26-fuels-72-hour-shoot-rumours-family-stays-silent",
+        "title": "‘Mafia myna’ birds become viral for targeting people on Rangsit footbridge",
+        "url": "https://thethaiger.com/news/central-thailand/mafia-myna-birds-become-viral-for-targeting-people-on-rangsit-footbridge",
         "source": "The Thaiger (泰国本土)",
         "country": "泰国",
-        "published": "2026-12-23",
-        "pub_raw": "Wed, 23 Dec 2026 04:38:21 +0000",
+        "published": "2026-12-24",
+        "pub_raw": "Wed, 23 Dec 2026 10:08:57 +0000",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "7 Chinese and Indonesian nationals held in Pattaya gambling website raid",
-        "url": "https://thethaiger.com/news/pattaya/pattaya-online-gambling-raid-7-chinese-indonesian-held",
+        "title": "Bank of Thailand holds rate at 1%, raises 2027 growth forecast to 2.4%",
+        "url": "https://thethaiger.com/hot-news/economy/bank-of-thailand-holds-rate-1-percent-raises-2027-growth-forecast",
         "source": "The Thaiger (泰国本土)",
         "country": "泰国",
-        "published": "2026-12-23",
-        "pub_raw": "Wed, 23 Dec 2026 04:36:42 +0000",
+        "published": "2026-12-24",
+        "pub_raw": "Wed, 23 Dec 2026 09:54:48 +0000",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "Bangkok bonus gives sweepers a full month’s pay, senior staff get 5%",
-        "url": "https://thethaiger.com/news/bangkok/bangkok-bonus-gives-sweepers-a-full-months-pay-senior-staff-get-5",
+        "title": "5 things to do in Bangkok this weekend (December 25 to 27)",
+        "url": "https://thethaiger.com/guides/best-of/things-to-do/things-to-do-bangkok-december-25-to-27",
         "source": "The Thaiger (泰国本土)",
         "country": "泰国",
-        "published": "2026-12-23",
-        "pub_raw": "Wed, 23 Dec 2026 04:25:03 +0000",
+        "published": "2026-12-24",
+        "pub_raw": "Wed, 23 Dec 2026 09:53:10 +0000",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "Government spokesperson questions Abhisit’s Newcastle shirt in MotoGP gambling row",
-        "url": "https://thethaiger.com/hot-news/politics/apisits-newcastle-shirt-questioned-for-promoting-gambling",
+        "title": "Scottish fitness trainer in coma after accident in Phuket",
+        "url": "https://thethaiger.com/news/phuket/scottish-fitness-trainer-in-coma-after-accident-in-phuket",
         "source": "The Thaiger (泰国本土)",
         "country": "泰国",
-        "published": "2026-12-23",
-        "pub_raw": "Wed, 23 Dec 2026 03:58:30 +0000",
+        "published": "2026-12-24",
+        "pub_raw": "Wed, 23 Dec 2026 09:34:38 +0000",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "Brave 13yo M’sian Girl Donates Bone Marrow to 9yo Sister Battling Cancer, Hoping They Can “Continue Living Together”",
-        "url": "https://worldofbuzz.com/brave-13yo-msian-girl-donates-bone-marrow-to-9yo-sister-battling-cancer-hoping-they-can-continue-living-together/",
+        "title": "Shah Alam High Court Orders Two Women to Pay M’sian Teacher RM400K Over Affairs With Her Husband",
+        "url": "https://worldofbuzz.com/shah-alam-high-court-orders-two-women-to-pay-msian-teacher-rm400k-over-affairs-with-her-husband/",
         "source": "World of Buzz (大马病毒热梗)",
         "country": "马来西亚",
-        "published": "2026-12-23",
-        "pub_raw": "Tue, 22 Dec 2026 06:50:54 +0000",
+        "published": "2026-12-24",
+        "pub_raw": "Wed, 23 Dec 2026 08:08:34 +0000",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "Fake Eminem Concert Poster for Kota Bharu Show Circulates, Kelantan EXCO Warns of Potential Scams",
-        "url": "https://worldofbuzz.com/fake-eminem-concert-poster-for-kota-bharu-show-circulates-kelantan-exco-warns-of-potential-scams/",
+        "title": "Washout or Warning? Bitcoin’s Worst November Since 2018 Leaves Malaysian Crypto Traders Divided",
+        "url": "https://worldofbuzz.com/washout-or-warning-bitcoins-worst-november-since-2018-leaves-malaysian-crypto-traders-divided/",
         "source": "World of Buzz (大马病毒热梗)",
         "country": "马来西亚",
-        "published": "2026-12-23",
-        "pub_raw": "Tue, 22 Dec 2026 06:03:51 +0000",
+        "published": "2026-12-24",
+        "pub_raw": "Wed, 23 Dec 2026 07:43:43 +0000",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "“You think I’m doing charity?” – M’sian E-hailing Driver Schools Alleged Foreigners After QR Soundbox Exposes RM2.30 Payment for RM20.30 Fare",
-        "url": "https://worldofbuzz.com/you-think-im-doing-charity-msian-e-hailing-driver-schools-alleged-foreigners-after-qr-soundbox-exposes-rm2-30-payment-for-rm20-30-fare/",
+        "title": "S’porean Woman Jailed for 2 Years After Using Twin Sister’s Passport Without Her Knowledge to Travel Between S’pore & M’sia 12 Times",
+        "url": "https://worldofbuzz.com/sporean-woman-jailed-for-2-years-after-using-twin-sisters-passport-without-her-knowledge-to-travel-between-spore-msia-12-times/",
         "source": "World of Buzz (大马病毒热梗)",
         "country": "马来西亚",
-        "published": "2026-12-23",
-        "pub_raw": "Tue, 22 Dec 2026 05:07:23 +0000",
+        "published": "2026-12-24",
+        "pub_raw": "Wed, 23 Dec 2026 07:10:48 +0000",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "“Kedai tutup baru order, bodo” – M’sian Shocked After Fast Food Staff Writes Insult on Burger Wrapper Over Alleged Late Order, Manager Responds",
-        "url": "https://worldofbuzz.com/kedai-tutup-baru-order-bodo-msian-shocked-after-fast-food-staff-writes-insult-on-burger-wrapper-over-alleged-late-order-manager-responds/",
+        "title": "Male Patient Dies After Reportedly Falling From Penang Hospital Ward Building, Police Probe Underway",
+        "url": "https://worldofbuzz.com/male-patient-dies-after-reportedly-falling-from-penang-hospital-ward-building-police-probe-underway/",
         "source": "World of Buzz (大马病毒热梗)",
         "country": "马来西亚",
-        "published": "2026-12-23",
-        "pub_raw": "Tue, 22 Dec 2026 03:23:55 +0000",
+        "published": "2026-12-24",
+        "pub_raw": "Wed, 23 Dec 2026 06:20:44 +0000",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "“A decision born from sincerity” – 4 Penang Siblings Donate Late Mother’s Corneas After She Raised Them Alone for 40 Years",
-        "url": "https://worldofbuzz.com/a-decision-born-from-sincerity-4-penang-siblings-donate-late-mothers-corneas-after-she-raised-them-alone-for-40-years/",
+        "title": "Armin van Buuren to Headline A State of Trance Festival as It Returns to Malaysia in 2027",
+        "url": "https://worldofbuzz.com/armin-van-buuren-to-headline-a-state-of-trance-festival-as-it-returns-to-malaysia-in-2027/",
         "source": "World of Buzz (大马病毒热梗)",
         "country": "马来西亚",
-        "published": "2026-12-23",
-        "pub_raw": "Tue, 22 Dec 2026 03:15:23 +0000",
+        "published": "2026-12-24",
+        "pub_raw": "Wed, 23 Dec 2026 03:13:31 +0000",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       },
       {
-        "title": "กรุงศรี ออโต้ เผย 3 เทรนด์การเงินคนมีรถปี 2570 ชี้รถไม่ใช่แค่ยานพาหนะ แต่เป็น “เพื่อนร่วมทาง” ที่ช่วยให้ชีวิตไปต่อได้ - Share2Trade",
-        "url": "https://news.google.com/rss/articles/CBMinwpBVV95cUxONnBQbzVMZXFCQmV0bG1rd0tiWXNza2k5UVQyOGFrUWptU244bjBuRW9tOUdDOWhCSlhfQ1p6eEEwZkdUZnNPbnNlM0lyNGFwSHpvZzdkdU96ZVJaakx3dmVXMktGRk5FS3NBcmg1SXdNcDRaZ0FHV1lBQ0k0UFNaeVd5bFBjMmNyNkpXQklsNlBYRU1pd2Y3bkpyUm5XRld1YmtJSV9LQkJ2OXNTa21VUkd4RVAzWWY3M0lZa0x1cmF5R3prdU1BeGpaNjV1OElaMzE2YmVpSEJHVGNNZVJ5dmZWOTdTcFFXbW94SjFpMjJBTHNTQzFRSUJpVkoyQzAtM1hYR0RJNEhSNWNLUk5oZm9SSlVCdTFURFhiN2d6clp0dEYzbzVrTlJodTEtbmVLeDQxOGZFd1dCX2tlS1dWV1VOSnYxZXYxRTBJN01OaDRhMzNOMTczR2pBVGluaEtvTkdNNVYtVkQtcE4zUG1EYzhEdlc1RnVGZnJZWWE4SGdKNDZIOEZycFA2WEotQXZDMVVDd3k3Q0NuY0NLc25UcDRKU0JLbFVEM1NkNks0TFZFQUZQR3JCVWVGT1Q1N2tUUmdhb1hPbDN5cUlCMUN3dUFOVTFrVnhOOHFKaHc0Mkc4Zkl4aWdSWXZXV2FjaUJtWjEzNVVueFl0UlF0NXVpZUsxeEo3SnFXVkxJbVROY0U4NWZVVVVhbFBIUUdoS0FITHB1dXh2N1FyeExSREFab29rV1E3NkRzUDJ4YnVVd0JvWkNRb1dHdnlLQTVOVlRqX1FKRW9kUnFrekIzNlI2X1hHTm5zR2p1eFRXZWU3bnJCT0RHQmNfOVBUeEZNQkhXVkZsbno5UXFzX2FnM1dTc2Z4U3ZRSlZVVzVNMXlzRkp3dkJVQmQxb0l6MGJXQUVGNTctUWs3MlpaZDNXeE1zRENxSVBhSDF6cUptS0xadFJFeDlVeUNXRGFsWmc4UW1kamxwUjBSZDBCeFF5azl5Wm5wZVg1dVppZmxHekk4WDQ0SVl5MllxSzExenFSYmhsVUJJM1JSdFRkdVZjdjZwYlR4RTF6X2tGSXVfeVc2NmVSY0djYUwxaHAzbEdVUEVIeC1kY2JxS0ZtNGRwWHJqSzA2dmp6bjdhTGdXYi1rNnhDVXVaeVA4Z2dvZlBud01QUTBuaFMtQnRZbHU3SG5qNXZSVFBEaVBaVUQ1X1lCUjE2NmQ4QTFNNTVtaHVVSG5UX3RaMW9Qdy1ENnFsbE1tdlFlbVFEMUl4N1JubVpCSnlfU0FkTjdkZ3lOTmhnMXVQcDV5NHNQcmRnbjJjWmJDaEhISkk2OWdTNzVoS05FaUVFdDV3Z1dzLWNEVVcyWE8yTFEzWk9MandqUkVzTzNzRUotMkVfZDl1cFpsZkhrVmYwU0prQjBfNS1BNGNWNGxwWmdOVG5HVVJ3ejJYVURfbU93cUdnbEdlMVpBc3hMeDhFS3JBci1oUVBpZ0JldFAyRDVjR1k1a2t5cktfaEhZZGNCcUUtcXhUMmdiZUdteDRHT0l1WFFxNndqZTdRN0NnM2VKTlJBcmp6Yjg5eVpTVmE1Y214NWtmX0V0WVdLQVZRbVhyV0tlTGI1aldnNk5XMGpLTVZYMW9uMjBoaDlIQXBLVDNVM0Fad2tUMkYwSUFfWDRENkZnVEpwOW1yTlJWS3prTWhHclpnMTVPNTdCc3lZT2JOdWFsZmk4WFhOeEI1UmZYM0lLYXVfZ3lZVlU?oc=5",
-        "source": "Google News 泰语时尚/T恤",
-        "country": "泰国",
-        "published": "2026-12-23",
-        "pub_raw": "Wed, 23 Dec 2026 04:27:44 GMT",
+        "title": "Man Found Naked Beside Rubbish Bin After Alleged Abandonment Passes Away 3 Days After M’sian Activist Sent Him To Hospital",
+        "url": "https://worldofbuzz.com/man-found-naked-beside-rubbish-bin-after-alleged-abandonment-passes-away-3-days-after-msian-activist-sent-him-to-hospital/",
+        "source": "World of Buzz (大马病毒热梗)",
+        "country": "马来西亚",
+        "published": "2026-12-24",
+        "pub_raw": "Wed, 23 Dec 2026 02:04:37 +0000",
+        "category": "实时情报",
+        "tshirt_relevance": "高（东南亚本土实时热点）"
+      },
+      {
+        "title": "M’sians Who Lose Their MyKad Can Now Have It Automatically Deactivated After Filing Police Report",
+        "url": "https://worldofbuzz.com/msians-who-lose-their-mykad-can-now-have-it-automatically-deactivated-after-filing-police-report/",
+        "source": "World of Buzz (大马病毒热梗)",
+        "country": "马来西亚",
+        "published": "2026-12-24",
+        "pub_raw": "Tue, 22 Dec 2026 08:11:29 +0000",
         "category": "实时情报",
         "tshirt_relevance": "高（东南亚本土实时热点）"
       }
@@ -10438,100 +10522,100 @@ window.DASHBOARD_DATA = {
     "TH": [
       {
         "rank": 1,
-        "tag": "[🇹🇭 泰国] #คนไทยเป็นอะไรกับคนเก่า",
+        "tag": "[🇹🇭 泰国] #LenskartTH",
         "source": "getdaytrends 实时抓取",
-        "url": "https://www.google.com/search?q=site%3Ax.com%20%23%E0%B8%84%E0%B8%99%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%AD%E0%B8%B0%E0%B9%84%E0%B8%A3%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B8%84%E0%B8%99%E0%B9%80%E0%B8%81%E0%B9%88%E0%B8%B2&gl=th",
-        "fetched_at": "2026-12-24 00:56:21",
+        "url": "https://www.google.com/search?q=site%3Ax.com%20%23LenskartTH&gl=th",
+        "fetched_at": "2026-12-24 16:00:10",
         "t": "2026-12-24",
         "win": "day",
         "t_src": "live"
       },
       {
         "rank": 2,
-        "tag": "[🇹🇭 泰国] DEXX 4TH SINGLE EX",
+        "tag": "[🇹🇭 泰国] #FriendsOfLenskart",
         "source": "getdaytrends 实时抓取",
-        "url": "https://www.google.com/search?q=site%3Ax.com%20DEXX%204TH%20SINGLE%20EX&gl=th",
-        "fetched_at": "2026-12-24 00:56:21",
+        "url": "https://www.google.com/search?q=site%3Ax.com%20%23FriendsOfLenskart&gl=th",
+        "fetched_at": "2026-12-24 16:00:10",
         "t": "2026-12-24",
         "win": "day",
         "t_src": "live"
       },
       {
         "rank": 3,
-        "tag": "[🇹🇭 泰国] #OopsBrosChristmasLive",
+        "tag": "[🇹🇭 泰国] #KeepTheWonder",
         "source": "getdaytrends 实时抓取",
-        "url": "https://www.google.com/search?q=site%3Ax.com%20%23OopsBrosChristmasLive&gl=th",
-        "fetched_at": "2026-12-24 00:56:21",
+        "url": "https://www.google.com/search?q=site%3Ax.com%20%23KeepTheWonder&gl=th",
+        "fetched_at": "2026-12-24 16:00:10",
         "t": "2026-12-24",
         "win": "day",
         "t_src": "live"
       },
       {
         "rank": 4,
-        "tag": "[🇹🇭 泰国] #ScarletHeartUllaveeEP14",
+        "tag": "[🇹🇭 泰国] #ISUZUxSFxSKY",
         "source": "getdaytrends 实时抓取",
-        "url": "https://www.google.com/search?q=site%3Ax.com%20%23ScarletHeartUllaveeEP14&gl=th",
-        "fetched_at": "2026-12-24 00:56:21",
+        "url": "https://www.google.com/search?q=site%3Ax.com%20%23ISUZUxSFxSKY&gl=th",
+        "fetched_at": "2026-12-24 16:00:10",
         "t": "2026-12-24",
         "win": "day",
         "t_src": "live"
       },
       {
         "rank": 5,
-        "tag": "[🇹🇭 泰国] #เก็บแผ่นดินตอนจบ",
+        "tag": "[🇹🇭 泰国] ISUZU SF SOUNDCHECK X SKY",
         "source": "getdaytrends 实时抓取",
-        "url": "https://www.google.com/search?q=site%3Ax.com%20%23%E0%B9%80%E0%B8%81%E0%B9%87%E0%B8%9A%E0%B9%81%E0%B8%9C%E0%B9%88%E0%B8%99%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%95%E0%B8%AD%E0%B8%99%E0%B8%88%E0%B8%9A&gl=th",
-        "fetched_at": "2026-12-24 00:56:21",
+        "url": "https://www.google.com/search?q=site%3Ax.com%20ISUZU%20SF%20SOUNDCHECK%20X%20SKY&gl=th",
+        "fetched_at": "2026-12-24 16:00:10",
         "t": "2026-12-24",
         "win": "day",
         "t_src": "live"
       },
       {
         "rank": 6,
-        "tag": "[🇹🇭 泰国] YOURTUBER Q17",
+        "tag": "[🇹🇭 泰国] #BabyLetsCruise",
         "source": "getdaytrends 实时抓取",
-        "url": "https://www.google.com/search?q=site%3Ax.com%20YOURTUBER%20Q17&gl=th",
-        "fetched_at": "2026-12-24 00:56:21",
+        "url": "https://www.google.com/search?q=site%3Ax.com%20%23BabyLetsCruise&gl=th",
+        "fetched_at": "2026-12-24 16:00:10",
         "t": "2026-12-24",
         "win": "day",
         "t_src": "live"
       },
       {
         "rank": 7,
-        "tag": "[🇹🇭 泰国] #ยัวร์ทูบเบอร์Q17",
+        "tag": "[🇹🇭 泰国] DEXX EX PRESS INTERVIEW",
         "source": "getdaytrends 实时抓取",
-        "url": "https://www.google.com/search?q=site%3Ax.com%20%23%E0%B8%A2%E0%B8%B1%E0%B8%A7%E0%B8%A3%E0%B9%8C%E0%B8%97%E0%B8%B9%E0%B8%9A%E0%B9%80%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8CQ17&gl=th",
-        "fetched_at": "2026-12-24 00:56:21",
+        "url": "https://www.google.com/search?q=site%3Ax.com%20DEXX%20EX%20PRESS%20INTERVIEW&gl=th",
+        "fetched_at": "2026-12-24 16:00:10",
         "t": "2026-12-24",
         "win": "day",
         "t_src": "live"
       },
       {
         "rank": 8,
-        "tag": "[🇹🇭 泰国] MOTHERLAND FINAL EP",
+        "tag": "[🇹🇭 泰国] SECOND JUB PRESS TOUR",
         "source": "getdaytrends 实时抓取",
-        "url": "https://www.google.com/search?q=site%3Ax.com%20MOTHERLAND%20FINAL%20EP&gl=th",
-        "fetched_at": "2026-12-24 00:56:21",
+        "url": "https://www.google.com/search?q=site%3Ax.com%20SECOND%20JUB%20PRESS%20TOUR&gl=th",
+        "fetched_at": "2026-12-24 16:00:10",
         "t": "2026-12-24",
         "win": "day",
         "t_src": "live"
       },
       {
         "rank": 9,
-        "tag": "[🇹🇭 泰国] MAJOR X TMK DOOMSDAY",
+        "tag": "[🇹🇭 泰国] REMAIN SERIES Q7",
         "source": "getdaytrends 实时抓取",
-        "url": "https://www.google.com/search?q=site%3Ax.com%20MAJOR%20X%20TMK%20DOOMSDAY&gl=th",
-        "fetched_at": "2026-12-24 00:56:21",
+        "url": "https://www.google.com/search?q=site%3Ax.com%20REMAIN%20SERIES%20Q7&gl=th",
+        "fetched_at": "2026-12-24 16:00:10",
         "t": "2026-12-24",
         "win": "day",
         "t_src": "live"
       },
       {
         "rank": 10,
-        "tag": "[🇹🇭 泰国] FB 11TH DESTINY CLINIC",
+        "tag": "[🇹🇭 泰国] christmas",
         "source": "getdaytrends 实时抓取",
-        "url": "https://www.google.com/search?q=site%3Ax.com%20FB%2011TH%20DESTINY%20CLINIC&gl=th",
-        "fetched_at": "2026-12-24 00:56:21",
+        "url": "https://www.google.com/search?q=site%3Ax.com%20christmas&gl=th",
+        "fetched_at": "2026-12-24 16:00:10",
         "t": "2026-12-24",
         "win": "day",
         "t_src": "live"
@@ -10543,97 +10627,97 @@ window.DASHBOARD_DATA = {
         "tag": "[🇲🇾 马来] christmas",
         "source": "getdaytrends 实时抓取",
         "url": "https://www.google.com/search?q=site%3Ax.com%20christmas&gl=my",
-        "fetched_at": "2026-12-24 00:56:21",
+        "fetched_at": "2026-12-24 16:00:10",
         "t": "2026-12-24",
         "win": "day",
         "t_src": "live"
       },
       {
         "rank": 2,
-        "tag": "[🇲🇾 马来] #LilybyredxEst",
+        "tag": "[🇲🇾 马来] YUJIN QUEEN OF GAYO DAEJEON",
         "source": "getdaytrends 实时抓取",
-        "url": "https://www.google.com/search?q=site%3Ax.com%20%23LilybyredxEst&gl=my",
-        "fetched_at": "2026-12-24 00:56:21",
+        "url": "https://www.google.com/search?q=site%3Ax.com%20YUJIN%20QUEEN%20OF%20GAYO%20DAEJEON&gl=my",
+        "fetched_at": "2026-12-24 16:00:10",
         "t": "2026-12-24",
         "win": "day",
         "t_src": "live"
       },
       {
         "rank": 3,
-        "tag": "[🇲🇾 马来] #คนไทยเป็นอะไรกับคนเก่า",
+        "tag": "[🇲🇾 马来] #LenskartTH",
         "source": "getdaytrends 实时抓取",
-        "url": "https://www.google.com/search?q=site%3Ax.com%20%23%E0%B8%84%E0%B8%99%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%AD%E0%B8%B0%E0%B9%84%E0%B8%A3%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B8%84%E0%B8%99%E0%B9%80%E0%B8%81%E0%B9%88%E0%B8%B2&gl=my",
-        "fetched_at": "2026-12-24 00:56:21",
+        "url": "https://www.google.com/search?q=site%3Ax.com%20%23LenskartTH&gl=my",
+        "fetched_at": "2026-12-24 16:00:10",
         "t": "2026-12-24",
         "win": "day",
         "t_src": "live"
       },
       {
         "rank": 4,
-        "tag": "[🇲🇾 马来] DEXX 4TH SINGLE EX",
+        "tag": "[🇲🇾 马来] #คนไทยเป็นอะไรกับคนเก่า",
         "source": "getdaytrends 实时抓取",
-        "url": "https://www.google.com/search?q=site%3Ax.com%20DEXX%204TH%20SINGLE%20EX&gl=my",
-        "fetched_at": "2026-12-24 00:56:21",
+        "url": "https://www.google.com/search?q=site%3Ax.com%20%23%E0%B8%84%E0%B8%99%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%AD%E0%B8%B0%E0%B9%84%E0%B8%A3%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B8%84%E0%B8%99%E0%B9%80%E0%B8%81%E0%B9%88%E0%B8%B2&gl=my",
+        "fetched_at": "2026-12-24 16:00:10",
         "t": "2026-12-24",
         "win": "day",
         "t_src": "live"
       },
       {
         "rank": 5,
-        "tag": "[🇲🇾 马来] #ScarletHeartUllaveeEP14",
+        "tag": "[🇲🇾 马来] #btsbestband",
         "source": "getdaytrends 实时抓取",
-        "url": "https://www.google.com/search?q=site%3Ax.com%20%23ScarletHeartUllaveeEP14&gl=my",
-        "fetched_at": "2026-12-24 00:56:21",
+        "url": "https://www.google.com/search?q=site%3Ax.com%20%23btsbestband&gl=my",
+        "fetched_at": "2026-12-24 16:00:10",
         "t": "2026-12-24",
         "win": "day",
         "t_src": "live"
       },
       {
         "rank": 6,
-        "tag": "[🇲🇾 马来] #LADS3rdAnniversaryWedding",
+        "tag": "[🇲🇾 马来] #ThaiSELECTxPondPhuwin",
         "source": "getdaytrends 实时抓取",
-        "url": "https://www.google.com/search?q=site%3Ax.com%20%23LADS3rdAnniversaryWedding&gl=my",
-        "fetched_at": "2026-12-24 00:56:21",
+        "url": "https://www.google.com/search?q=site%3Ax.com%20%23ThaiSELECTxPondPhuwin&gl=my",
+        "fetched_at": "2026-12-24 16:00:10",
         "t": "2026-12-24",
         "win": "day",
         "t_src": "live"
       },
       {
         "rank": 7,
-        "tag": "[🇲🇾 马来] Clint Eastwood",
+        "tag": "[🇲🇾 马来] DEXX 4TH SINGLE EX",
         "source": "getdaytrends 实时抓取",
-        "url": "https://www.google.com/search?q=site%3Ax.com%20Clint%20Eastwood&gl=my",
-        "fetched_at": "2026-12-24 00:56:21",
+        "url": "https://www.google.com/search?q=site%3Ax.com%20DEXX%204TH%20SINGLE%20EX&gl=my",
+        "fetched_at": "2026-12-24 16:00:10",
         "t": "2026-12-24",
         "win": "day",
         "t_src": "live"
       },
       {
         "rank": 8,
-        "tag": "[🇲🇾 马来] IN2IT X FREEN",
+        "tag": "[🇲🇾 马来] FB 11TH DESTINY CLINIC",
         "source": "getdaytrends 实时抓取",
-        "url": "https://www.google.com/search?q=site%3Ax.com%20IN2IT%20X%20FREEN&gl=my",
-        "fetched_at": "2026-12-24 00:56:21",
+        "url": "https://www.google.com/search?q=site%3Ax.com%20FB%2011TH%20DESTINY%20CLINIC&gl=my",
+        "fetched_at": "2026-12-24 16:00:10",
         "t": "2026-12-24",
         "win": "day",
         "t_src": "live"
       },
       {
         "rank": 9,
-        "tag": "[🇲🇾 马来] #LoveandDeepspace",
+        "tag": "[🇲🇾 马来] #DestinyClinicXForceBook",
         "source": "getdaytrends 实时抓取",
-        "url": "https://www.google.com/search?q=site%3Ax.com%20%23LoveandDeepspace&gl=my",
-        "fetched_at": "2026-12-24 00:56:21",
+        "url": "https://www.google.com/search?q=site%3Ax.com%20%23DestinyClinicXForceBook&gl=my",
+        "fetched_at": "2026-12-24 16:00:10",
         "t": "2026-12-24",
         "win": "day",
         "t_src": "live"
       },
       {
         "rank": 10,
-        "tag": "[🇲🇾 马来] FB 11TH DESTINY CLINIC",
+        "tag": "[🇲🇾 马来] Clint Eastwood",
         "source": "getdaytrends 实时抓取",
-        "url": "https://www.google.com/search?q=site%3Ax.com%20FB%2011TH%20DESTINY%20CLINIC&gl=my",
-        "fetched_at": "2026-12-24 00:56:21",
+        "url": "https://www.google.com/search?q=site%3Ax.com%20Clint%20Eastwood&gl=my",
+        "fetched_at": "2026-12-24 16:00:10",
         "t": "2026-12-24",
         "win": "day",
         "t_src": "live"
@@ -10672,7 +10756,7 @@ window.DASHBOARD_DATA = {
         "https://www.bkkartbiennale.com/"
       ],
       "audit_status_raw": "地域错",
-      "days_to_end": 67,
+      "days_to_end": 66,
       "long_running": true,
       "cycle": null,
       "wiki_title": "雙年展",
@@ -10721,7 +10805,7 @@ window.DASHBOARD_DATA = {
         "https://aiph.org/upcomingexpos/udon-thani-international-horticultural-expo-2026/"
       ],
       "audit_status_raw": "日期错",
-      "days_to_end": 81,
+      "days_to_end": 80,
       "long_running": true,
       "cycle": null,
       "wiki_title": "國際園藝博覽會",
@@ -10776,7 +10860,7 @@ window.DASHBOARD_DATA = {
       ],
       "audit_status_raw": "日期错",
       "scope_note": "不同来源对11/24或11/25有差异，需以当地公告为准",
-      "days_to_end": -29,
+      "days_to_end": -30,
       "long_running": false,
       "cycle": "year",
       "wiki_title": "Loy Krathong",
@@ -10832,7 +10916,7 @@ window.DASHBOARD_DATA = {
         "https://blackfriday.com/news/when-is-black-friday"
       ],
       "audit_status_raw": "惯例日期",
-      "days_to_end": -26,
+      "days_to_end": -27,
       "long_running": false,
       "cycle": "year",
       "wiki_title": "黑色星期五 (购物)",
@@ -10888,7 +10972,7 @@ window.DASHBOARD_DATA = {
         "https://baijiahao.baidu.com/s?id=1880280073973537982&wfr=spider&for=pc"
       ],
       "audit_status_raw": "惯例日期",
-      "days_to_end": -23,
+      "days_to_end": -24,
       "long_running": false,
       "cycle": "year",
       "wiki_title": "Cyber Monday",
@@ -10940,7 +11024,7 @@ window.DASHBOARD_DATA = {
         "https://wonderfruit.co/"
       ],
       "audit_status_raw": "已证实",
-      "days_to_end": -16,
+      "days_to_end": -17,
       "long_running": false,
       "cycle": "year",
       "ai_verified": true,
@@ -10990,7 +11074,7 @@ window.DASHBOARD_DATA = {
         "https://www.bot.or.th/en/financial-institutions-holiday.html"
       ],
       "audit_status_raw": "正确",
-      "days_to_end": -18,
+      "days_to_end": -19,
       "long_running": false,
       "cycle": "year",
       "wiki_title": "父親節",
@@ -11046,7 +11130,7 @@ window.DASHBOARD_DATA = {
         "https://www.bot.or.th/en/financial-institutions-holiday.html"
       ],
       "audit_status_raw": "正确",
-      "days_to_end": -13,
+      "days_to_end": -14,
       "long_running": false,
       "cycle": "year",
       "ai_verified": true,
@@ -11089,7 +11173,7 @@ window.DASHBOARD_DATA = {
         "https://www.timeanddate.com/holidays/malaysia/2026"
       ],
       "audit_status_raw": "正确",
-      "days_to_end": -12,
+      "days_to_end": -13,
       "long_running": false,
       "cycle": "year",
       "ai_verified": true,
@@ -11133,7 +11217,7 @@ window.DASHBOARD_DATA = {
         "https://www.tomorrowland.com/events/"
       ],
       "audit_status_raw": "已证实",
-      "days_to_end": -10,
+      "days_to_end": -11,
       "long_running": false,
       "cycle": "year",
       "ai_verified": true,
@@ -11181,7 +11265,7 @@ window.DASHBOARD_DATA = {
         "https://shopee.cn/news/8/1364"
       ],
       "audit_status_raw": "惯例日期",
-      "days_to_end": -11,
+      "days_to_end": -12,
       "long_running": false,
       "cycle": "year",
       "ai_verified": true,
@@ -11224,7 +11308,7 @@ window.DASHBOARD_DATA = {
         "https://www.timeout.com/bangkok/things-to-do/your-guide-to-thailands-epic-2025-festival-season"
       ],
       "audit_status_raw": "目前仅二手报道佐证，未找到官方票务/主办方页",
-      "days_to_end": -10,
+      "days_to_end": -11,
       "long_running": false,
       "cycle": "year",
       "ai_verified": true,
@@ -11266,7 +11350,7 @@ window.DASHBOARD_DATA = {
       ],
       "audit_status_raw": "已证实",
       "location": "马来西亚吉隆坡 TM Stadium Nasional",
-      "days_to_end": -10,
+      "days_to_end": -11,
       "long_running": false,
       "cycle": null,
       "ai_verified": true,
@@ -11311,7 +11395,7 @@ window.DASHBOARD_DATA = {
       ],
       "audit_status_raw": "2026届日期未证实",
       "scope_note": "槟州旅游局/政府来源支持12/13；赛事官网当前仍显示2025报名页面",
-      "days_to_end": -10,
+      "days_to_end": -11,
       "long_running": false,
       "cycle": "year",
       "wiki_title": "马拉松",
@@ -11361,7 +11445,7 @@ window.DASHBOARD_DATA = {
         "https://futurevibes.com/"
       ],
       "audit_status_raw": "已证实",
-      "days_to_end": -3,
+      "days_to_end": -4,
       "long_running": false,
       "cycle": "year",
       "ai_verified": true,
@@ -11402,7 +11486,7 @@ window.DASHBOARD_DATA = {
       "audit_recommendation": "先撤下日期/场馆确定标记，需乐队、主办方或Thaiticketmajor公告",
       "source_urls": [],
       "audit_status_raw": "未证实",
-      "days_to_end": -4,
+      "days_to_end": -5,
       "long_running": false,
       "cycle": "year",
       "ai_verified": true,
@@ -11445,7 +11529,7 @@ window.DASHBOARD_DATA = {
         "https://www.officeholidays.com/holidays/malaysia/christmas-eve"
       ],
       "audit_status_raw": "正确",
-      "days_to_end": 1,
+      "days_to_end": 0,
       "long_running": false,
       "cycle": "year",
       "wiki_title": "平安夜",
@@ -11499,7 +11583,7 @@ window.DASHBOARD_DATA = {
         "https://www.malaysia.gov.my/en/calendar"
       ],
       "audit_status_raw": "地域错",
-      "days_to_end": 2,
+      "days_to_end": 1,
       "long_running": false,
       "cycle": "year",
       "wiki_title": "圣诞节",
@@ -11549,7 +11633,7 @@ window.DASHBOARD_DATA = {
       ],
       "audit_status_raw": "口径错",
       "scope_note": "圣诞期间社交/商业活动，不是另一项法定假日",
-      "days_to_end": 2,
+      "days_to_end": 1,
       "long_running": false,
       "cycle": "year",
       "ai_verified": true,
@@ -11592,7 +11676,7 @@ window.DASHBOARD_DATA = {
         "https://www.kln.gov.my/web/gbr_london/holidays"
       ],
       "audit_status_raw": "地域错",
-      "days_to_end": 3,
+      "days_to_end": 2,
       "long_running": false,
       "cycle": "year",
       "wiki_title": "节礼日",
@@ -11640,7 +11724,7 @@ window.DASHBOARD_DATA = {
       ],
       "audit_status_raw": "票务平台已列，主办/艺人一手页未独立核实",
       "location": "马来西亚吉隆坡 Unifi Arena；Fantopia票务平台列出该场次",
-      "days_to_end": 3,
+      "days_to_end": 2,
       "long_running": false,
       "cycle": null,
       "ai_verified": true,
@@ -11688,7 +11772,7 @@ window.DASHBOARD_DATA = {
         "https://www.bot.or.th/en/financial-institutions-holiday.html"
       ],
       "audit_status_raw": "正确",
-      "days_to_end": 8,
+      "days_to_end": 7,
       "long_running": false,
       "cycle": "year",
       "wiki_title": "除夕",
@@ -11737,7 +11821,7 @@ window.DASHBOARD_DATA = {
         "https://www.timeanddate.com/holidays/malaysia/2027"
       ],
       "audit_status_raw": "地域错",
-      "days_to_end": 14,
+      "days_to_end": 13,
       "long_running": false,
       "cycle": "year",
       "ai_verified": true,
@@ -11785,7 +11869,7 @@ window.DASHBOARD_DATA = {
         "2027-01-09",
         "2027-01-10"
       ],
-      "days_to_end": 18,
+      "days_to_end": 17,
       "long_running": false,
       "cycle": "year",
       "ai_verified": true,
@@ -11827,7 +11911,7 @@ window.DASHBOARD_DATA = {
         "https://www.timeanddate.com/holidays/thailand/childrens-day"
       ],
       "audit_status_raw": "正确",
-      "days_to_end": 17,
+      "days_to_end": 16,
       "long_running": false,
       "cycle": "year",
       "wiki_title": "兒童節",
@@ -11879,7 +11963,7 @@ window.DASHBOARD_DATA = {
       ],
       "audit_status_raw": "类型错",
       "location": "泰国；Wai Kru是学校择日举行的仪式，不是同一固定节日",
-      "days_to_end": 24,
+      "days_to_end": 23,
       "long_running": false,
       "cycle": "year",
       "wiki_title": "教师节",
@@ -11935,7 +12019,7 @@ window.DASHBOARD_DATA = {
         "https://www.publicholidays.com.my/"
       ],
       "audit_status_raw": "地域错",
-      "days_to_end": 30,
+      "days_to_end": 29,
       "long_running": false,
       "cycle": "year",
       "wiki_title": "大宝森节",
@@ -11984,7 +12068,7 @@ window.DASHBOARD_DATA = {
         "https://www.timeanddate.com/holidays/malaysia/2027"
       ],
       "audit_status_raw": "地域错",
-      "days_to_end": 40,
+      "days_to_end": 39,
       "long_running": false,
       "cycle": "year",
       "ai_verified": true,
@@ -12031,7 +12115,7 @@ window.DASHBOARD_DATA = {
         "https://www.timeanddate.com/holidays/malaysia/2027"
       ],
       "audit_status_raw": "口径错",
-      "days_to_end": 46,
+      "days_to_end": 45,
       "long_running": false,
       "cycle": "year",
       "wiki_title": "春節",
@@ -12080,7 +12164,7 @@ window.DASHBOARD_DATA = {
         "https://www.timeanddate.com/holidays/malaysia/2027"
       ],
       "audit_status_raw": "地域错",
-      "days_to_end": 53,
+      "days_to_end": 52,
       "long_running": false,
       "cycle": "year",
       "wiki_title": "情人节",
@@ -12129,7 +12213,7 @@ window.DASHBOARD_DATA = {
         "https://www.timeanddate.com/holidays/malaysia/2027"
       ],
       "audit_status_raw": "正确",
-      "days_to_end": 53,
+      "days_to_end": 52,
       "long_running": false,
       "cycle": "year",
       "wiki_title": "Jade Emperor",
@@ -12178,7 +12262,7 @@ window.DASHBOARD_DATA = {
         "https://www.timeanddate.com/holidays/thailand/2027"
       ],
       "audit_status_raw": "正确",
-      "days_to_end": 60,
+      "days_to_end": 59,
       "long_running": false,
       "cycle": "year",
       "wiki_title": "Māgha Pūjā",
@@ -12227,7 +12311,7 @@ window.DASHBOARD_DATA = {
         "https://www.bot.or.th/en/home.html"
       ],
       "audit_status_raw": "正确",
-      "days_to_end": 61,
+      "days_to_end": 60,
       "long_running": false,
       "cycle": "year",
       "ai_verified": true,
@@ -12270,7 +12354,7 @@ window.DASHBOARD_DATA = {
         "https://www.timeanddate.com/holidays/malaysia/2027"
       ],
       "audit_status_raw": "地域错",
-      "days_to_end": 63,
+      "days_to_end": 62,
       "long_running": false,
       "cycle": "year",
       "ai_verified": true,
@@ -12313,7 +12397,7 @@ window.DASHBOARD_DATA = {
       ],
       "audit_status_raw": "正确",
       "location": "全球IP纪念日；商业使用需取得授权",
-      "days_to_end": 66,
+      "days_to_end": 65,
       "long_running": false,
       "cycle": "year",
       "wiki_title": "Pokémon",
@@ -12364,7 +12448,7 @@ window.DASHBOARD_DATA = {
         "https://tickets.motogp.com/"
       ],
       "audit_status_raw": "赛事和城市范围基本对，但日期应为3/5–7",
-      "days_to_end": 74,
+      "days_to_end": 73,
       "long_running": false,
       "cycle": "year",
       "ai_verified": true,
@@ -12407,7 +12491,7 @@ window.DASHBOARD_DATA = {
         "https://www.un.org/en/observances/womens-day"
       ],
       "audit_status_raw": "正确",
-      "days_to_end": 75,
+      "days_to_end": 74,
       "long_running": false,
       "cycle": "year",
       "wiki_title": "国际妇女节",
@@ -12456,7 +12540,7 @@ window.DASHBOARD_DATA = {
       ],
       "audit_status_raw": "正确",
       "location": "Barbie IP纪念日；商业使用需授权",
-      "days_to_end": 76,
+      "days_to_end": 75,
       "long_running": false,
       "cycle": "year",
       "wiki_title": "Barbie",
@@ -12508,7 +12592,7 @@ window.DASHBOARD_DATA = {
       ],
       "audit_status_raw": "待定",
       "scope_note": "伊斯兰观月日期，必须保留tentative，不得当成已官宣日期",
-      "days_to_end": 78,
+      "days_to_end": 77,
       "long_running": false,
       "cycle": "year",
       "wiki_title": "開齋節",
@@ -12557,7 +12641,7 @@ window.DASHBOARD_DATA = {
       ],
       "audit_status_raw": "正确",
       "location": "任天堂IP纪念日；商业使用需授权",
-      "days_to_end": 77,
+      "days_to_end": 76,
       "long_running": false,
       "cycle": "year",
       "wiki_title": "Mario",
@@ -12608,7 +12692,7 @@ window.DASHBOARD_DATA = {
       ],
       "audit_status_raw": "正确",
       "location": "数学文化纪念日；3/14同时为联合国国际数学日",
-      "days_to_end": 81,
+      "days_to_end": 80,
       "long_running": false,
       "cycle": "year",
       "wiki_title": "圓周率日",
@@ -12659,7 +12743,7 @@ window.DASHBOARD_DATA = {
         "https://www.timeanddate.com/holidays/malaysia/2027"
       ],
       "audit_status_raw": "地域错",
-      "days_to_end": 93,
+      "days_to_end": 92,
       "long_running": false,
       "cycle": "year",
       "ai_verified": true,
@@ -12702,7 +12786,7 @@ window.DASHBOARD_DATA = {
         "https://www.timeanddate.com/holidays/malaysia/2027"
       ],
       "audit_status_raw": "地域错",
-      "days_to_end": 95,
+      "days_to_end": 94,
       "long_running": false,
       "cycle": "year",
       "wiki_title": "復活節",
@@ -12751,7 +12835,7 @@ window.DASHBOARD_DATA = {
         "https://www.timeanddate.com/holidays/thailand/2027"
       ],
       "audit_status_raw": "正确",
-      "days_to_end": 104,
+      "days_to_end": 103,
       "long_running": false,
       "cycle": "year",
       "ai_verified": true,
@@ -12798,7 +12882,7 @@ window.DASHBOARD_DATA = {
         "https://www.timeanddate.com/holidays/thailand/2027"
       ],
       "audit_status_raw": "正确",
-      "days_to_end": 113,
+      "days_to_end": 112,
       "long_running": false,
       "cycle": "year",
       "wiki_title": "泼水节",
@@ -12847,7 +12931,7 @@ window.DASHBOARD_DATA = {
       ],
       "audit_status_raw": "正确",
       "location": "全球环保倡议日；4/22",
-      "days_to_end": 120,
+      "days_to_end": 119,
       "long_running": false,
       "cycle": "year",
       "wiki_title": "Earth Day",
@@ -12898,7 +12982,7 @@ window.DASHBOARD_DATA = {
         "https://www.timeanddate.com/holidays/thailand/2027"
       ],
       "audit_status_raw": "地域错",
-      "days_to_end": 129,
+      "days_to_end": 128,
       "long_running": false,
       "cycle": "year",
       "wiki_title": "劳动节",
@@ -12947,7 +13031,7 @@ window.DASHBOARD_DATA = {
         "https://www.timeanddate.com/holidays/thailand/2027"
       ],
       "audit_status_raw": "正确",
-      "days_to_end": 132,
+      "days_to_end": 131,
       "long_running": false,
       "cycle": "year",
       "ai_verified": true,
@@ -12990,7 +13074,7 @@ window.DASHBOARD_DATA = {
       ],
       "audit_status_raw": "正确",
       "location": "影迷/IP文化纪念日；星战图案及商标需授权",
-      "days_to_end": 132,
+      "days_to_end": 131,
       "long_running": false,
       "cycle": "year",
       "wiki_title": "Star Wars Day",
@@ -13041,7 +13125,7 @@ window.DASHBOARD_DATA = {
         "https://www.tourismthailand.org/Destinations/Provinces/yasothon/589"
       ],
       "audit_status_raw": "未证实",
-      "days_to_end": 138,
+      "days_to_end": 137,
       "long_running": false,
       "cycle": "year",
       "wiki_title": "Rocket Festival (Bun Bang Fai)",
@@ -13090,7 +13174,7 @@ window.DASHBOARD_DATA = {
         "https://www.timeanddate.com/holidays/united-states/mothers-day"
       ],
       "audit_status_raw": "地域错",
-      "days_to_end": 137,
+      "days_to_end": 136,
       "long_running": false,
       "cycle": "year",
       "wiki_title": "母亲节",
@@ -13139,7 +13223,7 @@ window.DASHBOARD_DATA = {
         "https://www.timeanddate.com/holidays/malaysia/2027"
       ],
       "audit_status_raw": "地域错",
-      "days_to_end": 148,
+      "days_to_end": 147,
       "long_running": false,
       "cycle": "year",
       "wiki_title": "卫塞节",
@@ -13188,7 +13272,7 @@ window.DASHBOARD_DATA = {
       ],
       "audit_status_raw": "地域错",
       "location": "中国互联网俗称及商业节点；非全球情人节",
-      "days_to_end": 149,
+      "days_to_end": 148,
       "long_running": false,
       "cycle": "year",
       "wiki_title": "情人节",
@@ -13239,7 +13323,7 @@ window.DASHBOARD_DATA = {
         "https://www.timeanddate.com/holidays/malaysia/2027"
       ],
       "audit_status_raw": "正确",
-      "days_to_end": 159,
+      "days_to_end": 158,
       "long_running": false,
       "cycle": "year",
       "wiki_title": "丰收节",
@@ -13288,7 +13372,7 @@ window.DASHBOARD_DATA = {
         "https://www.timeanddate.com/holidays/malaysia/2027"
       ],
       "audit_status_raw": "日期错",
-      "days_to_end": 161,
+      "days_to_end": 160,
       "long_running": false,
       "cycle": "year",
       "wiki_title": "丰收节",
@@ -13337,7 +13421,7 @@ window.DASHBOARD_DATA = {
         "https://www.loc.gov/lgbt-pride-month/about/"
       ],
       "audit_status_raw": "未证实",
-      "days_to_end": 189,
+      "days_to_end": 188,
       "long_running": false,
       "cycle": "year",
       "wiki_title": "骄傲月",
@@ -13386,7 +13470,7 @@ window.DASHBOARD_DATA = {
         "https://shopee.cn/news/8/1583"
       ],
       "audit_status_raw": "惯例日期、地区错",
-      "days_to_end": 165,
+      "days_to_end": 164,
       "long_running": false,
       "cycle": "month",
       "ai_verified": true,
@@ -13429,7 +13513,7 @@ window.DASHBOARD_DATA = {
       ],
       "audit_status_raw": "惯例日期（地区吻合，未来档期未官宣）",
       "location": "马来西亚 Shopee；2027档期待Seller Center公告，6/6仅作名义峰值",
-      "days_to_end": 165,
+      "days_to_end": 164,
       "long_running": false,
       "cycle": "year",
       "opportunity": "橙色大促标签 / \"Lagi Murah\" 字样，马来西亚站主推",
@@ -13474,7 +13558,7 @@ window.DASHBOARD_DATA = {
         "https://www.timeanddate.com/holidays/malaysia/2027"
       ],
       "audit_status_raw": "正确",
-      "days_to_end": 166,
+      "days_to_end": 165,
       "long_running": false,
       "cycle": "year",
       "ai_verified": true,
@@ -13517,7 +13601,7 @@ window.DASHBOARD_DATA = {
         "https://thebruneian.news/2026/07/04/rwmf-2026-where-music-culture-and-community-come-together"
       ],
       "audit_status_raw": "2027档期未证实；2026届官方日期为6/26–28",
-      "days_to_end": 186,
+      "days_to_end": 185,
       "long_running": false,
       "cycle": "year",
       "ai_verified": true,
@@ -13560,7 +13644,7 @@ window.DASHBOARD_DATA = {
         "https://shopee.cn/news/8/1583"
       ],
       "audit_status_raw": "惯例日期、地区错",
-      "days_to_end": 196,
+      "days_to_end": 195,
       "long_running": false,
       "cycle": "month",
       "ai_verified": true,
@@ -13603,7 +13687,7 @@ window.DASHBOARD_DATA = {
       ],
       "audit_status_raw": "类型错",
       "location": "非官方食品主题营销日；不同地区还有其他巧克力纪念日",
-      "days_to_end": 196,
+      "days_to_end": 195,
       "long_running": false,
       "cycle": "year",
       "wiki_title": "世界巧克力日",
@@ -13654,7 +13738,7 @@ window.DASHBOARD_DATA = {
       ],
       "audit_status_raw": "正确",
       "location": "Emojipedia发起的非官方网络纪念日",
-      "days_to_end": 206,
+      "days_to_end": 205,
       "long_running": false,
       "cycle": "year",
       "wiki_title": "World Emoji Day",
@@ -13705,7 +13789,7 @@ window.DASHBOARD_DATA = {
         "https://www.timeanddate.com/holidays/thailand/2027"
       ],
       "audit_status_raw": "口径错",
-      "days_to_end": 207,
+      "days_to_end": 206,
       "long_running": false,
       "cycle": "year",
       "ai_verified": true,
@@ -13748,7 +13832,7 @@ window.DASHBOARD_DATA = {
         "https://www.timeanddate.com/holidays/thailand/2027"
       ],
       "audit_status_raw": "正确",
-      "days_to_end": 217,
+      "days_to_end": 216,
       "long_running": false,
       "cycle": "year",
       "ai_verified": true,
@@ -13791,7 +13875,7 @@ window.DASHBOARD_DATA = {
       ],
       "audit_status_raw": "正确",
       "location": "联合国国际纪念日；不应仅作为促销微节日",
-      "days_to_end": 219,
+      "days_to_end": 218,
       "long_running": false,
       "cycle": "year",
       "opportunity": "双人手势 / 友谊手绳，闺蜜兄弟同款",
@@ -13836,7 +13920,7 @@ window.DASHBOARD_DATA = {
         "https://shopee.cn/news/8/1583"
       ],
       "audit_status_raw": "惯例日期、地区错",
-      "days_to_end": 228,
+      "days_to_end": 227,
       "long_running": false,
       "cycle": "month",
       "ai_verified": true,
@@ -13879,7 +13963,7 @@ window.DASHBOARD_DATA = {
       ],
       "audit_status_raw": "正确",
       "location": "动物福利倡议日；非公共假日",
-      "days_to_end": 228,
+      "days_to_end": 227,
       "long_running": false,
       "cycle": "year",
       "opportunity": "猫爪印 / 猫咪线稿，铲屎官梗款",
@@ -13924,7 +14008,7 @@ window.DASHBOARD_DATA = {
       ],
       "audit_status_raw": "正确",
       "location": "泰国全国",
-      "days_to_end": 232,
+      "days_to_end": 231,
       "long_running": false,
       "cycle": "year",
       "wiki_title": "母亲节",
@@ -13976,7 +14060,7 @@ window.DASHBOARD_DATA = {
         "https://www.britannica.com/topic/Ghost-Festival"
       ],
       "audit_status_raw": "日期错",
-      "days_to_end": 236,
+      "days_to_end": 235,
       "long_running": false,
       "cycle": "year",
       "ai_verified": true,
@@ -14019,7 +14103,7 @@ window.DASHBOARD_DATA = {
       ],
       "audit_status_raw": "地域错",
       "location": "美国起源的宠物主题日；非正式全球国际日",
-      "days_to_end": 246,
+      "days_to_end": 245,
       "long_running": false,
       "cycle": "year",
       "opportunity": "狗狗剪影 / 爪印，宠物主同款",
@@ -14064,7 +14148,7 @@ window.DASHBOARD_DATA = {
         "https://www.timeanddate.com/holidays/malaysia/2027"
       ],
       "audit_status_raw": "正确",
-      "days_to_end": 251,
+      "days_to_end": 250,
       "long_running": false,
       "cycle": "year",
       "ai_verified": true,
@@ -14107,7 +14191,7 @@ window.DASHBOARD_DATA = {
       ],
       "audit_status_raw": "惯例日期、地区错",
       "location": "Shopee及其他参与站点；9/9为名义节点，2027活动期未官宣",
-      "days_to_end": 260,
+      "days_to_end": 259,
       "long_running": false,
       "cycle": "year",
       "opportunity": "9.9 数字大促 / 购物袋图形，东南亚站点",
@@ -14152,7 +14236,7 @@ window.DASHBOARD_DATA = {
         "https://www.timeanddate.com/holidays/malaysia/2027"
       ],
       "audit_status_raw": "正确",
-      "days_to_end": 267,
+      "days_to_end": 266,
       "long_running": false,
       "cycle": "year",
       "ai_verified": true,
@@ -14195,7 +14279,7 @@ window.DASHBOARD_DATA = {
         "https://www.chula.ac.th/en/news/263776/"
       ],
       "audit_status_raw": "口径错",
-      "days_to_end": 279,
+      "days_to_end": 278,
       "long_running": false,
       "cycle": "year",
       "ai_verified": true,
@@ -14238,7 +14322,7 @@ window.DASHBOARD_DATA = {
         "https://english.www.gov.cn/policies/featured/202511/04/content_WS6909c915c6d00ca5f9a074f7.html"
       ],
       "audit_status_raw": "口径错",
-      "days_to_end": 282,
+      "days_to_end": 281,
       "long_running": false,
       "cycle": "year",
       "ai_verified": true,
@@ -14281,7 +14365,7 @@ window.DASHBOARD_DATA = {
       ],
       "audit_status_raw": "正确",
       "location": "NAVS创立、IVU背书的倡议日；非政府公共假日",
-      "days_to_end": 282,
+      "days_to_end": 281,
       "long_running": false,
       "cycle": "year",
       "opportunity": "蔬菜线稿 / Go Green 标语，棉麻环保款",
@@ -14326,7 +14410,7 @@ window.DASHBOARD_DATA = {
       ],
       "audit_status_raw": "正确",
       "location": "国际咖啡组织ICO主题日",
-      "days_to_end": 282,
+      "days_to_end": 281,
       "long_running": false,
       "cycle": "year",
       "opportunity": "咖啡杯 / 咖啡因分子式，咖啡馆联名",
@@ -14371,7 +14455,7 @@ window.DASHBOARD_DATA = {
       ],
       "audit_status_raw": "日期错",
       "location": "十月首个星期五的非官方倡议日；2027日期为10/1",
-      "days_to_end": 282,
+      "days_to_end": 281,
       "long_running": false,
       "cycle": "year",
       "opportunity": "笑脸符号 / 手绘嘴角，治愈系",
@@ -14417,7 +14501,7 @@ window.DASHBOARD_DATA = {
       ],
       "audit_status_raw": "日期错、地区错",
       "scope_note": "10/10是主题锚点，不是所有平台统一单日活动",
-      "days_to_end": 291,
+      "days_to_end": 290,
       "long_running": false,
       "cycle": "year",
       "rolled_from": "2026-11-10",
@@ -14465,7 +14549,7 @@ window.DASHBOARD_DATA = {
         "https://tatnews.org/"
       ],
       "audit_status_raw": "正确",
-      "days_to_end": 299,
+      "days_to_end": 298,
       "long_running": false,
       "cycle": "year",
       "rolled_from": "2026-10-10",
@@ -14509,7 +14593,7 @@ window.DASHBOARD_DATA = {
         "https://www.timeanddate.com/holidays/malaysia/2026"
       ],
       "audit_status_raw": "正确",
-      "days_to_end": 291,
+      "days_to_end": 290,
       "long_running": false,
       "cycle": "year",
       "rolled_from": "2026-10-10",
@@ -14553,7 +14637,7 @@ window.DASHBOARD_DATA = {
         "https://www.bot.or.th/en/financial-institutions-holiday.html"
       ],
       "audit_status_raw": "正确",
-      "days_to_end": 294,
+      "days_to_end": 293,
       "long_running": false,
       "cycle": "year",
       "rolled_from": "2026-10-13",
@@ -14598,7 +14682,7 @@ window.DASHBOARD_DATA = {
         "https://www.bot.or.th/en/financial-institutions-holiday.html"
       ],
       "audit_status_raw": "正确",
-      "days_to_end": 304,
+      "days_to_end": 303,
       "long_running": false,
       "cycle": "year",
       "rolled_from": "2026-10-23",
@@ -14642,7 +14726,7 @@ window.DASHBOARD_DATA = {
       ],
       "audit_status_raw": "地域错",
       "location": "中国IT社群行业纪念日；非全球法定节日",
-      "days_to_end": 305,
+      "days_to_end": 304,
       "long_running": false,
       "cycle": "year",
       "rolled_from": "2026-10-24",
@@ -14693,7 +14777,7 @@ window.DASHBOARD_DATA = {
         "https://www.kohsamuitravelhub.com/events/"
       ],
       "audit_status_raw": "口径错",
-      "days_to_end": 307,
+      "days_to_end": 306,
       "long_running": false,
       "cycle": "year",
       "rolled_from": "2026-10-26",
@@ -14737,7 +14821,7 @@ window.DASHBOARD_DATA = {
         "https://esd.imi.gov.my/portal/latest-news/announcement/"
       ],
       "audit_status_raw": "正确",
-      "days_to_end": 307,
+      "days_to_end": 306,
       "long_running": false,
       "cycle": "year",
       "rolled_from": "2026-10-26",
@@ -14782,7 +14866,7 @@ window.DASHBOARD_DATA = {
         "https://www.thailand.go.th/"
       ],
       "audit_status_raw": "未证实",
-      "days_to_end": 310,
+      "days_to_end": 309,
       "long_running": false,
       "cycle": "year",
       "rolled_from": "2026-10-27",
@@ -14827,7 +14911,7 @@ window.DASHBOARD_DATA = {
         "https://www.fullmoon-party.com/"
       ],
       "audit_status_raw": "正确",
-      "days_to_end": 308,
+      "days_to_end": 307,
       "long_running": false,
       "cycle": "year",
       "rolled_from": "2026-10-27",
@@ -14871,7 +14955,7 @@ window.DASHBOARD_DATA = {
       ],
       "audit_status_raw": "日期错",
       "location": "WWF中国倡议的保护日；非全球法定日",
-      "days_to_end": 308,
+      "days_to_end": 307,
       "long_running": false,
       "cycle": "year",
       "opportunity": "熊猫黑白剪影 / 竹子线稿，国潮款",
@@ -14917,7 +15001,7 @@ window.DASHBOARD_DATA = {
         "https://tickets.motogp.com/"
       ],
       "audit_status_raw": "已证实，已结束",
-      "days_to_end": 313,
+      "days_to_end": 312,
       "long_running": false,
       "cycle": "year",
       "rolled_from": "2026-10-30",
@@ -14961,7 +15045,7 @@ window.DASHBOARD_DATA = {
         "https://regatta.sarawaktourism.com/"
       ],
       "audit_status_raw": "已证实，已结束",
-      "days_to_end": 313,
+      "days_to_end": 312,
       "long_running": false,
       "cycle": "year",
       "rolled_from": "2026-10-30",
@@ -15010,7 +15094,7 @@ window.DASHBOARD_DATA = {
         "https://www.britannica.com/topic/Halloween"
       ],
       "audit_status_raw": "正确",
-      "days_to_end": 312,
+      "days_to_end": 311,
       "long_running": false,
       "cycle": "year",
       "rolled_from": "2026-10-31",
@@ -15060,7 +15144,7 @@ window.DASHBOARD_DATA = {
       ],
       "audit_status_raw": "正确",
       "location": "Hello Kitty角色生日/IP纪念日；商品图案需授权",
-      "days_to_end": 313,
+      "days_to_end": 312,
       "long_running": false,
       "cycle": "year",
       "rolled_from": "2026-11-01",
@@ -15106,7 +15190,7 @@ window.DASHBOARD_DATA = {
         "https://rili.pro/region/malaysia/2026"
       ],
       "audit_status_raw": "日期错",
-      "days_to_end": 318,
+      "days_to_end": 317,
       "long_running": false,
       "cycle": "year",
       "rolled_from": "2026-11-06",
@@ -15155,7 +15239,7 @@ window.DASHBOARD_DATA = {
         "https://www.malaysia.gov.my/en/calendar"
       ],
       "audit_status_raw": "地域错",
-      "days_to_end": 320,
+      "days_to_end": 319,
       "long_running": false,
       "cycle": "year",
       "rolled_from": "2026-11-08",
@@ -15204,7 +15288,7 @@ window.DASHBOARD_DATA = {
         "https://apps.apple.com/cn/app/id959840394"
       ],
       "audit_status_raw": "惯例日期",
-      "days_to_end": 323,
+      "days_to_end": 322,
       "long_running": false,
       "cycle": "year",
       "rolled_from": "2026-11-11",
@@ -15258,7 +15342,7 @@ window.DASHBOARD_DATA = {
         "https://www.timeanddate.com/holidays/malaysia/2027"
       ],
       "audit_status_raw": "口径错",
-      "days_to_end": 44,
+      "days_to_end": 43,
       "long_running": false,
       "cycle": "year",
       "wiki_title": "春節",
@@ -15295,11 +15379,11 @@ window.DASHBOARD_DATA = {
     ],
     "bestsellers": [
       "注：本板块由私有平台采集基线与全网实时热度信号融合而成。",
-      "当日刷新（2026-12-24 00:56:22）：公开实时源按各自抓取时间更新；平台登录态板块（竞品/爆款/搜索词）仍为人工基线，见 meta.freshness。近期节点：乌隆他尼世界园艺博览会（剩 0 天）、曼谷艺术双年展 Bangkok Art Biennale（剩 0 天）、圣诞前夕（沙巴州属）（剩 1 天）。"
+      "当日刷新（2026-12-24 16:00:11）：公开实时源按各自抓取时间更新；平台登录态板块（竞品/爆款/搜索词）仍为人工基线，见 meta.freshness。近期节点：乌隆他尼世界园艺博览会（剩 0 天）、圣诞前夕（沙巴州属）（剩 0 天）、曼谷艺术双年展 Bangkok Art Biennale（剩 0 天）。"
     ],
     "global_trends": [
       "注：全球内容趋势聚合了 TikTok 热门音频、Netflix 周榜及社媒流行印花。",
-      "当日同步（2026-12-24）：各板块是否最新以 meta.freshness 为准；近期节点：乌隆他尼世界园艺博览会（剩 0 天）、曼谷艺术双年展 Bangkok Art Biennale（剩 0 天）、圣诞前夕（沙巴州属）（剩 1 天）。"
+      "当日同步（2026-12-24）：各板块是否最新以 meta.freshness 为准；近期节点：乌隆他尼世界园艺博览会（剩 0 天）、圣诞前夕（沙巴州属）（剩 0 天）、曼谷艺术双年展 Bangkok Art Biennale（剩 0 天）。"
     ]
   },
   "netflix_top10": {
@@ -15648,148 +15732,148 @@ window.DASHBOARD_DATA = {
       "rows": [
         {
           "rank": 1,
-          "trend": "=",
-          "title": "Golmaal 5 (Title Track) | Ajay, Akshay, Arshad, Tusshar, Kunal, Shreyas, Sharman | Rohit Shetty",
-          "views": "11,241,440",
-          "likes": "20,965"
+          "trend": "+1",
+          "title": "Shakira, Burna Boy - Dai Dai (Official Video)",
+          "views": "4,971,841",
+          "likes": "8,549"
         },
         {
           "rank": 2,
-          "trend": "+1",
-          "title": "Shakira, Burna Boy - Dai Dai (Official Video)",
-          "views": "4,643,925",
-          "likes": "8,342"
+          "trend": "+5",
+          "title": "Mariah Carey - All I Want for Christmas Is You (Make My Wish Come True Edition)",
+          "views": "4,912,349",
+          "likes": "16,682"
         },
         {
           "rank": 3,
-          "trend": "+1",
-          "title": "Xamdam Sobirov - Chupa Chupsim / Хамдам Собиров - Чупа Чупсим / Video Klip",
-          "views": "4,136,066",
-          "likes": "4,451"
+          "trend": "-2",
+          "title": "Golmaal 5 (Title Track) | Ajay, Akshay, Arshad, Tusshar, Kunal, Shreyas, Sharman | Rohit Shetty",
+          "views": "4,443,627",
+          "likes": "11,122"
         },
         {
           "rank": 4,
           "trend": "+2",
-          "title": "Mariah Carey - All I Want for Christmas Is You (Make My Wish Come True Edition)",
-          "views": "4,064,008",
-          "likes": "13,235"
+          "title": "DILRUBA DILNASHEEN - Dilfek - Rito Riba | Siddhant Kaushal | Arjun & Zahabiya | Anshul Garg",
+          "views": "4,051,823",
+          "likes": "13,415"
         },
         {
           "rank": 5,
-          "trend": "=",
-          "title": "DILRUBA DILNASHEEN - Dilfek - Rito Riba | Siddhant Kaushal | Arjun & Zahabiya | Anshul Garg",
-          "views": "4,047,469",
-          "likes": "13,454"
+          "trend": "-1",
+          "title": "Xamdam Sobirov - Chupa Chupsim / Хамдам Собиров - Чупа Чупсим / Video Klip",
+          "views": "4,049,718",
+          "likes": "4,385"
         },
         {
           "rank": 6,
-          "trend": "-4",
-          "title": "श्री हनुमान चालीसा 🌺🙏| Shree Hanuman Chalisa Original Video 6B+Views🙏| GULSHAN KUMAR | HARIHARAN |8K",
-          "views": "3,804,193",
-          "likes": "7,165"
+          "trend": "+8",
+          "title": "Wham! - Last Christmas (Official Video)",
+          "views": "3,665,322",
+          "likes": "14,688"
         },
         {
           "rank": 7,
-          "trend": "NEW",
-          "title": "SILAA | Official Teaser | Harshvardhan Rane | Sadia Khateeb | Omung Kumar | 5th February 2027",
-          "views": "3,799,231",
-          "likes": "14,920"
+          "trend": "-2",
+          "title": "श्री हनुमान चालीसा 🌺🙏| Shree Hanuman Chalisa Original Video 6B+Views🙏| GULSHAN KUMAR | HARIHARAN |8K",
+          "views": "3,421,759",
+          "likes": "6,889"
         },
         {
           "rank": 8,
-          "trend": "NEW",
-          "title": "ILLIT (아일릿) 'Pop (Holiday Ver.)' Special Film",
-          "views": "3,558,249",
-          "likes": "221,888"
+          "trend": "+1",
+          "title": "A MAIOR RESENHA DO MUNDO AO VIVO - RESENHA 011 | DG e Batidão Stronda e Convidados",
+          "views": "3,343,954",
+          "likes": "13,617"
         },
         {
           "rank": 9,
-          "trend": "+1",
-          "title": "Anuel AA - Vuelve (Video Oficial)",
-          "views": "2,957,274",
-          "likes": "7,208"
+          "trend": "NEW",
+          "title": "O.M - FA FA FA Official Video Song | Dhanush | Mammootty | Sai Pallavi | Rajkumar | Sai Abhyankkar",
+          "views": "3,229,483",
+          "likes": "21,187"
         },
         {
           "rank": 10,
-          "trend": "+2",
+          "trend": "=",
           "title": "Casa Tupka Anthemo | @YoYoHoneySingh feat. Priyanshi | Full Video",
-          "views": "2,956,301",
-          "likes": "9,465"
+          "views": "3,075,667",
+          "likes": "9,501"
         },
         {
           "rank": 11,
-          "trend": "+2",
-          "title": "A MAIOR RESENHA DO MUNDO AO VIVO - RESENHA 011 | DG e Batidão Stronda e Convidados",
-          "views": "2,938,093",
-          "likes": "12,554"
+          "trend": "-3",
+          "title": "Anuel AA - Vuelve (Video Oficial)",
+          "views": "3,044,906",
+          "likes": "7,017"
         },
         {
           "rank": 12,
-          "trend": "+7",
-          "title": "Wham! - Last Christmas (Official Video)",
-          "views": "2,809,507",
-          "likes": "11,607"
+          "trend": "+3",
+          "title": "El Chombo, Dancing Green Alien - Dame Tu Cosita feat. Cutty Ranks (Official Video)",
+          "views": "2,828,770",
+          "likes": "3,139"
         },
         {
           "rank": 13,
-          "trend": "+1",
+          "trend": "=",
           "title": "Xamdam Sobirov - Peshta / Хамдам Собиров - Пешта / Video Klip",
-          "views": "2,722,625",
-          "likes": "2,049"
+          "views": "2,755,051",
+          "likes": "2,007"
         },
         {
           "rank": 14,
-          "trend": "+2",
-          "title": "El Chombo, Dancing Green Alien - Dame Tu Cosita feat. Cutty Ranks (Official Video)",
-          "views": "2,721,378",
-          "likes": "3,144"
+          "trend": "+3",
+          "title": "KING: Tu Mil Jaaye | Shah Rukh Khan, Deepika | Sachin-Jigar, Arijit, Ed Sheeran, Madhubanti, Kumaar",
+          "views": "2,645,426",
+          "likes": "11,290"
         },
         {
           "rank": 15,
-          "trend": "+5",
-          "title": "Parichay (Official Video) Amanraj Gill | Gauhar Dhillon | New Haryanvi Song 2026 | Nav Haryanvi",
-          "views": "2,714,300",
-          "likes": "9,670"
+          "trend": "+4",
+          "title": "Straight Up (Music Video) Karan Aujla | Mxrci | Aujla Szn 1",
+          "views": "2,620,627",
+          "likes": "10,622"
         },
         {
           "rank": 16,
-          "trend": "-7",
-          "title": "Anuel AA - MARC ANTHONY ( Video Oficial ) | R.H.L.M 2",
-          "views": "2,706,327",
-          "likes": "22,140"
+          "trend": "+2",
+          "title": "GUZARISH (गुज़ारिश) - SATINDER SARTAAJ | BHUSHAN KUMAR",
+          "views": "2,591,322",
+          "likes": "7,305"
         },
         {
           "rank": 17,
-          "trend": "-6",
-          "title": "Straight Up (Music Video) Karan Aujla | Mxrci | Aujla Szn 1",
-          "views": "2,586,997",
-          "likes": "11,639"
+          "trend": "NEW",
+          "title": "Andama Chandama Lyrical - Dada | God Of Masses | Kajal Aggarwal | Thaman S |Mohit Chauhan & Anjana S",
+          "views": "2,557,410",
+          "likes": "19,651"
         },
         {
           "rank": 18,
-          "trend": "=",
-          "title": "KING: Tu Mil Jaaye | Shah Rukh Khan, Deepika | Sachin-Jigar, Arijit, Ed Sheeran, Madhubanti, Kumaar",
-          "views": "2,552,989",
-          "likes": "11,151"
+          "trend": "+3",
+          "title": "Veezha Veera Lyrical (Tamil) | OM | Dhanush | Mammootty | Sai Pallavi | Rajkumar | Sai Abhyankkar",
+          "views": "2,509,363",
+          "likes": "8,333"
         },
         {
           "rank": 19,
-          "trend": "-2",
-          "title": "GUZARISH (गुज़ारिश) - SATINDER SARTAAJ | BHUSHAN KUMAR",
-          "views": "2,533,910",
-          "likes": "7,237"
+          "trend": "-3",
+          "title": "#Video - जवानी प | #Pramod Premi Yadav | Hamra Ghamnad Have Apna Jawani Pa | New #Bhojpuri Song",
+          "views": "2,508,789",
+          "likes": "7,854"
         },
         {
           "rank": 20,
-          "trend": "-5",
-          "title": "#Video - जवानी प | #Pramod Premi Yadav | Hamra Ghamnad Have Apna Jawani Pa | New #Bhojpuri Song",
-          "views": "2,509,827",
-          "likes": "7,705"
+          "trend": "-9",
+          "title": "ILLIT (아일릿) 'Pop (Holiday Ver.)' Special Film",
+          "views": "2,382,595",
+          "likes": "79,160"
         }
       ],
       "day": "",
       "page_title": "",
-      "fetched_at": "2026-12-24 00:56:21",
+      "fetched_at": "2026-12-24 16:00:10",
       "t": "2026-12-24",
       "stale": false,
       "evidence_status": "live",
@@ -15803,87 +15887,87 @@ window.DASHBOARD_DATA = {
         {
           "rank": 1,
           "audio": "Christmas Axby",
-          "videos_per_day": "29,302 +11.2%",
+          "videos_per_day": "33,067 +18.8%",
           "kind": "Catalog",
           "song": "Take My Breath Away Swiss QDrive",
-          "total_videos": "2,070,143"
+          "total_videos": "2,103,210"
         },
         {
           "rank": 2,
-          "audio": "We Wish you a Merry Christmas (cover) neozilla",
-          "videos_per_day": "63,800 +28.2%",
-          "kind": "Catalog",
-          "song": "",
-          "total_videos": "539,400"
-        },
-        {
-          "rank": 3,
           "audio": "sonido original Nelson Ortiz",
           "videos_per_day": "22,900 −11.2%",
-          "kind": "Catalog",
+          "kind": "UGC with music",
           "song": "Soy Fanatica Sensual DEEB OB",
           "total_videos": "170,400"
         },
         {
-          "rank": 4,
-          "audio": "som original ₊⊹",
-          "videos_per_day": "18,300 −29.9%",
+          "rank": 3,
+          "audio": "Santa's Christmas Jazz Party Ella Frostlight",
+          "videos_per_day": "12,600 +0.4%",
           "kind": "Catalog",
-          "song": "Jenny (Instrumental) Studio Killers",
-          "total_videos": "215,700"
+          "song": "Christmass in a Sweater Ricky styles ug",
+          "total_videos": "176,300"
+        },
+        {
+          "rank": 4,
+          "audio": "We Wish you a Merry Christmas (cover) neozilla",
+          "videos_per_day": "82,700 +44.3%",
+          "kind": "Catalog",
+          "song": "",
+          "total_videos": "622,100"
         },
         {
           "rank": 5,
-          "audio": "Santa's Christmas Jazz Party Ella Frostlight",
-          "videos_per_day": "13,000 +9.7%",
-          "kind": "Catalog",
-          "song": "Christmass in a Sweater Ricky styles ug",
-          "total_videos": "163,700"
+          "audio": "son original 🧛🏻",
+          "videos_per_day": "25,200 +23.9%",
+          "kind": "UGC with music",
+          "song": "Jingle Bell Rock Bobby Helms",
+          "total_videos": "212,600"
         },
         {
           "rank": 6,
           "audio": "diitaad diitaad",
-          "videos_per_day": "13,400 −15.2%",
+          "videos_per_day": "15,800 +17.9%",
           "kind": "UGC with music",
           "song": "Drop news for you Tiago Ferreira Santos",
-          "total_videos": "370,100"
+          "total_videos": "385,900"
         },
         {
           "rank": 7,
-          "audio": "son original 🧛🏻",
-          "videos_per_day": "20,333 +17.5%",
-          "kind": "UGC with music",
-          "song": "Jingle Bell Rock Bobby Helms",
-          "total_videos": "162,200"
+          "audio": "som original ₊⊹",
+          "videos_per_day": "21,700 +18.6%",
+          "kind": "Catalog",
+          "song": "Jenny (Instrumental) Studio Killers",
+          "total_videos": "237,400"
         },
         {
           "rank": 8,
           "audio": "The End Of The World - From “Avengers: Doomsday” SIENNA SPIRO",
-          "videos_per_day": "15,700 −5.4%",
+          "videos_per_day": "15,600 −0.6%",
           "kind": "Catalog",
           "song": "The End Of The World (From “Avengers: Doomsday”)",
-          "total_videos": "177,600"
+          "total_videos": "193,200"
         },
         {
           "rank": 9,
-          "audio": "_phoebelynn phoebe swaninger",
-          "videos_per_day": "13,700 −19.9%",
-          "kind": "UGC with music",
-          "song": "Last Christmas (Single Version) Wham!",
-          "total_videos": "218,500"
+          "audio": "Jingle Bells gogokid iLab",
+          "videos_per_day": "51,061 +13.2%",
+          "kind": "Catalog",
+          "song": "Released 1 Jan 1970",
+          "total_videos": "4,224,665"
         },
         {
           "rank": 10,
-          "audio": "abiyouglyrical ᗩᗷIYOᑌᑎGᒪYᖇIᑕᗩᒪ▶️",
-          "videos_per_day": "31,800 −23.6%",
-          "kind": "UGC original audio",
-          "song": "",
-          "total_videos": "306,600"
+          "audio": "maycondiadia_songs Erikmaycon",
+          "videos_per_day": "12,033 +159.7%",
+          "kind": "UGC with music",
+          "song": "Be My Lover La Bouche",
+          "total_videos": "145,100"
         }
       ],
       "day": "13 November 2026",
       "page_title": "",
-      "fetched_at": "2026-12-24 00:56:21",
+      "fetched_at": "2026-12-24 16:00:10",
       "t": "2026-12-24",
       "stale": false,
       "evidence_status": "live",
@@ -15898,356 +15982,356 @@ window.DASHBOARD_DATA = {
           "rank": 1,
           "trend": "=",
           "title": "GAVIN:D - อย่ามากกว่าฉันก็พอ (Jealous) (w/ Violette Wautier )",
-          "streams": "186,508",
-          "change": "+1,649"
+          "streams": "186,170",
+          "change": "-338"
         },
         {
           "rank": 2,
           "trend": "=",
           "title": "PUN - เขียว เหลือง แดง (Get high) (w/ THE TOYS )",
-          "streams": "178,215",
-          "change": "+9,574"
+          "streams": "175,525",
+          "change": "-2,690"
         },
         {
           "rank": 3,
           "trend": "+3",
-          "title": "DICEBLUE - รอ SIS (TER) (w/ DICE )",
-          "streams": "159,282",
-          "change": "+13,905"
+          "title": "GAVIN:D - ได้แค่เดินมาส่ง (The Last Walk) (w/ BLVCKHEART )",
+          "streams": "150,103",
+          "change": "+6,152"
         },
         {
           "rank": 4,
-          "trend": "+1",
-          "title": "BLVCKHEART - เมื่อไหร่จะมี (มีใจให้กัน)",
-          "streams": "148,509",
-          "change": "+1,462"
+          "trend": "-1",
+          "title": "DICEBLUE - รอ SIS (TER) (w/ DICE )",
+          "streams": "149,220",
+          "change": "-10,062"
         },
         {
           "rank": 5,
-          "trend": "-2",
+          "trend": "=",
           "title": "Mirrr - ขึ้นใจ (3am call) (w/ BLVCKHEART )",
-          "streams": "147,740",
-          "change": "-1,673"
+          "streams": "148,358",
+          "change": "+618"
         },
         {
           "rank": 6,
           "trend": "-2",
-          "title": "GAVIN:D - ได้แค่เดินมาส่ง (The Last Walk) (w/ BLVCKHEART )",
-          "streams": "143,951",
-          "change": "-4,921"
+          "title": "BLVCKHEART - เมื่อไหร่จะมี (มีใจให้กัน)",
+          "streams": "141,290",
+          "change": "-7,219"
         },
         {
           "rank": 7,
-          "trend": "+1",
+          "trend": "=",
           "title": "BLVCKHEART - Airdrop",
-          "streams": "129,324",
-          "change": "+486"
+          "streams": "134,493",
+          "change": "+5,169"
         },
         {
           "rank": 8,
-          "trend": "-1",
+          "trend": "=",
           "title": "PUN - Living Death",
-          "streams": "128,824",
-          "change": "-2,673"
+          "streams": "133,139",
+          "change": "+4,315"
         },
         {
           "rank": 9,
-          "trend": "=",
-          "title": "JOEY PHUWASIT - เด๋อ",
-          "streams": "128,321",
-          "change": "-303"
+          "trend": "+1",
+          "title": "BLVCKHEART - ไม่ได้ตั้งตัว (Without Goodbye)",
+          "streams": "125,778",
+          "change": "+120"
         },
         {
           "rank": 10,
-          "trend": "+2",
-          "title": "BLVCKHEART - ไม่ได้ตั้งตัว (Without Goodbye)",
-          "streams": "125,658",
-          "change": "+6,647"
+          "trend": "+1",
+          "title": "1ST - วาสนา (w/ SPRITE , K6Y , The BESTS )",
+          "streams": "124,978",
+          "change": "+77"
         },
         {
           "rank": 11,
-          "trend": "+2",
-          "title": "1ST - วาสนา (w/ SPRITE , K6Y , The BESTS )",
-          "streams": "124,901",
-          "change": "+8,471"
+          "trend": "-2",
+          "title": "JOEY PHUWASIT - เด๋อ",
+          "streams": "124,630",
+          "change": "-3,691"
         },
         {
           "rank": 12,
-          "trend": "-2",
+          "trend": "=",
           "title": "หวิว - กบ",
-          "streams": "119,529",
-          "change": "-4,177"
+          "streams": "121,766",
+          "change": "+2,237"
         },
         {
           "rank": 13,
-          "trend": "+7",
-          "title": "K6Y - ถ้าเจอกันอีกครั้ง (w/ BLVCKHEART , 2T FLOW )",
-          "streams": "115,239",
-          "change": "+11,479"
+          "trend": "+2",
+          "title": "PURPEECH - กลัวว่าฉันจะไม่เสียใจ (Fear)",
+          "streams": "111,117",
+          "change": "-1,119"
         },
         {
           "rank": 14,
-          "trend": "-3",
+          "trend": "=",
           "title": "FREEHAND - เมื่อถูกค้นพบ (Finally She Found.)",
-          "streams": "113,632",
-          "change": "-7,478"
+          "streams": "110,965",
+          "change": "-2,667"
         },
         {
           "rank": 15,
-          "trend": "-1",
-          "title": "PURPEECH - กลัวว่าฉันจะไม่เสียใจ (Fear)",
-          "streams": "112,236",
-          "change": "-4,182"
+          "trend": "+4",
+          "title": "atom chanakan - Reborn",
+          "streams": "108,720",
+          "change": "+3,978"
         },
         {
           "rank": 16,
-          "trend": "-1",
-          "title": "PORZAX - ไม่ได้เลวขนาดนั้น",
-          "streams": "111,494",
-          "change": "-2,865"
+          "trend": "+4",
+          "title": "Palmy - สนิทใจ - เพลงจากละคร \"รักร้าย\"",
+          "streams": "106,806",
+          "change": "+6,124"
         },
         {
           "rank": 17,
-          "trend": "+1",
-          "title": "Big Ass - ก่อนตาย",
-          "streams": "107,470",
-          "change": "+502"
+          "trend": "-4",
+          "title": "K6Y - ถ้าเจอกันอีกครั้ง (w/ BLVCKHEART , 2T FLOW )",
+          "streams": "105,452",
+          "change": "-9,787"
         },
         {
           "rank": 18,
-          "trend": "-1",
-          "title": "YOUNGOHM - แค่เธอแค่เธอ (w/ KT KRATAE )",
-          "streams": "106,073",
-          "change": "-4,422"
+          "trend": "-2",
+          "title": "PORZAX - ไม่ได้เลวขนาดนั้น",
+          "streams": "103,465",
+          "change": "-8,029"
         },
         {
           "rank": 19,
-          "trend": "+5",
-          "title": "atom chanakan - Reborn",
-          "streams": "104,742",
-          "change": "+8,124"
+          "trend": "+2",
+          "title": "Season Five - Event",
+          "streams": "102,493",
+          "change": "+2,247"
         },
         {
           "rank": 20,
-          "trend": "-1",
-          "title": "Palmy - สนิทใจ - เพลงจากละคร \"รักร้าย\"",
-          "streams": "100,682",
-          "change": "-3,685"
+          "trend": "-2",
+          "title": "YOUNGOHM - แค่เธอแค่เธอ (w/ KT KRATAE )",
+          "streams": "102,321",
+          "change": "-3,752"
         },
         {
           "rank": 21,
-          "trend": "+1",
-          "title": "Season Five - Event",
-          "streams": "100,246",
-          "change": "+375"
+          "trend": "-4",
+          "title": "Big Ass - ก่อนตาย",
+          "streams": "99,666",
+          "change": "-7,804"
         },
         {
           "rank": 22,
-          "trend": "+7",
-          "title": "Bedroom Audio - รักมือสอง",
-          "streams": "100,126",
-          "change": "+12,417"
+          "trend": "+1",
+          "title": "BLVCKHEART - อยากจะกอดเธอนาน ๆ (HAVE A GOOD TIME)",
+          "streams": "98,553",
+          "change": "-1,518"
         },
         {
           "rank": 23,
-          "trend": "=",
-          "title": "BLVCKHEART - อยากจะกอดเธอนาน ๆ (HAVE A GOOD TIME)",
-          "streams": "100,071",
-          "change": "+1,366"
+          "trend": "+1",
+          "title": "SPF - 9 นาฬิกา",
+          "streams": "96,622",
+          "change": "+3,054"
         },
         {
           "rank": 24,
-          "trend": "-3",
-          "title": "SPF - 9 นาฬิกา",
-          "streams": "93,568",
-          "change": "-6,852"
+          "trend": "+6",
+          "title": "Mild - ซาโยนาระ",
+          "streams": "93,257",
+          "change": "+8,692"
         },
         {
           "rank": 25,
-          "trend": "=",
-          "title": "อะตอม ชนกันต์ - PLEASE",
-          "streams": "92,601",
-          "change": "-872"
+          "trend": "-3",
+          "title": "Bedroom Audio - รักมือสอง",
+          "streams": "93,009",
+          "change": "-7,117"
         },
         {
           "rank": 26,
           "trend": "=",
           "title": "PUN - รักให้เธอได้รู้ (Proof.)",
-          "streams": "91,251",
-          "change": "+1,027"
+          "streams": "92,670",
+          "change": "+1,419"
         },
         {
           "rank": 27,
-          "trend": "-11",
-          "title": "บุ๊ค ศุภกาญจน์ - มาเฟียบ้านนอก",
-          "streams": "91,192",
-          "change": "-20,110"
+          "trend": "-2",
+          "title": "อะตอม ชนกันต์ - PLEASE",
+          "streams": "92,321",
+          "change": "-280"
         },
         {
           "rank": 28,
           "trend": "=",
           "title": "PUN - KRYPTONITE",
-          "streams": "90,768",
-          "change": "+1,968"
+          "streams": "91,809",
+          "change": "+1,041"
         },
         {
           "rank": 29,
           "trend": "-2",
-          "title": "YOUNGOHM - นครดารา",
-          "streams": "86,717",
-          "change": "-2,288"
+          "title": "บุ๊ค ศุภกาญจน์ - มาเฟียบ้านนอก",
+          "streams": "91,239",
+          "change": "+47"
         },
         {
           "rank": 30,
-          "trend": "+7",
-          "title": "Mild - ซาโยนาระ",
-          "streams": "84,565",
-          "change": "+4,278"
+          "trend": "-1",
+          "title": "YOUNGOHM - นครดารา",
+          "streams": "87,828",
+          "change": "+1,111"
         },
         {
           "rank": 31,
-          "trend": "-1",
+          "trend": "=",
           "title": "PUN - HPNY",
-          "streams": "84,452",
-          "change": "-655"
+          "streams": "86,346",
+          "change": "+1,894"
         },
         {
           "rank": 32,
-          "trend": "-1",
-          "title": "9tokyo - สายไป (w/ BLVCKHEART )",
-          "streams": "83,257",
-          "change": "-785"
+          "trend": "+4",
+          "title": "Pondering - Flowers for u",
+          "streams": "85,423",
+          "change": "+4,310"
         },
         {
           "rank": 33,
-          "trend": "+7",
-          "title": "PUN - ขอแค่นี้ (Forever n ever)",
-          "streams": "82,290",
-          "change": "+2,617"
+          "trend": "+4",
+          "title": "Zeal - สองรัก",
+          "streams": "85,068",
+          "change": "+3,975"
         },
         {
           "rank": 34,
-          "trend": "-1",
+          "trend": "=",
           "title": "Only Monday - ดีใจที่ตรงนั้นไม่ใช่เรา",
-          "streams": "81,917",
-          "change": "+73"
+          "streams": "84,985",
+          "change": "+3,068"
         },
         {
           "rank": 35,
-          "trend": "-1",
-          "title": "Z9 - ไม่รักดีกว่า",
-          "streams": "81,689",
-          "change": "+432"
+          "trend": "-3",
+          "title": "9tokyo - สายไป (w/ BLVCKHEART )",
+          "streams": "84,769",
+          "change": "+1,512"
         },
         {
           "rank": 36,
-          "trend": "-1",
-          "title": "Pondering - Flowers for u",
-          "streams": "81,113",
-          "change": "+134"
+          "trend": "+12",
+          "title": "ป๊อบ ปองกูล - สลักจิต (w/ Da Endorphine )",
+          "streams": "83,585",
+          "change": "+9,348"
         },
         {
           "rank": 37,
-          "trend": "+5",
-          "title": "Zeal - สองรัก",
-          "streams": "81,093",
-          "change": "+4,679"
+          "trend": "-2",
+          "title": "Z9 - ไม่รักดีกว่า",
+          "streams": "83,193",
+          "change": "+1,504"
         },
         {
           "rank": 38,
-          "trend": "+3",
-          "title": "YOUNGOHM - เจิดจรัส",
-          "streams": "80,063",
-          "change": "+1,664"
+          "trend": "+16",
+          "title": "Yes'sir Days - ฝากให้เขารัก",
+          "streams": "80,705",
+          "change": "+9,623"
         },
         {
           "rank": 39,
-          "trend": "+15",
-          "title": "BOWKYLION - ที่คั่นหนังสือ (Sometimes) (w/ NONT TANONT )",
-          "streams": "78,595",
-          "change": "+9,013"
+          "trend": "-6",
+          "title": "PUN - ขอแค่นี้ (Forever n ever)",
+          "streams": "79,592",
+          "change": "-2,698"
         },
         {
           "rank": 40,
-          "trend": "+11",
-          "title": "PUN - DAY ONE",
-          "streams": "78,042",
-          "change": "+6,171"
+          "trend": "-2",
+          "title": "YOUNGOHM - เจิดจรัส",
+          "streams": "79,481",
+          "change": "-582"
         },
         {
           "rank": 41,
-          "trend": "+6",
-          "title": "JOEY PHUWASIT - นะหน้าทอง",
-          "streams": "77,538",
-          "change": "+4,517"
+          "trend": "+17",
+          "title": "Musketeers - ความทรงจำ",
+          "streams": "78,412",
+          "change": "+10,755"
         },
         {
           "rank": 42,
-          "trend": "-10",
-          "title": "atom chanakan - ทางของฝุ่น (Dust)",
-          "streams": "77,156",
-          "change": "-6,406"
+          "trend": "+10",
+          "title": "Maiyarap - close friend.",
+          "streams": "77,563",
+          "change": "+4,320"
         },
         {
           "rank": 43,
-          "trend": "-4",
+          "trend": "=",
           "title": "Silly Fools - ขี้หึง",
-          "streams": "77,025",
-          "change": "-2,664"
+          "streams": "77,519",
+          "change": "+494"
         },
         {
           "rank": 44,
-          "trend": "-6",
-          "title": "NONT TANONT - คืนที่หมาเต็มวัด (Temple Dogs) (w/ Singto Numchok )",
-          "streams": "76,433",
-          "change": "-3,452"
+          "trend": "-2",
+          "title": "atom chanakan - ทางของฝุ่น (Dust)",
+          "streams": "76,767",
+          "change": "-389"
         },
         {
           "rank": 45,
-          "trend": "+8",
-          "title": "fellow fellow - เพลงรักที่เธอไม่ฟัง (w/ Kakagoesbackhome )",
-          "streams": "75,825",
-          "change": "+5,304"
+          "trend": "+6",
+          "title": "PROXIE - ขี้แง (Boys Don't Cry)",
+          "streams": "76,194",
+          "change": "+2,914"
         },
         {
           "rank": 46,
-          "trend": "+3",
-          "title": "เอ๊ะ จิรากร - สิ่งที่มันกำลังเกิด",
-          "streams": "75,321",
-          "change": "+2,947"
+          "trend": "-2",
+          "title": "NONT TANONT - คืนที่หมาเต็มวัด (Temple Dogs) (w/ Singto Numchok )",
+          "streams": "76,080",
+          "change": "-353"
         },
         {
           "rank": 47,
-          "trend": "-3",
-          "title": "Lomosonic - ขอ (WARM EYES)",
-          "streams": "74,410",
-          "change": "-1,085"
+          "trend": "-1",
+          "title": "เอ๊ะ จิรากร - สิ่งที่มันกำลังเกิด",
+          "streams": "75,989",
+          "change": "+668"
         },
         {
           "rank": 48,
-          "trend": "-2",
-          "title": "ป๊อบ ปองกูล - สลักจิต (w/ Da Endorphine )",
-          "streams": "74,237",
-          "change": "+282"
+          "trend": "+20",
+          "title": "Bodyslam - นาฬิกาตาย",
+          "streams": "75,690",
+          "change": "+11,091"
         },
         {
           "rank": 49,
-          "trend": "-6",
-          "title": "Saran - กลัวความเสียใจ (w/ Pearpilincys )",
-          "streams": "74,118",
-          "change": "-1,689"
+          "trend": "-9",
+          "title": "PUN - DAY ONE",
+          "streams": "75,339",
+          "change": "-2,703"
         },
         {
           "rank": 50,
-          "trend": "+12",
-          "title": "Three Man Down - รักใครไม่ไหว",
-          "streams": "73,309",
-          "change": "+8,335"
+          "trend": "-11",
+          "title": "BOWKYLION - ที่คั่นหนังสือ (Sometimes) (w/ NONT TANONT )",
+          "streams": "73,869",
+          "change": "-4,726"
         }
       ],
       "day": "",
       "page_title": "Spotify Daily Chart - Thailand",
-      "fetched_at": "2026-12-24 00:56:21",
+      "fetched_at": "2026-12-24 16:00:10",
       "t": "2026-12-24",
       "stale": false,
       "evidence_status": "live",
@@ -16260,358 +16344,358 @@ window.DASHBOARD_DATA = {
       "rows": [
         {
           "rank": 1,
-          "trend": "+1",
+          "trend": "=",
           "title": "SIENNA SPIRO - The End Of The World",
-          "streams": "110,231",
-          "change": "+18,149"
+          "streams": "111,170",
+          "change": "+939"
         },
         {
           "rank": 2,
-          "trend": "-1",
+          "trend": "=",
           "title": "Hazama - Sampai Mati",
-          "streams": "96,951",
-          "change": "-1,643"
+          "streams": "99,162",
+          "change": "+2,211"
         },
         {
           "rank": 3,
           "trend": "=",
           "title": "SIENNA SPIRO - Great Expectation",
-          "streams": "91,139",
-          "change": "+4,363"
+          "streams": "90,784",
+          "change": "-355"
         },
         {
           "rank": 4,
-          "trend": "+1",
+          "trend": "=",
           "title": "Al-Ghazali - Amnesia",
-          "streams": "78,722",
-          "change": "+3,820"
+          "streams": "76,874",
+          "change": "-1,848"
         },
         {
           "rank": 5,
-          "trend": "-1",
-          "title": "eńau - Sesi Potret (w/ Ari Lesmana )",
-          "streams": "76,083",
-          "change": "-405"
+          "trend": "+3",
+          "title": "Faouzia - UNETHICAL",
+          "streams": "76,866",
+          "change": "+2,952"
         },
         {
           "rank": 6,
-          "trend": "+2",
-          "title": "Gloria Jessica - Terbelah Jadi Dua (w/ Ade Govinda )",
-          "streams": "75,776",
-          "change": "+4,004"
+          "trend": "-1",
+          "title": "eńau - Sesi Potret (w/ Ari Lesmana )",
+          "streams": "76,719",
+          "change": "+636"
         },
         {
           "rank": 7,
           "trend": "-1",
-          "title": "Raim Laode - Iqro'",
-          "streams": "75,641",
-          "change": "+2,226"
+          "title": "Gloria Jessica - Terbelah Jadi Dua (w/ Ade Govinda )",
+          "streams": "73,932",
+          "change": "-1,844"
         },
         {
           "rank": 8,
-          "trend": "+1",
-          "title": "Faouzia - UNETHICAL",
-          "streams": "73,914",
-          "change": "+6,100"
+          "trend": "-1",
+          "title": "Raim Laode - Iqro'",
+          "streams": "73,782",
+          "change": "-1,859"
         },
         {
           "rank": 9,
-          "trend": "-2",
+          "trend": "=",
           "title": "Tulus - Teh Hijau",
-          "streams": "71,087",
-          "change": "-1,797"
+          "streams": "69,730",
+          "change": "-1,357"
         },
         {
           "rank": 10,
-          "trend": "=",
-          "title": "Katy Perry - The One That Got Away",
-          "streams": "67,111",
-          "change": "+647"
+          "trend": "+1",
+          "title": "Olivia Rodrigo - the cure",
+          "streams": "69,037",
+          "change": "+2,172"
         },
         {
           "rank": 11,
-          "trend": "=",
-          "title": "Olivia Rodrigo - the cure",
-          "streams": "66,865",
-          "change": "+2,088"
+          "trend": "+1",
+          "title": "Ashe - Stop The Wedding!",
+          "streams": "68,655",
+          "change": "+1,796"
         },
         {
           "rank": 12,
-          "trend": "=",
-          "title": "Ashe - Stop The Wedding!",
-          "streams": "66,859",
-          "change": "+2,261"
+          "trend": "-2",
+          "title": "Katy Perry - The One That Got Away",
+          "streams": "67,962",
+          "change": "+851"
         },
         {
           "rank": 13,
           "trend": "=",
           "title": "Dayang Nurfaizah - Lelaki Teragung",
-          "streams": "62,347",
-          "change": "+3,110"
+          "streams": "62,274",
+          "change": "-73"
         },
         {
           "rank": 14,
-          "trend": "=",
-          "title": "Shawn Mendes - Treat You Better",
-          "streams": "57,856",
-          "change": "+1,115"
+          "trend": "+1",
+          "title": "ADÉLA - Ain't In LA",
+          "streams": "57,830",
+          "change": "+1,652"
         },
         {
           "rank": 15,
-          "trend": "=",
-          "title": "ADÉLA - Ain't In LA",
-          "streams": "56,178",
-          "change": "+2,200"
+          "trend": "-1",
+          "title": "Shawn Mendes - Treat You Better",
+          "streams": "57,045",
+          "change": "-811"
         },
         {
           "rank": 16,
-          "trend": "+4",
-          "title": "Harry Styles - Coming Up Roses",
-          "streams": "55,331",
-          "change": "+4,620"
+          "trend": "+5",
+          "title": "Noah - Separuh Aku",
+          "streams": "56,030",
+          "change": "+5,904"
         },
         {
           "rank": 17,
-          "trend": "=",
-          "title": "BESTie - Love Options",
-          "streams": "55,207",
-          "change": "+3,095"
+          "trend": "-1",
+          "title": "Harry Styles - Coming Up Roses",
+          "streams": "55,565",
+          "change": "+234"
         },
         {
           "rank": 18,
-          "trend": "=",
-          "title": "SIENNA SPIRO - Die On This Hill",
-          "streams": "54,786",
-          "change": "+2,705"
+          "trend": "-1",
+          "title": "BESTie - Love Options",
+          "streams": "55,033",
+          "change": "-174"
         },
         {
           "rank": 19,
-          "trend": "=",
-          "title": "Raim Laode - Dunia Yang Nanti",
-          "streams": "52,086",
-          "change": "+47"
+          "trend": "-1",
+          "title": "SIENNA SPIRO - Die On This Hill",
+          "streams": "54,091",
+          "change": "-695"
         },
         {
           "rank": 20,
-          "trend": "+2",
-          "title": "The Weeknd - Hong Kong",
-          "streams": "50,371",
-          "change": "+566"
+          "trend": "-1",
+          "title": "Raim Laode - Dunia Yang Nanti",
+          "streams": "53,116",
+          "change": "+1,030"
         },
         {
           "rank": 21,
-          "trend": "-5",
-          "title": "Noah - Separuh Aku",
-          "streams": "50,126",
-          "change": "-3,053"
+          "trend": "+1",
+          "title": "Hael Husaini - Selesa",
+          "streams": "50,485",
+          "change": "+725"
         },
         {
           "rank": 22,
-          "trend": "-1",
-          "title": "Hael Husaini - Selesa",
-          "streams": "49,760",
-          "change": "-112"
+          "trend": "+2",
+          "title": "Bruno Mars - Risk It All",
+          "streams": "50,079",
+          "change": "+2,798"
         },
         {
           "rank": 23,
-          "trend": "+1",
-          "title": "Lady Gaga - Die With A Smile (w/ Bruno Mars )",
-          "streams": "47,731",
-          "change": "+1,259"
+          "trend": "-3",
+          "title": "The Weeknd - Hong Kong",
+          "streams": "49,771",
+          "change": "-600"
         },
         {
           "rank": 24,
           "trend": "-1",
-          "title": "Bruno Mars - Risk It All",
-          "streams": "47,281",
-          "change": "-879"
+          "title": "Lady Gaga - Die With A Smile (w/ Bruno Mars )",
+          "streams": "48,776",
+          "change": "+1,045"
         },
         {
           "rank": 25,
-          "trend": "+3",
+          "trend": "=",
           "title": "Ariana Grande - hate that i made you love me",
-          "streams": "47,174",
-          "change": "+2,654"
+          "streams": "46,867",
+          "change": "-307"
         },
         {
           "rank": 26,
-          "trend": "+5",
-          "title": "P!nk - Just Give Me a Reason (w/ Nate Ruess )",
-          "streams": "44,961",
-          "change": "+1,216"
+          "trend": "+7",
+          "title": "Insomniacks - Pulang",
+          "streams": "46,184",
+          "change": "+2,561"
         },
         {
           "rank": 27,
-          "trend": "+8",
-          "title": "The 1975 - About You",
-          "streams": "44,670",
-          "change": "+2,224"
+          "trend": "+1",
+          "title": "sombr - back to friends",
+          "streams": "46,171",
+          "change": "+1,620"
         },
         {
           "rank": 28,
-          "trend": "+4",
-          "title": "sombr - back to friends",
-          "streams": "44,551",
-          "change": "+1,394"
+          "trend": "-1",
+          "title": "The 1975 - About You",
+          "streams": "46,012",
+          "change": "+1,342"
         },
         {
           "rank": 29,
-          "trend": "-2",
-          "title": "Mahalini - Sisa Rasa",
-          "streams": "44,417",
-          "change": "-244"
+          "trend": "+1",
+          "title": "Nadhif Basalamah - kota ini tak sama tanpamu",
+          "streams": "45,750",
+          "change": "+1,340"
         },
         {
           "rank": 30,
-          "trend": "-5",
-          "title": "Nadhif Basalamah - kota ini tak sama tanpamu",
-          "streams": "44,410",
-          "change": "-607"
+          "trend": "-4",
+          "title": "P!nk - Just Give Me a Reason (w/ Nate Ruess )",
+          "streams": "45,132",
+          "change": "+171"
         },
         {
           "rank": 31,
-          "trend": "+2",
+          "trend": "=",
           "title": "Mac Miller - Cinderella (w/ Ty Dolla $ign )",
-          "streams": "43,721",
-          "change": "+833"
+          "streams": "44,474",
+          "change": "+753"
         },
         {
           "rank": 32,
           "trend": "+2",
-          "title": "The Weeknd - One Of The Girls (w/ JENNIE , Lily-Rose Depp )",
-          "streams": "43,676",
-          "change": "+1,061"
+          "title": "Nadhif Basalamah - bergema sampai selamanya",
+          "streams": "44,318",
+          "change": "+762"
         },
         {
           "rank": 33,
-          "trend": "-7",
-          "title": "Insomniacks - Pulang",
-          "streams": "43,623",
-          "change": "-1,119"
+          "trend": "+3",
+          "title": "Malcolm Todd - Earrings",
+          "streams": "44,171",
+          "change": "+944"
         },
         {
           "rank": 34,
-          "trend": "-4",
-          "title": "Nadhif Basalamah - bergema sampai selamanya",
-          "streams": "43,556",
-          "change": "-250"
+          "trend": "-2",
+          "title": "The Weeknd - One Of The Girls (w/ JENNIE , Lily-Rose Depp )",
+          "streams": "44,002",
+          "change": "+326"
         },
         {
           "rank": 35,
-          "trend": "+9",
+          "trend": "=",
           "title": "Nadeera - Bukan Lagi Kita",
-          "streams": "43,288",
-          "change": "+4,658"
+          "streams": "43,699",
+          "change": "+411"
         },
         {
           "rank": 36,
-          "trend": "+2",
-          "title": "Malcolm Todd - Earrings",
-          "streams": "43,227",
-          "change": "+1,580"
+          "trend": "+1",
+          "title": "Justin Bieber - Beauty And A Beat (w/ Nicki Minaj )",
+          "streams": "43,521",
+          "change": "+399"
         },
         {
           "rank": 37,
-          "trend": "=",
-          "title": "Justin Bieber - Beauty And A Beat (w/ Nicki Minaj )",
-          "streams": "43,122",
-          "change": "+1,293"
+          "trend": "+3",
+          "title": "Piche Kota - Bahagia Lagi",
+          "streams": "43,373",
+          "change": "+1,316"
         },
         {
           "rank": 38,
           "trend": "+1",
-          "title": "Overnight - Kita Lewati Berdua",
-          "streams": "42,727",
-          "change": "+1,326"
+          "title": "Fajar Noor - Salah Apa Aku",
+          "streams": "42,922",
+          "change": "+682"
         },
         {
           "rank": 39,
-          "trend": "+4",
-          "title": "Fajar Noor - Salah Apa Aku",
-          "streams": "42,240",
-          "change": "+2,869"
+          "trend": "-10",
+          "title": "Mahalini - Sisa Rasa",
+          "streams": "42,813",
+          "change": "-1,604"
         },
         {
           "rank": 40,
-          "trend": "-11",
-          "title": "Piche Kota - Bahagia Lagi",
-          "streams": "42,057",
-          "change": "-2,375"
+          "trend": "+5",
+          "title": "Noh Salleh - Terbang - Original Soundtrack From Tarung: Unforgiven",
+          "streams": "41,132",
+          "change": "+1,719"
         },
         {
           "rank": 41,
-          "trend": "-1",
-          "title": "Mahalini - Percuma",
-          "streams": "42,055",
-          "change": "+1,085"
+          "trend": "+1",
+          "title": "Tasha Manshahar - Oh No! (w/ Viral )",
+          "streams": "41,068",
+          "change": "-743"
         },
         {
           "rank": 42,
-          "trend": "=",
-          "title": "Tasha Manshahar - Oh No! (w/ Viral )",
-          "streams": "41,811",
-          "change": "+2,404"
+          "trend": "+2",
+          "title": "SIENNA SPIRO - Pure",
+          "streams": "40,961",
+          "change": "-313"
         },
         {
           "rank": 43,
-          "trend": "-2",
-          "title": "Hyper Act - Hanya Aku",
-          "streams": "41,700",
-          "change": "+1,385"
+          "trend": "+5",
+          "title": "Olivia Rodrigo - honeybee",
+          "streams": "40,450",
+          "change": "+2,076"
         },
         {
           "rank": 44,
-          "trend": "+5",
-          "title": "SIENNA SPIRO - Pure",
-          "streams": "41,274",
-          "change": "+3,242"
+          "trend": "-1",
+          "title": "Hyper Act - Hanya Aku",
+          "streams": "40,359",
+          "change": "-1,341"
         },
         {
           "rank": 45,
-          "trend": "-9",
-          "title": "Noh Salleh - Terbang - Original Soundtrack From Tarung: Unforgiven",
-          "streams": "39,413",
-          "change": "-2,948"
+          "trend": "-4",
+          "title": "Mahalini - Percuma",
+          "streams": "40,353",
+          "change": "-1,702"
         },
         {
           "rank": 46,
-          "trend": "+2",
-          "title": "Billie Eilish - WILDFLOWER",
-          "streams": "38,723",
-          "change": "+477"
+          "trend": "+9",
+          "title": "Mojo - Romancinta",
+          "streams": "40,009",
+          "change": "+4,292"
         },
         {
           "rank": 47,
-          "trend": "=",
-          "title": "Ifan Seventeen - Jangan Paksa Rindu - Beda",
-          "streams": "38,503",
-          "change": "+206"
+          "trend": "-9",
+          "title": "Overnight - Kita Lewati Berdua",
+          "streams": "39,778",
+          "change": "-2,949"
         },
         {
           "rank": 48,
-          "trend": "+4",
-          "title": "Olivia Rodrigo - honeybee",
-          "streams": "38,374",
-          "change": "+2,946"
+          "trend": "-2",
+          "title": "Billie Eilish - WILDFLOWER",
+          "streams": "39,599",
+          "change": "+876"
         },
         {
           "rank": 49,
-          "trend": "-4",
-          "title": "Hafiz Suip - Bahagiamu Deritaku",
-          "streams": "36,994",
-          "change": "-1,427"
+          "trend": "-2",
+          "title": "Ifan Seventeen - Jangan Paksa Rindu - Beda",
+          "streams": "39,451",
+          "change": "+948"
         },
         {
           "rank": 50,
           "trend": "+1",
-          "title": "Insomniacks - Sempurna",
-          "streams": "36,399",
-          "change": "-374"
+          "title": "Arctic Monkeys - I Wanna Be Yours",
+          "streams": "37,675",
+          "change": "+1,351"
         }
       ],
       "day": "",
       "page_title": "Spotify Daily Chart - Malaysia",
-      "fetched_at": "2026-12-24 00:56:21",
+      "fetched_at": "2026-12-24 16:00:10",
       "t": "2026-12-24",
       "stale": false,
       "evidence_status": "live",
@@ -16682,7 +16766,7 @@ window.DASHBOARD_DATA = {
           "theaters": "1,648"
         }
       ],
-      "fetched_at": "2026-12-24 00:56:21",
+      "fetched_at": "2026-12-24 16:00:10",
       "t": "2026-12-24",
       "stale": false,
       "source": "The Numbers 公开票房表；只代表美国/北美周末票房，不代表泰马本地票房。",
@@ -16695,165 +16779,165 @@ window.DASHBOARD_DATA = {
         {
           "rank": 1,
           "title": "Counter-Strike 2",
-          "current_players": "1185738",
+          "current_players": "555226",
           "peak_players": "1354113",
-          "hours_played_30d": "573485326",
+          "hours_played_30d": "568308030",
           "url": "https://steamcharts.com/app/730"
         },
         {
           "rank": 2,
           "title": "Dota 2",
-          "current_players": "768832",
+          "current_players": "398754",
           "peak_players": "1116476",
-          "hours_played_30d": "442151828",
+          "hours_played_30d": "435979516",
           "url": "https://steamcharts.com/app/570"
         },
         {
           "rank": 3,
           "title": "PUBG: BATTLEGROUNDS",
-          "current_players": "605193",
+          "current_players": "324242",
           "peak_players": "901607",
-          "hours_played_30d": "244875255",
+          "hours_played_30d": "241005642",
           "url": "https://steamcharts.com/app/578080"
         },
         {
           "rank": 4,
           "title": "Path of Exile 2",
-          "current_players": "435031",
+          "current_players": "259464",
           "peak_players": "681518",
-          "hours_played_30d": "124505271",
+          "hours_played_30d": "129456900",
           "url": "https://steamcharts.com/app/2694490"
         },
         {
           "rank": 5,
           "title": "Bongo Cat",
-          "current_players": "195414",
+          "current_players": "183187",
           "peak_players": "222488",
-          "hours_played_30d": "133561051",
+          "hours_played_30d": "132903234",
           "url": "https://steamcharts.com/app/3419430"
         },
         {
           "rank": 6,
-          "title": "Apex Legends™",
-          "current_players": "146708",
-          "peak_players": "249179",
-          "hours_played_30d": "70468633",
-          "url": "https://steamcharts.com/app/1172470"
-        },
-        {
-          "rank": 7,
           "title": "Team Fortress 2",
-          "current_players": "120823",
+          "current_players": "85871",
           "peak_players": "130848",
-          "hours_played_30d": "74256552",
+          "hours_played_30d": "73528292",
           "url": "https://steamcharts.com/app/440"
         },
         {
-          "rank": 8,
-          "title": "Slay the Spire 2",
-          "current_players": "105096",
-          "peak_players": "138611",
-          "hours_played_30d": "55376646",
-          "url": "https://steamcharts.com/app/2868840"
-        },
-        {
-          "rank": 9,
-          "title": "War Thunder",
-          "current_players": "103648",
-          "peak_players": "121439",
-          "hours_played_30d": "40441059",
-          "url": "https://steamcharts.com/app/236390"
-        },
-        {
-          "rank": 10,
-          "title": "Wallpaper Engine",
-          "current_players": "102858",
-          "peak_players": "123809",
-          "hours_played_30d": "55387024",
-          "url": "https://steamcharts.com/app/431960"
-        },
-        {
-          "rank": 11,
-          "title": "Rust",
-          "current_players": "102131",
-          "peak_players": "136865",
-          "hours_played_30d": "57853471",
-          "url": "https://steamcharts.com/app/252490"
-        },
-        {
-          "rank": 12,
-          "title": "Stardew Valley",
-          "current_players": "84924",
-          "peak_players": "106309",
-          "hours_played_30d": "33472431",
-          "url": "https://steamcharts.com/app/413150"
-        },
-        {
-          "rank": 13,
+          "rank": 7,
           "title": "Crab Game",
-          "current_players": "83232",
-          "peak_players": "83541",
-          "hours_played_30d": "5447033",
+          "current_players": "81798",
+          "peak_players": "84067",
+          "hours_played_30d": "6688088",
           "url": "https://steamcharts.com/app/1782210"
         },
         {
+          "rank": 8,
+          "title": "Apex Legends™",
+          "current_players": "78144",
+          "peak_players": "249179",
+          "hours_played_30d": "69203357",
+          "url": "https://steamcharts.com/app/1172470"
+        },
+        {
+          "rank": 9,
+          "title": "Wallpaper Engine",
+          "current_players": "75287",
+          "peak_players": "123809",
+          "hours_played_30d": "54678409",
+          "url": "https://steamcharts.com/app/431960"
+        },
+        {
+          "rank": 10,
+          "title": "Limbus Company",
+          "current_players": "72507",
+          "peak_players": "115795",
+          "hours_played_30d": "29839110",
+          "url": "https://steamcharts.com/app/1973530"
+        },
+        {
+          "rank": 11,
+          "title": "Slay the Spire 2",
+          "current_players": "71687",
+          "peak_players": "137489",
+          "hours_played_30d": "54274377",
+          "url": "https://steamcharts.com/app/2868840"
+        },
+        {
+          "rank": 12,
+          "title": "Tom Clancy's Rainbow Six Siege",
+          "current_players": "63454",
+          "peak_players": "96682",
+          "hours_played_30d": "41409000",
+          "url": "https://steamcharts.com/app/359550"
+        },
+        {
+          "rank": 13,
+          "title": "Marvel Rivals",
+          "current_players": "60313",
+          "peak_players": "88509",
+          "hours_played_30d": "36067180",
+          "url": "https://steamcharts.com/app/2767030"
+        },
+        {
           "rank": 14,
-          "title": "Warframe",
-          "current_players": "75647",
-          "peak_players": "163776",
-          "hours_played_30d": "46227089",
-          "url": "https://steamcharts.com/app/230410"
-        },
-        {
-          "rank": 15,
-          "title": "Grand Theft Auto V Enhanced",
-          "current_players": "73736",
-          "peak_players": "146706",
-          "hours_played_30d": "49499463",
-          "url": "https://steamcharts.com/app/3240220"
-        },
-        {
-          "rank": 16,
-          "title": "Call of Duty®",
-          "current_players": "67580",
-          "peak_players": "108107",
-          "hours_played_30d": "52883209",
-          "url": "https://steamcharts.com/app/1938090"
-        },
-        {
-          "rank": 17,
           "title": "TBH: Task Bar Hero",
-          "current_players": "66297",
+          "current_players": "59460",
           "peak_players": "70289",
-          "hours_played_30d": "38439458",
+          "hours_played_30d": "37955316",
           "url": "https://steamcharts.com/app/3678970"
         },
         {
+          "rank": 15,
+          "title": "Warframe",
+          "current_players": "55228",
+          "peak_players": "163776",
+          "hours_played_30d": "45811446",
+          "url": "https://steamcharts.com/app/230410"
+        },
+        {
+          "rank": 16,
+          "title": "Rust",
+          "current_players": "54251",
+          "peak_players": "136865",
+          "hours_played_30d": "57460610",
+          "url": "https://steamcharts.com/app/252490"
+        },
+        {
+          "rank": 17,
+          "title": "Call of Duty®",
+          "current_players": "53274",
+          "peak_players": "108107",
+          "hours_played_30d": "51959060",
+          "url": "https://steamcharts.com/app/1938090"
+        },
+        {
           "rank": 18,
-          "title": "Grand Theft Auto V Legacy",
-          "current_players": "64511",
-          "peak_players": "93402",
-          "hours_played_30d": "39267744",
-          "url": "https://steamcharts.com/app/271590"
+          "title": "Stardew Valley",
+          "current_players": "52799",
+          "peak_players": "106309",
+          "hours_played_30d": "33081747",
+          "url": "https://steamcharts.com/app/413150"
         },
         {
           "rank": 19,
-          "title": "Palworld",
-          "current_players": "63603",
-          "peak_players": "81268",
-          "hours_played_30d": "23497246",
-          "url": "https://steamcharts.com/app/1623730"
+          "title": "VRChat",
+          "current_players": "50132",
+          "peak_players": "67712",
+          "hours_played_30d": "33495847",
+          "url": "https://steamcharts.com/app/438100"
         },
         {
           "rank": 20,
-          "title": "Delta Force",
-          "current_players": "63245",
-          "peak_players": "100307",
-          "hours_played_30d": "33546394",
-          "url": "https://steamcharts.com/app/2507950"
+          "title": "War Thunder",
+          "current_players": "47841",
+          "peak_players": "121439",
+          "hours_played_30d": "40310421",
+          "url": "https://steamcharts.com/app/236390"
         }
       ],
-      "fetched_at": "2026-12-24 00:56:21",
+      "fetched_at": "2026-12-24 16:00:10",
       "t": "2026-12-24",
       "stale": false,
       "source": "Steam Charts 页面，按当前在线玩家排序；不等同销量或泰马地区热度。",
@@ -17077,14 +17161,14 @@ window.DASHBOARD_DATA = {
         "url": "https://news.google.com/rss/search?q=%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%9A%E0%B8%B1%E0%B8%99%E0%B9%80%E0%B8%97%E0%B8%B4%E0%B8%87+%E0%B9%84%E0%B8%97%E0%B8%A2+%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%A2%E0%B8%99%E0%B8%95%E0%B8%A3%E0%B9%8C+%E0%B8%8B%E0%B8%B5%E0%B8%A3%E0%B8%B5%E0%B8%AA%E0%B9%8C+%E0%B9%80%E0%B8%9E%E0%B8%A5%E0%B8%87+%E0%B8%81%E0%B8%B4%E0%B8%88%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1&hl=th&gl=TH&ceid=TH%3Ath",
         "rows": [
           {
-            "title": "รักแห่งสยาม the musicalละครเวทีตำนานความรักให้กลับมาอีกครั้ง - TrueID InTrend",
-            "url": "https://news.google.com/rss/articles/CBMitwVBVV95cUxPWm4yMFBlQ3BFTG5RQVdJN1JpZmdDU3c0YzBZNElSZy1CdFFoMTRobkJObE1PNHZHN3o2b1FzcjAtVDRMYzZmemNvamJ0R0t5SHliVGdiVVBEYnd0cEwyV2ZtMnJTZV95SG5wQ2RxMnJtNmJOOHl1dDBJN2NWcGI4OExuVDd2aE1rSUY0dzhDaFp6YTNiMHJ5Q2s1ZUFrbl8zZy1BNFV0UU5paDgzY2dEelRKSlQ2NDRRdzZBQklHaFlabG80UHdxS0lHUGRrMTBZaFU0OFNuT3FCZG9Ea3pBOFUzSTlrZERMeVgzVUZhMmVUaDZORlMyYmU3OXJkSnNncF9NNjg2YUpyb0VfeW1ERkVsczM4VHRXUmNMdmtveUR1NkkyZWpwWmM3Zmh1WHdjaF81MXBwVWhVemJFcTZZV1hHY3h3aUZXYUwwSC00SzFkejNDMDVIMk9EbC1YelgxbE03NnlkcFUzeVg1c21MYWdwbFg3WUU0T25IM0lfeHJRUVFHNThDcF9oTndjRWw5WnRkb1hfaGhNSUgzcGJOTzRKTzVrZ2xTb0h3aU9ibW10Zk5uNXJWcVVFSkJ5UUJ4LWJhclowamVQaHNCeHMzcVhGNmw3V3FJbVhOZ2RoZFgyT0hFYTZ5V2l2ZzZwREZQR002NTl3c1lIdFp2UGF3RnhNQVJRZ1J3VllXamJEMndoT0Y3YXBPdDVYLTZET2lSc1RTR1VsalFiZmk3aHFDcm1SUEliMjA5ZEJXYUg1bHFSOGVTcENaWko4OWc5RmlNSHNKdEtMMDlwaFJhNmF6SEVKY3B2bm9idnRNRjl0bzJGT3ZIaWV0MUl2ZVBub3otTHpmZGpVRElaeEtfTHV3dUtZazB3Zm96dHkxbkNfcVJpUnNmOEQwTGtaY1Q4dlU1dkFERU5nTQ?oc=5",
+            "title": "เสียงกรี๊ดลั่นโรง! ธรรม-แม็ค จัดเต็มเพลงประกอบซีรีส์ จุดจีบสายมู - ททบ. 5",
+            "url": "https://news.google.com/rss/articles/CBMilwZBVV95cUxPdEVqMUx3QklzR2RFMnR5VEFFNm5lOEZ5aWw4eV9ZaEVVNzZaOGJZdkVLVUFGOTZIUHlsZjhFaGJSSzZDMjRhSHZScWhSUHBiLWtSWTJWekg3ZUY3cUQ0RU9RcmI0aVl5SHVJTlczNjhaRmZBc1J6bjdkbGxZdVpGUVFjbXpJUFhoVUlDTklocjBCZ3RkbFBzcFg2OVVNVlE0dTl1QS14R0RUclJTUkEwMlRPV3lXNmlGUXBRbUhzdVA4eC1iRGQzUGlza2czME5RUEN0LWphaEc2RE5tV2RBUW1rN1NpSmZ0OENLVTFjYnZNQkF3Q3dwYVRkSUhTeE1vN3pUQ3N2ZXh2Zmg3eGVULWFZa2xhUlRUV0NXSEMtRVFuVV9ZUDd2U2VkRDRFMFZfYkp1Vms1Uy1xZ1NYWC1PZThPVHVKQ2lUSmNTM1Z5M25ob2xnZUh4QVhrbEEtUjJpQXdVM3Z5LTV6dHJJVXVsdmRCRmlrd25Jc2xYdWd6NXhqcmM4bE9zd2wwRDhQd25BZUNFbVpZc1cyOGNaRWZaVG9xSUNvdkZyTUpKMDFTUnA0Tld3OTN1aENOWUZ1bkpudnRIVVY3QllGTFQyRmlieDFoRDdCSmN3cTBtZGlMbWRaVHJxMW12OVREVXJZWnNOOTR0TXpKUXZ4UDBFeEJpU3JWYmRycXpaYVQzdm5RdEdUeVItSEE2Q1JCd094Y2Y5SUJ4eVJnMk9kNV9EcTdOeTZ3UVRHZEFLeEJkV09LYW9UTXYxTnVKQTM2WDlyaHl2Z090aU1kczZEYkgtWDEway1FVHJacFlLdHFmM0lyb3Y0UThSeG1fS09KdXVvVy1wSnJPTnBlcmxLZXlrbDZFRi0yeUotclcyUHVmQnhSaG5sZllvYWJhTVNaLXg1LWhoU2k0dEdiNy00VDJlY1I3aVdKQ0dBekpsTnVMWjRfaWU5R2x1ZjhLaXBtOWNoX3hZUnNJdUx1NTJKdU9ac2ptWDlPS2NDWE14eE45a2gtNFdVdjYwZk9lMmVDZDJrS2hMWWk5M01Uaw?oc=5",
             "source": "泰国娱乐热点",
             "published": "2026-12-24"
           },
           {
-            "title": "เสียงกรี๊ดลั่นโรง! ธรรม-แม็ค จัดเต็มเพลงประกอบซีรีส์ จุดจีบสายมู - ททบ. 5",
-            "url": "https://news.google.com/rss/articles/CBMilwZBVV95cUxPdEVqMUx3QklzR2RFMnR5VEFFNm5lOEZ5aWw4eV9ZaEVVNzZaOGJZdkVLVUFGOTZIUHlsZjhFaGJSSzZDMjRhSHZScWhSUHBiLWtSWTJWekg3ZUY3cUQ0RU9RcmI0aVl5SHVJTlczNjhaRmZBc1J6bjdkbGxZdVpGUVFjbXpJUFhoVUlDTklocjBCZ3RkbFBzcFg2OVVNVlE0dTl1QS14R0RUclJTUkEwMlRPV3lXNmlGUXBRbUhzdVA4eC1iRGQzUGlza2czME5RUEN0LWphaEc2RE5tV2RBUW1rN1NpSmZ0OENLVTFjYnZNQkF3Q3dwYVRkSUhTeE1vN3pUQ3N2ZXh2Zmg3eGVULWFZa2xhUlRUV0NXSEMtRVFuVV9ZUDd2U2VkRDRFMFZfYkp1Vms1Uy1xZ1NYWC1PZThPVHVKQ2lUSmNTM1Z5M25ob2xnZUh4QVhrbEEtUjJpQXdVM3Z5LTV6dHJJVXVsdmRCRmlrd25Jc2xYdWd6NXhqcmM4bE9zd2wwRDhQd25BZUNFbVpZc1cyOGNaRWZaVG9xSUNvdkZyTUpKMDFTUnA0Tld3OTN1aENOWUZ1bkpudnRIVVY3QllGTFQyRmlieDFoRDdCSmN3cTBtZGlMbWRaVHJxMW12OVREVXJZWnNOOTR0TXpKUXZ4UDBFeEJpU3JWYmRycXpaYVQzdm5RdEdUeVItSEE2Q1JCd094Y2Y5SUJ4eVJnMk9kNV9EcTdOeTZ3UVRHZEFLeEJkV09LYW9UTXYxTnVKQTM2WDlyaHl2Z090aU1kczZEYkgtWDEway1FVHJacFlLdHFmM0lyb3Y0UThSeG1fS09KdXVvVy1wSnJPTnBlcmxLZXlrbDZFRi0yeUotclcyUHVmQnhSaG5sZllvYWJhTVNaLXg1LWhoU2k0dEdiNy00VDJlY1I3aVdKQ0dBekpsTnVMWjRfaWU5R2x1ZjhLaXBtOWNoX3hZUnNJdUx1NTJKdU9ac2ptWDlPS2NDWE14eE45a2gtNFdVdjYwZk9lMmVDZDJrS2hMWWk5M01Uaw?oc=5",
+            "title": "จากตัวละครไม่มีชีวิต สู่ดาราที่มีแฟนคลับและค่าตัวหลักล้าน วันนี้ไทยเปิดตัวพระ-นาง AI แล้ว\n #Newsstory #News1 #พระนางAI #กันตนา #ไทยเปิดตัวพระนางAI #การธาร - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMiighBVV95cUxPODhqWHM3Q01SSE1vVVRmbEllN0tJdjhOTWhqRF90RTVaNG14WmI1d055a1pVYTBfNmZqQzJoZVZKendUWXc1ZEtVUXlLcmJkUjZJejR4WWFEazF6S3d5QkFHMVRDT1E3eHBUZ3VVbTdVUzE1TE1BdnhYb1F1aGNIS0t0NkRtNnF0dW9Xbk8yOU01dnVtYW5VMWRNSWpnazJjMzZIY0s4eUdRWHBzWFNyRVZzUXoxbENtRjJ3Z3RIZVUtVVFlYTMybGNoanFQcFQ2Q25lMGYzTkhZdkIxRmRvTmJoZVFneER2ZFFDMGEyZDYwZEQ3cWFoejQzTmhrYWk4cHhUbmk2THZGSnhsZi1nUm5ZUnBrMkVWUktQcW5RcmdjZ2NjOVZmUE02WkNGWFk2S09CaEJ4V01lVThNZ3RHQ0VuQ0xua25QU0xsWTVxVUpFYlpucHhfNk5GbnZrblIxcEpWb1pFVkFMOE50OVRzdjA0ZWlGcHJvSmtFTDZyVFJKdkFTdUt6c1hzVGtCcmhZVkliSEpWMFY0V3U2dVZ3MkJGLXdCOUp5aTh2VmRiTGVUTXpnZmU2VzF1aGlTZFJzZC1pZlJUd0hXdGVyeTRiWWowNkI3eExPVDQ1WEwxUXVzN0JxenBCa1BmcDRsbGY3aVVmTnM5eXZYWGNHbWhxRmp1bnF1VFdlYy1MX2ZLX1RnTXRGaFRVZF9uSmpEaVUtcXRBeFB3dW9xQjlVaXhVQnBPZ0l0bEtqYTNSdVZZcUNITjNEcGdHalpIeE5KQmZpOFFQUjd0dVpDNGNXNVAxSkFYZzlGdXFiM0VvSXVfbnI3cVVZN21id1YwZUYtQUZNeG10Y0trR0hWRUc5MXR5R3BZT0lUVXV4cllRYThQSnBMUGQyOGJaS2tQLXpDeWVUNTdyT3hsTUx6NTlmT1dmcF9ITE5yTllCVV83R1VtSl9RU2lUc3FDNlRpRmlhZ0hQY1cwN3IwT09OQXVSS0NFdjduUmJaOUkzbDREMVUydnR0azRuNm81elFTMFNSaFRwdVVKc0h3TlV3RGJhRVFmblZXcTN4NEJ6M1NmQ0p0OHhuR3RaSjlHOHJ5V09ya01IMmVuSHdFUkNIWG1oWHZpMVlUbkNSaC1Ya2gzczItODVSZmNLYWJVNjRqY3hoQXpwSHBCOVI5MVpoNmN0aERraVZtYjVnYXpjanJmR1YyV1l0V2tMU281aFYwTVh4X093RWo1VDJ0X3NaVWV2MHJpbE45X3gyY0NmOXZPd3NLZzlfTUtNSW4wQmtua2t2VFB3dGh0dDM1cTR4YUxHQ2NjVHl2eER0dHc4aEtjNVNwZXdlbHVLNEpRUHpCWmhkMEVSQWl4TVFUVTBRdw?oc=5",
             "source": "泰国娱乐热点",
             "published": "2026-12-24"
           },
@@ -17101,8 +17185,8 @@ window.DASHBOARD_DATA = {
             "published": "2026-12-24"
           },
           {
-            "title": "จากตัวละครไม่มีชีวิต สู่ดาราที่มีแฟนคลับและค่าตัวหลักล้าน วันนี้ไทยเปิดตัวพระ-นาง AI แล้ว\n #Newsstory #News1 #พระนางAI #กันตนา #ไทยเปิดตัวพระนางAI #การธาร - Facebook",
-            "url": "https://news.google.com/rss/articles/CBMiighBVV95cUxPODhqWHM3Q01SSE1vVVRmbEllN0tJdjhOTWhqRF90RTVaNG14WmI1d055a1pVYTBfNmZqQzJoZVZKendUWXc1ZEtVUXlLcmJkUjZJejR4WWFEazF6S3d5QkFHMVRDT1E3eHBUZ3VVbTdVUzE1TE1BdnhYb1F1aGNIS0t0NkRtNnF0dW9Xbk8yOU01dnVtYW5VMWRNSWpnazJjMzZIY0s4eUdRWHBzWFNyRVZzUXoxbENtRjJ3Z3RIZVUtVVFlYTMybGNoanFQcFQ2Q25lMGYzTkhZdkIxRmRvTmJoZVFneER2ZFFDMGEyZDYwZEQ3cWFoejQzTmhrYWk4cHhUbmk2THZGSnhsZi1nUm5ZUnBrMkVWUktQcW5RcmdjZ2NjOVZmUE02WkNGWFk2S09CaEJ4V01lVThNZ3RHQ0VuQ0xua25QU0xsWTVxVUpFYlpucHhfNk5GbnZrblIxcEpWb1pFVkFMOE50OVRzdjA0ZWlGcHJvSmtFTDZyVFJKdkFTdUt6c1hzVGtCcmhZVkliSEpWMFY0V3U2dVZ3MkJGLXdCOUp5aTh2VmRiTGVUTXpnZmU2VzF1aGlTZFJzZC1pZlJUd0hXdGVyeTRiWWowNkI3eExPVDQ1WEwxUXVzN0JxenBCa1BmcDRsbGY3aVVmTnM5eXZYWGNHbWhxRmp1bnF1VFdlYy1MX2ZLX1RnTXRGaFRVZF9uSmpEaVUtcXRBeFB3dW9xQjlVaXhVQnBPZ0l0bEtqYTNSdVZZcUNITjNEcGdHalpIeE5KQmZpOFFQUjd0dVpDNGNXNVAxSkFYZzlGdXFiM0VvSXVfbnI3cVVZN21id1YwZUYtQUZNeG10Y0trR0hWRUc5MXR5R3BZT0lUVXV4cllRYThQSnBMUGQyOGJaS2tQLXpDeWVUNTdyT3hsTUx6NTlmT1dmcF9ITE5yTllCVV83R1VtSl9RU2lUc3FDNlRpRmlhZ0hQY1cwN3IwT09OQXVSS0NFdjduUmJaOUkzbDREMVUydnR0azRuNm81elFTMFNSaFRwdVVKc0h3TlV3RGJhRVFmblZXcTN4NEJ6M1NmQ0p0OHhuR3RaSjlHOHJ5V09ya01IMmVuSHdFUkNIWG1oWHZpMVlUbkNSaC1Ya2gzczItODVSZmNLYWJVNjRqY3hoQXpwSHBCOVI5MVpoNmN0aERraVZtYjVnYXpjanJmR1YyV1l0V2tMU281aFYwTVh4X093RWo1VDJ0X3NaVWV2MHJpbE45X3gyY0NmOXZPd3NLZzlfTUtNSW4wQmtua2t2VFB3dGh0dDM1cTR4YUxHQ2NjVHl2eER0dHc4aEtjNVNwZXdlbHVLNEpRUHpCWmhkMEVSQWl4TVFUVTBRdw?oc=5",
+            "title": "\"สวีข่าย\" สุดละมุน ตกแฟนไทยหนักมาก เผยเบื้องหลังการทำงานในซีรีส์สนุกสนาน - TrueID",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55YW1LVzh3cUdnVmExQ1FBSWk1VDhwZEwyR1luaXo3RmN5bHZyYjBKOFVCRG5hNi1mc0J0M3p2S1lUMGhORV9HUmNkajNUeUpyU21qZVZucVNRWFZfa2JUbV9B?oc=5",
             "source": "泰国娱乐热点",
             "published": "2026-12-24"
           },
@@ -17125,7 +17209,7 @@ window.DASHBOARD_DATA = {
             "published": "2026-12-24"
           }
         ],
-        "fetched_at": "2026-12-24 00:56:21",
+        "fetched_at": "2026-12-24 16:00:10",
         "stale": false,
         "source": "Google News RSS 搜索聚合；需点入原文核对细节",
         "evidence_status": "live"
@@ -17135,12 +17219,6 @@ window.DASHBOARD_DATA = {
         "query": "berita hiburan Malaysia filem muzik drama acara",
         "url": "https://news.google.com/rss/search?q=berita+hiburan+Malaysia+filem+muzik+drama+acara&hl=ms&gl=MY&ceid=MY%3Ams",
         "rows": [
-          {
-            "title": "Arrora Salwa Sedar Tak Pandai Menyanyi, Kini Fokus Pada Bidang Lakonan - Budiey",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMm4wSS1fazM4Yy1SS05Xd2pmMWhQU21TMzZadF9nRXpwMTlsQWJJQlBUOFRuNGlpTVQ1Sk9qS2pHYjI5NDl2bDBiYVpBbzU3dFNfVG1ZQ3hKZGRFWERxZ2M2NWNqWURTekZpcE9UZXRRbUJOT0JhR0tuc0NSMXo0RVlzeFg4MjNkby12V2Z5SWkxMlJ3RWhQTg?oc=5",
-            "source": "马来西亚娱乐热点",
-            "published": "2026-12-24"
-          },
           {
             "title": "Astro 30 Showcase himpunkan lebih 50 artis di Pavilion KL Ahad ini - Astro Awani",
             "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVlQ5enNkSVBPd05PdG5HMGZUTHdmZUhSTFN3b29SX1piZTBkLXdkRWMtVlYwT2FXcENLd2FndGVaUWI4b1lramoxM3FJRFJ5Q1psbTBiMmtzM3V0dkxBTUdrNmhJTjNPNzduMTZfSmhMLWZmemtXLThPTVV0ZGstVGlGUnRNSTdQeERzLWdXWVptdUVDSFo0b0dHeWVTYlg1azFF?oc=5",
@@ -17178,13 +17256,19 @@ window.DASHBOARD_DATA = {
             "published": "2026-12-24"
           },
           {
+            "title": "Björn Again Bawa Jelajah ABBA Forever Buat Pertama Kali Ke Kuala Lumpur - Budiey",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPODliNHF2WTZwZGFkcFBxSlVQeUhTMlFpcC1ETVEwMksxSkNuMHg1bDhQLXQxeUs0QXMxS2swclVKalJiMWdndTBOUi03N2p4eEpua2lCdTRRRUFsREFWdWdpUF9KR1JmTnFxb2VOZWxjSkpFai04eFJkc3c1OEZJM29mUUVQTk16WXNlakVPVnRXeHZPdXZBdUhoUQ?oc=5",
+            "source": "马来西亚娱乐热点",
+            "published": "2026-12-24"
+          },
+          {
             "title": "\"Saya Pendek & Tak Kacak\" - Shaheizy Sam Buka Cerita - BeritaHarian.sg",
             "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR25fd1c3b05kVTc5TlhSLTZWMnl5YW9FZVpZVkJlcEZQRndWVC1WNWFUazgwazNzLTN4WkNjNk5OTnFweDBqcW1FMjFCNWxwV21LVnhQdDNBQWVoMUVyUXdwRi1fNjh3Q1Q2ZHBabWdwN3BQTU1oeHR5em82M01XNTl5Qm5DN2JaS1BuUE1sZmc2Q3RnWFE2UGVVa0luRFZfNi1JbUd5elF0T0E?oc=5",
             "source": "马来西亚娱乐热点",
             "published": "2026-12-24"
           }
         ],
-        "fetched_at": "2026-12-24 00:56:21",
+        "fetched_at": "2026-12-24 16:00:10",
         "stale": false,
         "source": "Google News RSS 搜索聚合；需点入原文核对细节",
         "evidence_status": "live"
@@ -17195,32 +17279,26 @@ window.DASHBOARD_DATA = {
         "url": "https://news.google.com/rss/search?q=%E0%B9%80%E0%B8%81%E0%B8%A1+Thailand+Game+Show+esports+%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B9%80%E0%B8%81%E0%B8%A1+Thailand+Malaysia&hl=th&gl=TH&ceid=TH%3Ath",
         "rows": [
           {
-            "title": "VALORANT x ต้าเหนิง คอสเพลย์ HUSH เอเจนท์ใหม่ เปิดตัวใน GCAxTGS 2026 - thestandard.co",
-            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPSC1LRDIyNWktREFJU2ZLd3FId0Y5eC1xVThSYTV0SFdqN3NpNnhQRWh4SWFQaFlLelZIdFpkY2JfNUxDalctRG9XX2p4N0VnU2g1MDlrSU5qRjU1TGRMWEhQckVKSW0wcTlnVHNn?oc=5",
-            "source": "东南亚游戏动态",
-            "published": "2026-12-24"
-          },
-          {
             "title": "Elementa ชวนเหล่านักสืบมาร่วมสัมผัสสีสันและความสนุกพร้อมทดลองตัวเกม Silver Palace กันที่บูธ S6 ในงาน gamescom asia x Thailand Game Show 2026 - Online Station",
             "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GRTVXdHJrQnA0eEgtdE4yOGVhRXNKSXIwZ0FJd2hUcEozZlVPOHZOOGlpZm5VZ3BFQkQwNWtWSDEzT0o3dFRHZ3dlS3p3a2ZCdy00ZjNYTWdvVzFWNzIw?oc=5",
             "source": "东南亚游戏动态",
             "published": "2026-12-24"
           },
           {
-            "title": "The Eminence in Shadow: Master of Garden เตรียมเปิดให้บริการในไทยและเวียดนาม - Thisisgame",
-            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLTNNQkstVWd5MUpiRG9UQXI3RDE4MGM3XzN3MlFKMXpTb195T2Q0QjRsekRGdm0wd1cwQlZVZ1oyTk5td2hHdC1valdxWDR0VUstdmdwNGRuM0R0NzgxZ3FqaXl4ZWk5TF9WUzZiZk9vSi1vLUI1WXVuNXZuaUsyU3RRZGxIdGNCSnBxbFJ6dmh5MWpxWGc?oc=5",
-            "source": "东南亚游戏动态",
-            "published": "2026-12-24"
-          },
-          {
-            "title": "PlayPark ตอกย้ำความเป็นผู้นำตลาดเกม SEA ขนทัพไลน์อัปความสนุก บุกงาน gamescom asia x Thailand Game Show 2026 - Online Station",
-            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mRERQdk5WeWUtRHJVeks0V3hnTnA3SGg5a1JuMkllV0w1amVVbkVZdml0SngwNUFUM1NIdWJzWThPbDFrLTRiV2ZOcmc2VTZPdXF5dHhNajdkcTBuNkhB?oc=5",
+            "title": "จากเกมยิงสู่ป๊อปคัลเจอร์ ทำไม VALORANT ถึงครองใจคนรุ่นใหม่ไทย - thestandard.co",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiMXhSZXpjcllXdi1DOE52bl9rZHJkbV9yU3NZRmpNT0R5ZnVoX041X2dyM05YaV9ITEZ2WjJqSEtBV2xaTkdNXzRWODMxbXVkVFlYLVE2OGJkaGR4ZHQ2UkQ1c01uSHREa3VCR0lR?oc=5",
             "source": "东南亚游戏动态",
             "published": "2026-12-24"
           },
           {
             "title": "Garena Free Fire ปิดฉากศึก ‘FFWS Global Finals 2026’ ที่กรุงเทพฯ - Thisisgame",
             "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNTZxZGF4T2ZLYXlfbEZIQWsxeDNmdnp2dXg3Zm0zbkRFUE9ubUQ1eUR6WFlSY3FRQVZvdGl5RmNjbEN4RmZnUFZYM0EzRjU1Tnl3ZjlmdXRnM0RqUDZpWkZRTjhVdG1XbllaTk13cmFzX0hBMnpFT3BHaDh1REZwTHRQZl9QTDl3MHBOeExjbG5PMU9BWFNRQnpR?oc=5",
+            "source": "东南亚游戏动态",
+            "published": "2026-12-24"
+          },
+          {
+            "title": "PlayPark ตอกย้ำความเป็นผู้นำตลาดเกม SEA ขนทัพไลน์อัปความสนุก บุกงาน gamescom asia x Thailand Game Show 2026 - Online Station",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mRERQdk5WeWUtRHJVeks0V3hnTnA3SGg5a1JuMkllV0w1amVVbkVZdml0SngwNUFUM1NIdWJzWThPbDFrLTRiV2ZOcmc2VTZPdXF5dHhNajdkcTBuNkhB?oc=5",
             "source": "东南亚游戏动态",
             "published": "2026-12-24"
           },
@@ -17237,13 +17315,19 @@ window.DASHBOARD_DATA = {
             "published": "2026-12-24"
           },
           {
+            "title": "‘Konami Digital Entertainment’ นำ ‘eFootball™’ เข้าร่วมจัดแสดงในงานเกมโชว์สุดยิ่งใหญ่ - เดลินิวส์",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KdnNXbDRiRUI4cXdSNWIzSTFMUU1keWI4VnI0YUVnUDFoV1RPX0FqUnNSRW5sNjUzSlhNXzlXUS1xdVl0bFVCYjE0RzhJVEZ6M19v?oc=5",
+            "source": "东南亚游戏动态",
+            "published": "2026-12-24"
+          },
+          {
             "title": "พบกับเกมสัญชาติมาเลเซียมาให้ลองกันในบูธ Malaysia pavilion ภายในงาน gamescom asia x Thailand Game Show 2026 - Online Station",
             "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBldU04ck0tWHpheFlMeC1qODh5S0tudUp4QUFNaDgxNHNpb2ZEV0hMbkxnT19kU2VhdUx6cldKeTNBT0lKQXo5bXptNkw5SmFQeWpaS0tGQ0N4SnJ1RnZqUUsxZDI?oc=5",
             "source": "东南亚游戏动态",
             "published": "2026-12-24"
           }
         ],
-        "fetched_at": "2026-12-24 00:56:21",
+        "fetched_at": "2026-12-24 16:00:10",
         "stale": false,
         "source": "Google News RSS 搜索聚合；需点入原文核对细节",
         "evidence_status": "live"
@@ -17282,15 +17366,9 @@ window.DASHBOARD_DATA = {
             "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBxYndveXJyeU0zQ3EtdDN6NktGeGhualhiUV93bDdBNHpQZGdWQzVFODNEdlh3RnhxUUo3WnNLM2JzT3ZZbXBjeWU5TGhGNGJwMko0MXYxMDRTYkVMcEtra1ZINWlDRFZ4N2g0NkI3LVNCUVJ3eEVGWjRLeUo?oc=5",
             "source": "动漫 / 漫画动态",
             "published": "2026-12-24"
-          },
-          {
-            "title": "แนะนำ 9 แอปพลิเคชัน/ช่องยูทูป สำหรับการดูอนิเมะ อ่านมังงะ ถูกลิขสิทธิ์ ฟรี! - TrueID",
-            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NWURzbEMtMkRWVFlKWTdSQmpwcDRlMnlxdjhDZmFVWm5QM2lPdzc2d2p0VEhESGllT2JtOUNKYkl4UHJCTU8yNTBURnVJS2ltc0MtaU91V29ZeG5sSHhEVm1n?oc=5",
-            "source": "动漫 / 漫画动态",
-            "published": "2026-12-24"
           }
         ],
-        "fetched_at": "2026-12-24 00:56:21",
+        "fetched_at": "2026-12-24 16:00:10",
         "stale": false,
         "source": "Google News RSS 搜索聚合；需点入原文核对细节",
         "evidence_status": "live"
@@ -17303,6 +17381,12 @@ window.DASHBOARD_DATA = {
           {
             "title": "เคาท์ดาวน์ เซ็นทรัลเวิลด์ 2027 / 2570 เที่ยวปีใหม่ คอนเสิร์ต 10 วันเต็ม - TrueID",
             "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ENmxhUnAtMF9HZGpsZ0RKRjEwUWdEZzlTN05IMUJUYVItal96dDl0Z0pFM2lLa29PeVRLUWJiYVdpVTZpYzJHbkJGc0RuSzBpNXI0Tkd5alE?oc=5",
+            "source": "演唱会 / 现场活动 · 泰国本地语",
+            "published": "2026-12-24"
+          },
+          {
+            "title": "ปีใหม่คนไทยปักหมุดพัทยา-ญี่ปุ่น ต่างชาติค้นหาเที่ยวไทยเลือกกรุงเทพฯ อันดับ 1 - posttoday",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zRzlOdEppblNPblhaSFFCUGJ4MkNFNm8zYzlVaU5Ia1lBRTJzZ3ZkeVMwbWZOREtYWHFSb2REU2ZFaXVmWWN0akFIaHhTc3k5amhLdG9B?oc=5",
             "source": "演唱会 / 现场活动 · 泰国本地语",
             "published": "2026-12-24"
           },
@@ -17341,15 +17425,9 @@ window.DASHBOARD_DATA = {
             "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBSdzVWZ2U5MzFJa1lOYUVSck9aVUw1ZWhuRmpFZ0FDNVV1VEdCVWgyeXFVNEs1WG5yS1dvOHp4UlpWVk5KUWctbzJ4YzNNY0ZiR04tUnJyX1o?oc=5",
             "source": "演唱会 / 现场活动 · 泰国本地语",
             "published": "2026-12-24"
-          },
-          {
-            "title": "กรุงเทพฯ คว้าแชมป์! ต่างชาติเที่ยวมากกว่าภูเก็ตถึง 2.4 เท่า - Time Out Worldwide",
-            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONU1meFVnc1lpdjVlZ0hUVkNhQUE5cS1tb2xRa21YS0FjSTI0OHV0aE5zWU5iUXFXZFVBVmhPV0E5NklNVzRlSXl1QVpXaHREbERNaEdfLWl6eVVHSUZYZ2llSlp3am83MmdHTWRuV0F1WC0xOHVlLVhDLTUzWlFsRFloWDkwaXZ4?oc=5",
-            "source": "演唱会 / 现场活动 · 泰国本地语",
-            "published": "2026-12-24"
           }
         ],
-        "fetched_at": "2026-12-24 00:56:21",
+        "fetched_at": "2026-12-24 16:00:10",
         "stale": false,
         "source": "Google News RSS 搜索聚合；需点入原文核对细节",
         "evidence_status": "live"
@@ -17408,7 +17486,7 @@ window.DASHBOARD_DATA = {
             "published": "2026-12-24"
           }
         ],
-        "fetched_at": "2026-12-24 00:56:21",
+        "fetched_at": "2026-12-24 16:00:10",
         "stale": false,
         "source": "Google News RSS 搜索聚合；需点入原文核对细节",
         "evidence_status": "live"
@@ -17420,7 +17498,7 @@ window.DASHBOARD_DATA = {
         "rows": [
           {
             "title": "Siti Nordiana tampil mohon maaf, ubati kecewa dengan konsert baharu - Harian Metro",
-            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObXVWVFJwaHQyRlFvYTZlOFpSRXRVOWt4eG1tNzBEOFpyNC1tV1pCY2sydWV2ZVdGeGVxVldaRlVXSWJVTzVxdVF0Nlk0dklnWHFydHBMTE9mRXBmMFVOeWlZanVyckRFLWxuTEpKQy1OeU1fSXlNQng3dlczXzA2ZGZpNlZ2M1VWdUVGWDYyaHFEREZHZVFOZTRUaVoyeWpHQXRjQnM3UEhEbHpqY2JYTUU5cWNGMmV1Nmh2Y2FzMmZIREZmcmowdUJDcFUzc0RM0gHDAUFVX3lxTE5RMmN0amtpSlpXdnRNSm1IYmJ6em84YTJZUTVnSndSNWhqYXJNeU40VUZ2Y3poaHEtU1A2QnFBRUVWeVd5NE5zTy12Z2RiWmhseVNoLURGZjBBenNBblFNdzZMR1BYOHlDZDdNdk9ybnFJWGFMTDYwV3Foa21RR1RzQXJjc0lxSEQxNHNYT3U0TllLYjk4cW1mcldieE9NendySzV1c1BMTlNiV200b0pXTEVGZkJEX0F1OE5FZGtBNmI1OA?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcnY1MEp1RkRPcFk3UXgwMzN0RkVqSEMtQ3NTaWtlOUg3SUxVZFE1Qy12R3NYX1dNZ2RFVHBzZGc4YWh1RDJBTTJZcWRQTWoyV0xFVmVKaldJVFhHTGJ1NFBIQzd4ZzdKQ2VhckJxSlVpc0VJb1cyNXhmNkRHSzBxUkR1S2NKUDB4eHE3SFFTX3E1YXhBN3FlT01EZkNWbVZzM0JxdzBZUHZ3SE9MSG5RZ0tGQzZyTUM4NVh2MGRn0gHDAUFVX3lxTE5RMmN0amtpSlpXdnRNSm1IYmJ6em84YTJZUTVnSndSNWhqYXJNeU40VUZ2Y3poaHEtU1A2QnFBRUVWeVd5NE5zTy12Z2RiWmhseVNoLURGZjBBenNBblFNdzZMR1BYOHlDZDdNdk9ybnFJWGFMTDYwV3Foa21RR1RzQXJjc0lxSEQxNHNYT3U0TllLYjk4cW1mcldieE9NendySzV1c1BMTlNiV200b0pXTEVGZkJEX0F1OE5FZGtBNmI1OA?oc=5",
             "source": "演唱会 / 现场活动 · 马来西亚本地语",
             "published": "2026-12-24"
           },
@@ -17443,8 +17521,8 @@ window.DASHBOARD_DATA = {
             "published": "2026-12-24"
           },
           {
-            "title": "Ella rancang perlahankan kerjaya seni, mahu mengaji dan bertani - Harian Metro",
-            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWFd1M2Ffc0FDWFg3WlBScF9LbE9QU09SWGNla2NZX2E0cUs0Sm1BT21VblJ2UFhIelJQWlF0V3dsQmhGLURULVFsUEVxdzVFMmFMZ0gyNEJZakxnUUROcHZFelhWOWlUVmU2aDlZM0VfNF9OZDBIUWstdHNvVnVwMDFCamdjTmE3aVpxbzhqT2VYdnBwN0dxWnVCWXN5RVphVVB6V0R6anVtY3dtVXFneE5sMl9zblEtbEptXzdlOVdtb1lGamUzQjhINNIBvgFBVV95cUxOazZ6SnFOYTVyRkFwSHh4T2p4a1FiX2d3OUVOcnJoZWl5RW1RUzNrbDY0RnlBWWxxSTBfTXVFZkpmRVREampMa1FETk4ycDVXNl9YRDJlcmU3TjVSbFNJNWZxUFF0cTlaNWszMnlWVnUwTDFWcmRjT3hkQ0d1YjJRUmtxNUdDWFZtSzRXMTltSE9BN3A4YS1wekhFVEZ1M1RNUHMtdTRoUjBoc25LUjZtVVBJRnhpcHBydHlZWEtR?oc=5",
+            "title": "Konsert Sobat Nakal satukan Padi Reborn dan GIGI Januari depan - Harian Metro",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNazJLNnRBUV9XY21NQm1ObGw4bHg1ZE43czVtZXFmVVNBb1ZiOFUya3o1MEJDc29hUEtQNnJtWjhVdTMtbzVDN3VKOG9PcVloU0Jldkt3SUJBdEtqWGRWaXRXbmhDX09mQkpldGdYSTMxb2pFRHRyT3M0M2c1UXlQRzVnU2NOMkl4aV84V3pUVEVoc2NIU1NmNHFBOEhhaGY0QXQ5ZmxwQVJ3NVN4S01CQTN1LWdnV3d30gG-AUFVX3lxTE1XQW52NDZFRHdQWnMzVHZ3UTQ3Y3hnV2NWVzdvUUYwMmViMVNIUHZUUHVrSzY3VkdKSDlqZmstbXR4eG9rQzNhNFdyTm1vRXlzZGp5U1VvRDB5ZHhVblpiSU1DTC1vMWhFVXQyaE9qQ3NaOFdndW9yTS1lUlNRTEx3WFphTGE5YXZEVXZMdnhVc3p1MHlVQ3Jtb0NfYVkzbXhfRUM1bmNKbVhvUHF3UFNtdGZnSzBTTGp2X3lSc2c?oc=5",
             "source": "演唱会 / 现场活动 · 马来西亚本地语",
             "published": "2026-12-24"
           },
@@ -17455,19 +17533,19 @@ window.DASHBOARD_DATA = {
             "published": "2026-12-24"
           },
           {
-            "title": "Rizky Febian Bawa Konsert Malam Rawan Ke Zepp Kuala Lumpur - Budiey",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV0ZqNENia0Z5YUZJSDhmN3JSX09NWjRpZ1BWZGduMS1zTjJBaEhWb1FIWnI3Wk1IWjAzMENvZkpoUzdXUlQzR2pIZjBuZFBEVHM5c0ZtRTFQWGQ0bjJiNVNxaWZvcWduT1c1TWlYeFRJcGFOcHU3eVIzcTJKV1h1d1VYZEpxZW1YclE?oc=5",
-            "source": "演唱会 / 现场活动 · 马来西亚本地语",
-            "published": "2026-12-24"
-          },
-          {
             "title": "DBKL turun kadar deposit cagaran konsert, pertunjukan pentas - Free Malaysia Today",
             "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZWpJR2hMeGhNWGFYM2FSemV3NloxUWhfRXdwUVpkdWx2YUMzeDdsWWI2aTRKUElkNUFoSEpfbmRtSVFZdk5KdEZpa1M0dnZoeFRvclVtaF91WHNZSmxtMXN6cU04Z0I1Zi13VFBBdnJyV0VjUUdmcUltb2J2alZKbDZ2TWtZaFAzY3pRaklZb3ZONUNVWmN5ODNGLU5idHRWWmRJR0hiNWpnMEdDRFBuQVlKeWM5RXNkc2c2NndvOG52cl8wTFRBLQ?oc=5",
             "source": "演唱会 / 现场活动 · 马来西亚本地语",
             "published": "2026-12-24"
+          },
+          {
+            "title": "Rizky Febian Bawa Konsert Malam Rawan Ke Zepp Kuala Lumpur - Budiey",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV0ZqNENia0Z5YUZJSDhmN3JSX09NWjRpZ1BWZGduMS1zTjJBaEhWb1FIWnI3Wk1IWjAzMENvZkpoUzdXUlQzR2pIZjBuZFBEVHM5c0ZtRTFQWGQ0bjJiNVNxaWZvcWduT1c1TWlYeFRJcGFOcHU3eVIzcTJKV1h1d1VYZEpxZW1YclE?oc=5",
+            "source": "演唱会 / 现场活动 · 马来西亚本地语",
+            "published": "2026-12-24"
           }
         ],
-        "fetched_at": "2026-12-24 00:56:21",
+        "fetched_at": "2026-12-24 16:00:10",
         "stale": false,
         "source": "Google News RSS 搜索聚合；需点入原文核对细节",
         "evidence_status": "live"
@@ -17484,6 +17562,12 @@ window.DASHBOARD_DATA = {
             "published": "2026-12-24"
           },
           {
+            "title": "Best things to do in KL & PJ this November 2026: Exhibitions, concerts, food events and more - Lifestyle Asia Hong Kong",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZXZMVkNKZTI2XzI1Y3RtM3QzYmRBLTJIYVNCSUMzZmlQc0RFSU9lWWRUSXAxWmZfbnRmd0RDVElzcE5VemdpcTk5RnBYcEhSdmpBOFM5UjlWY2otd2Nqb08yd1g5YXpURXN0NkhKaGUtd1owSWJQLVljc2o1aTd3SkhzbHNVVFM1bWpSSG1YLXBjbklGd2dHdW1KQ1FYVFNmbmJvMS1walh1eldlYWJlNlNJRU1jQW95cTZsV3pkdHJQd085aDlaRdIBzgFBVV95cUxOWFZOYy1reThBcnZtUDgzRk50NGhldV9WQ096bDNFMlhyOTdWLXNlUVUyVHcwalJuelNtbEFaNXdzMjBsUTRsaUVmM2xxQk5MTllENE50bGdjMXJKQ3FxV3VYZXJOUzNVbVk3QkkzSnlPZm1EODE0dUFoTmN5NmlIVkxYVDN4YmVMMHpmb2ZwWGI3WEo2Q0Z0WFEySXVTRnFFeHg4bGdDbFcyNEFrcm13NUN3SlQ0SHI4R2ZETklRbTFhV3RxWDhNSEUtTFFTQQ?oc=5",
+            "source": "演唱会 / 现场活动 · 马来西亚英文源",
+            "published": "2026-12-24"
+          },
+          {
             "title": "My Chemical Romance concert tour in Malaysia from Nov 19-20 – Rapid KL issues travel advisory for commuters - Paul Tan's Automotive News",
             "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdEk0MC1NTnBOajBEdnd5UjVHXzRjb3BYZ1hpR25VZVY3MmRMbnVJeWFzVUJpSUF6M2N1YzJiNkh2S0J1ZGNYRENqRlVSRXd4dlRiaFRHQUFyRER1TEotOVFMckxJOS1lUmY5S0RQWE5zRk5OZnQ0SnlaQzFXekJ4dFllcTFfd1BsVGFFRGhB?oc=5",
             "source": "演唱会 / 现场活动 · 马来西亚英文源",
@@ -17496,8 +17580,8 @@ window.DASHBOARD_DATA = {
             "published": "2026-12-24"
           },
           {
-            "title": "Best things to do in KL & PJ this November 2026: Exhibitions, concerts, food events and more - Lifestyle Asia Hong Kong",
-            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZXZMVkNKZTI2XzI1Y3RtM3QzYmRBLTJIYVNCSUMzZmlQc0RFSU9lWWRUSXAxWmZfbnRmd0RDVElzcE5VemdpcTk5RnBYcEhSdmpBOFM5UjlWY2otd2Nqb08yd1g5YXpURXN0NkhKaGUtd1owSWJQLVljc2o1aTd3SkhzbHNVVFM1bWpSSG1YLXBjbklGd2dHdW1KQ1FYVFNmbmJvMS1walh1eldlYWJlNlNJRU1jQW95cTZsV3pkdHJQd085aDlaRdIBzgFBVV95cUxOWFZOYy1reThBcnZtUDgzRk50NGhldV9WQ096bDNFMlhyOTdWLXNlUVUyVHcwalJuelNtbEFaNXdzMjBsUTRsaUVmM2xxQk5MTllENE50bGdjMXJKQ3FxV3VYZXJOUzNVbVk3QkkzSnlPZm1EODE0dUFoTmN5NmlIVkxYVDN4YmVMMHpmb2ZwWGI3WEo2Q0Z0WFEySXVTRnFFeHg4bGdDbFcyNEFrcm13NUN3SlQ0SHI4R2ZETklRbTFhV3RxWDhNSEUtTFFTQQ?oc=5",
+            "title": "NCT 127 Adds Kuala Lumpur To Their World Tour In January 2027 - SAYS",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTE45cVBURGs1LWwwVGJ0MEhkUUVyX1IzaFd5Nmx1SEVNRjhUbnRxRmNPTGgyblgxTnFWMlptOGIybzJtSDVzNkc5emhxNFYyMXMxN2RYSkoweDFVS0xHZ2s0NU9HMklmdldXZ3lGT05McWFhUlUxNWVJcXNoZExvVnliOGxOcDFpWjBRSkVsbEZZNU42NmhjcDRESQ?oc=5",
             "source": "演唱会 / 现场活动 · 马来西亚英文源",
             "published": "2026-12-24"
           },
@@ -17508,25 +17592,19 @@ window.DASHBOARD_DATA = {
             "published": "2026-12-24"
           },
           {
-            "title": "NCT 127 Adds Kuala Lumpur To Their World Tour In January 2027 - SAYS",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTE45cVBURGs1LWwwVGJ0MEhkUUVyX1IzaFd5Nmx1SEVNRjhUbnRxRmNPTGgyblgxTnFWMlptOGIybzJtSDVzNkc5emhxNFYyMXMxN2RYSkoweDFVS0xHZ2s0NU9HMklmdldXZ3lGT05McWFhUlUxNWVJcXNoZExvVnliOGxOcDFpWjBRSkVsbEZZNU42NmhjcDRESQ?oc=5",
-            "source": "演唱会 / 现场活动 · 马来西亚英文源",
-            "published": "2026-12-24"
-          },
-          {
             "title": "Tickets for BIGBANG, 9 January 2027 — TM Stadium Nasional, Kuala Lumpur - KarloBag.eu",
             "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUmdPbzJGa0JRWVE2TUJ1NlJFdHFVTlItNjQxRVd2VVBETlNjOWt0cHRFNUJpZWZnMDlWR3gzWjRkMGVEQlRseU9MUjNIOW5Ja0FJZlpjT3RKeFJfUkEtYTNWYVBZNl9DdFBLQW5jQnRZeGxHbFlsZXNlaHFCcjNxLUhYbE5sc25pSzdFSkVTX09jMHFqQlNRWUFhaHVsdDhOMDBjcnJR?oc=5",
             "source": "演唱会 / 现场活动 · 马来西亚英文源",
             "published": "2026-12-24"
           },
           {
-            "title": "Katseye skips Malaysia, heads to Singapore and Bangkok instead for The Wildworld Tour - Lifestyle Asia Hong Kong",
-            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOEJuN2V0UUFta210ZnQ5VlB0NWg1TzJVTVJzQ1d0VVRqTUFkNEVzSWNXUDN3UzkxWnFQMjJWSFZvNVRQUFRyN1hjMTdPaGxXQXhGOU5vSlhTMTRQLTZ6Zk5ZdmRxQVZ5dVFRVUJubmlqTHZzSG9TS212TUhBZjdyUDVqWVNuamlTck12M2M2TTI0aEpjdGpoeXg0eFZzUm11djhVUXEwMXJJdkkwXzNac3JLUUNTdHpZTTE3ajhQbl9qQ0xVbFd6anVOd0lNamPSAdQBQVVfeXFMT2J6cFdRbG52bV9vTkJIY1N3SEFTdjcwTnlaSEU0eDFMd2xkN1ZkeUdpLW1FajdhNUJCOHpWLS1fRFVoRW5DRExxZ3pwaHgyQkwyYm51c3Jwb2FTZXI1ZWZHbHB3S1M2RFlsZ01QTE9naTFEWERCbjJFQWNBbm1UcV92QkVxVU53MEdWWmVRSWZ5TGtDUmFWcm5zcF9BUlFETW15VDVuQ1IwdHo5OUkzQU5GcDhSNWVrc0hLTTQyQ05TeGYzQnR1MV9SRTBfZHVOc0tPc1A?oc=5",
+            "title": "Babymonster set for Kuala Lumpur concert this November - The Sun Malaysia",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQODY1OFJMRkFjem9HQTZBWVlaWDNNQzhST3pmR1BLcHBLN3pjWF9PbVRqeVVuOXh4TndOaXVIZDV0Tk1mQ215NjZxNVZOQXhBSW9TM0hnSmJJZTdPaER0UVZpY3VwdVlwdjJqa2dIWlNCU09jNVZCdmlUUk5LMFJpSg?oc=5",
             "source": "演唱会 / 现场活动 · 马来西亚英文源",
             "published": "2026-12-24"
           }
         ],
-        "fetched_at": "2026-12-24 00:56:21",
+        "fetched_at": "2026-12-24 16:00:10",
         "stale": false,
         "source": "Google News RSS 搜索聚合；需点入原文核对细节",
         "evidence_status": "live"
@@ -17538,6 +17616,12 @@ window.DASHBOARD_DATA = {
         {
           "title": "เคาท์ดาวน์ เซ็นทรัลเวิลด์ 2027 / 2570 เที่ยวปีใหม่ คอนเสิร์ต 10 วันเต็ม - TrueID",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ENmxhUnAtMF9HZGpsZ0RKRjEwUWdEZzlTN05IMUJUYVItal96dDl0Z0pFM2lLa29PeVRLUWJiYVdpVTZpYzJHbkJGc0RuSzBpNXI0Tkd5alE?oc=5",
+          "source": "演唱会 / 现场活动 · 泰国本地语",
+          "published": "2026-12-24"
+        },
+        {
+          "title": "ปีใหม่คนไทยปักหมุดพัทยา-ญี่ปุ่น ต่างชาติค้นหาเที่ยวไทยเลือกกรุงเทพฯ อันดับ 1 - posttoday",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zRzlOdEppblNPblhaSFFCUGJ4MkNFNm8zYzlVaU5Ia1lBRTJzZ3ZkeVMwbWZOREtYWHFSb2REU2ZFaXVmWWN0akFIaHhTc3k5amhLdG9B?oc=5",
           "source": "演唱会 / 现场活动 · 泰国本地语",
           "published": "2026-12-24"
         },
@@ -17574,12 +17658,6 @@ window.DASHBOARD_DATA = {
         {
           "title": "เคาท์ดาวน์ ไอคอนสยาม 2027 / 2570 ปีใหม่ ดูพลุ คอนเสิร์ต เข้าฟรี! - TrueID",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBSdzVWZ2U5MzFJa1lOYUVSck9aVUw1ZWhuRmpFZ0FDNVV1VEdCVWgyeXFVNEs1WG5yS1dvOHp4UlpWVk5KUWctbzJ4YzNNY0ZiR04tUnJyX1o?oc=5",
-          "source": "演唱会 / 现场活动 · 泰国本地语",
-          "published": "2026-12-24"
-        },
-        {
-          "title": "กรุงเทพฯ คว้าแชมป์! ต่างชาติเที่ยวมากกว่าภูเก็ตถึง 2.4 เท่า - Time Out Worldwide",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONU1meFVnc1lpdjVlZ0hUVkNhQUE5cS1tb2xRa21YS0FjSTI0OHV0aE5zWU5iUXFXZFVBVmhPV0E5NklNVzRlSXl1QVpXaHREbERNaEdfLWl6eVVHSUZYZ2llSlp3am83MmdHTWRuV0F1WC0xOHVlLVhDLTUzWlFsRFloWDkwaXZ4?oc=5",
           "source": "演唱会 / 现场活动 · 泰国本地语",
           "published": "2026-12-24"
         },
@@ -17632,7 +17710,7 @@ window.DASHBOARD_DATA = {
           "published": "2026-12-24"
         }
       ],
-      "fetched_at": "2026-12-24 00:56:21",
+      "fetched_at": "2026-12-24 16:00:10",
       "stale": false,
       "source": "Google News RSS 本地语言与英文搜索结果；文章发布时间不代表活动日期"
     },
@@ -17641,7 +17719,7 @@ window.DASHBOARD_DATA = {
       "rows": [
         {
           "title": "Siti Nordiana tampil mohon maaf, ubati kecewa dengan konsert baharu - Harian Metro",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObXVWVFJwaHQyRlFvYTZlOFpSRXRVOWt4eG1tNzBEOFpyNC1tV1pCY2sydWV2ZVdGeGVxVldaRlVXSWJVTzVxdVF0Nlk0dklnWHFydHBMTE9mRXBmMFVOeWlZanVyckRFLWxuTEpKQy1OeU1fSXlNQng3dlczXzA2ZGZpNlZ2M1VWdUVGWDYyaHFEREZHZVFOZTRUaVoyeWpHQXRjQnM3UEhEbHpqY2JYTUU5cWNGMmV1Nmh2Y2FzMmZIREZmcmowdUJDcFUzc0RM0gHDAUFVX3lxTE5RMmN0amtpSlpXdnRNSm1IYmJ6em84YTJZUTVnSndSNWhqYXJNeU40VUZ2Y3poaHEtU1A2QnFBRUVWeVd5NE5zTy12Z2RiWmhseVNoLURGZjBBenNBblFNdzZMR1BYOHlDZDdNdk9ybnFJWGFMTDYwV3Foa21RR1RzQXJjc0lxSEQxNHNYT3U0TllLYjk4cW1mcldieE9NendySzV1c1BMTlNiV200b0pXTEVGZkJEX0F1OE5FZGtBNmI1OA?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcnY1MEp1RkRPcFk3UXgwMzN0RkVqSEMtQ3NTaWtlOUg3SUxVZFE1Qy12R3NYX1dNZ2RFVHBzZGc4YWh1RDJBTTJZcWRQTWoyV0xFVmVKaldJVFhHTGJ1NFBIQzd4ZzdKQ2VhckJxSlVpc0VJb1cyNXhmNkRHSzBxUkR1S2NKUDB4eHE3SFFTX3E1YXhBN3FlT01EZkNWbVZzM0JxdzBZUHZ3SE9MSG5RZ0tGQzZyTUM4NVh2MGRn0gHDAUFVX3lxTE5RMmN0amtpSlpXdnRNSm1IYmJ6em84YTJZUTVnSndSNWhqYXJNeU40VUZ2Y3poaHEtU1A2QnFBRUVWeVd5NE5zTy12Z2RiWmhseVNoLURGZjBBenNBblFNdzZMR1BYOHlDZDdNdk9ybnFJWGFMTDYwV3Foa21RR1RzQXJjc0lxSEQxNHNYT3U0TllLYjk4cW1mcldieE9NendySzV1c1BMTlNiV200b0pXTEVGZkJEX0F1OE5FZGtBNmI1OA?oc=5",
           "source": "演唱会 / 现场活动 · 马来西亚本地语",
           "published": "2026-12-24"
         },
@@ -17664,8 +17742,8 @@ window.DASHBOARD_DATA = {
           "published": "2026-12-24"
         },
         {
-          "title": "Ella rancang perlahankan kerjaya seni, mahu mengaji dan bertani - Harian Metro",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWFd1M2Ffc0FDWFg3WlBScF9LbE9QU09SWGNla2NZX2E0cUs0Sm1BT21VblJ2UFhIelJQWlF0V3dsQmhGLURULVFsUEVxdzVFMmFMZ0gyNEJZakxnUUROcHZFelhWOWlUVmU2aDlZM0VfNF9OZDBIUWstdHNvVnVwMDFCamdjTmE3aVpxbzhqT2VYdnBwN0dxWnVCWXN5RVphVVB6V0R6anVtY3dtVXFneE5sMl9zblEtbEptXzdlOVdtb1lGamUzQjhINNIBvgFBVV95cUxOazZ6SnFOYTVyRkFwSHh4T2p4a1FiX2d3OUVOcnJoZWl5RW1RUzNrbDY0RnlBWWxxSTBfTXVFZkpmRVREampMa1FETk4ycDVXNl9YRDJlcmU3TjVSbFNJNWZxUFF0cTlaNWszMnlWVnUwTDFWcmRjT3hkQ0d1YjJRUmtxNUdDWFZtSzRXMTltSE9BN3A4YS1wekhFVEZ1M1RNUHMtdTRoUjBoc25LUjZtVVBJRnhpcHBydHlZWEtR?oc=5",
+          "title": "Konsert Sobat Nakal satukan Padi Reborn dan GIGI Januari depan - Harian Metro",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNazJLNnRBUV9XY21NQm1ObGw4bHg1ZE43czVtZXFmVVNBb1ZiOFUya3o1MEJDc29hUEtQNnJtWjhVdTMtbzVDN3VKOG9PcVloU0Jldkt3SUJBdEtqWGRWaXRXbmhDX09mQkpldGdYSTMxb2pFRHRyT3M0M2c1UXlQRzVnU2NOMkl4aV84V3pUVEVoc2NIU1NmNHFBOEhhaGY0QXQ5ZmxwQVJ3NVN4S01CQTN1LWdnV3d30gG-AUFVX3lxTE1XQW52NDZFRHdQWnMzVHZ3UTQ3Y3hnV2NWVzdvUUYwMmViMVNIUHZUUHVrSzY3VkdKSDlqZmstbXR4eG9rQzNhNFdyTm1vRXlzZGp5U1VvRDB5ZHhVblpiSU1DTC1vMWhFVXQyaE9qQ3NaOFdndW9yTS1lUlNRTEx3WFphTGE5YXZEVXZMdnhVc3p1MHlVQ3Jtb0NfYVkzbXhfRUM1bmNKbVhvUHF3UFNtdGZnSzBTTGp2X3lSc2c?oc=5",
           "source": "演唱会 / 现场活动 · 马来西亚本地语",
           "published": "2026-12-24"
         },
@@ -17676,20 +17754,26 @@ window.DASHBOARD_DATA = {
           "published": "2026-12-24"
         },
         {
-          "title": "Rizky Febian Bawa Konsert Malam Rawan Ke Zepp Kuala Lumpur - Budiey",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV0ZqNENia0Z5YUZJSDhmN3JSX09NWjRpZ1BWZGduMS1zTjJBaEhWb1FIWnI3Wk1IWjAzMENvZkpoUzdXUlQzR2pIZjBuZFBEVHM5c0ZtRTFQWGQ0bjJiNVNxaWZvcWduT1c1TWlYeFRJcGFOcHU3eVIzcTJKV1h1d1VYZEpxZW1YclE?oc=5",
-          "source": "演唱会 / 现场活动 · 马来西亚本地语",
-          "published": "2026-12-24"
-        },
-        {
           "title": "DBKL turun kadar deposit cagaran konsert, pertunjukan pentas - Free Malaysia Today",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZWpJR2hMeGhNWGFYM2FSemV3NloxUWhfRXdwUVpkdWx2YUMzeDdsWWI2aTRKUElkNUFoSEpfbmRtSVFZdk5KdEZpa1M0dnZoeFRvclVtaF91WHNZSmxtMXN6cU04Z0I1Zi13VFBBdnJyV0VjUUdmcUltb2J2alZKbDZ2TWtZaFAzY3pRaklZb3ZONUNVWmN5ODNGLU5idHRWWmRJR0hiNWpnMEdDRFBuQVlKeWM5RXNkc2c2NndvOG52cl8wTFRBLQ?oc=5",
           "source": "演唱会 / 现场活动 · 马来西亚本地语",
           "published": "2026-12-24"
         },
         {
+          "title": "Rizky Febian Bawa Konsert Malam Rawan Ke Zepp Kuala Lumpur - Budiey",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV0ZqNENia0Z5YUZJSDhmN3JSX09NWjRpZ1BWZGduMS1zTjJBaEhWb1FIWnI3Wk1IWjAzMENvZkpoUzdXUlQzR2pIZjBuZFBEVHM5c0ZtRTFQWGQ0bjJiNVNxaWZvcWduT1c1TWlYeFRJcGFOcHU3eVIzcTJKV1h1d1VYZEpxZW1YclE?oc=5",
+          "source": "演唱会 / 现场活动 · 马来西亚本地语",
+          "published": "2026-12-24"
+        },
+        {
           "title": "EXO’s Kai and Sehun to bring Silent City fancon tour to Kuala Lumpur - Yahoo",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1RRG43MnA1TVRwMHQ2OXBJYUtGQ0JfY3A2bGs5b2UxT2xrM0Jhd28wZndVajRvUXhZNk9ORDF2Z2hGU0pwYklqbzBta0ZpN05Tc2JhVmpVOFNaNFRKazczTEVuNGwwaDdFNU52SFNOc000YzRZRmpqMXhseWhUQQ?oc=5",
+          "source": "演唱会 / 现场活动 · 马来西亚英文源",
+          "published": "2026-12-24"
+        },
+        {
+          "title": "Best things to do in KL & PJ this November 2026: Exhibitions, concerts, food events and more - Lifestyle Asia Hong Kong",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZXZMVkNKZTI2XzI1Y3RtM3QzYmRBLTJIYVNCSUMzZmlQc0RFSU9lWWRUSXAxWmZfbnRmd0RDVElzcE5VemdpcTk5RnBYcEhSdmpBOFM5UjlWY2otd2Nqb08yd1g5YXpURXN0NkhKaGUtd1owSWJQLVljc2o1aTd3SkhzbHNVVFM1bWpSSG1YLXBjbklGd2dHdW1KQ1FYVFNmbmJvMS1walh1eldlYWJlNlNJRU1jQW95cTZsV3pkdHJQd085aDlaRdIBzgFBVV95cUxOWFZOYy1reThBcnZtUDgzRk50NGhldV9WQ096bDNFMlhyOTdWLXNlUVUyVHcwalJuelNtbEFaNXdzMjBsUTRsaUVmM2xxQk5MTllENE50bGdjMXJKQ3FxV3VYZXJOUzNVbVk3QkkzSnlPZm1EODE0dUFoTmN5NmlIVkxYVDN4YmVMMHpmb2ZwWGI3WEo2Q0Z0WFEySXVTRnFFeHg4bGdDbFcyNEFrcm13NUN3SlQ0SHI4R2ZETklRbTFhV3RxWDhNSEUtTFFTQQ?oc=5",
           "source": "演唱会 / 现场活动 · 马来西亚英文源",
           "published": "2026-12-24"
         },
@@ -17706,8 +17790,8 @@ window.DASHBOARD_DATA = {
           "published": "2026-12-24"
         },
         {
-          "title": "Best things to do in KL & PJ this November 2026: Exhibitions, concerts, food events and more - Lifestyle Asia Hong Kong",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZXZMVkNKZTI2XzI1Y3RtM3QzYmRBLTJIYVNCSUMzZmlQc0RFSU9lWWRUSXAxWmZfbnRmd0RDVElzcE5VemdpcTk5RnBYcEhSdmpBOFM5UjlWY2otd2Nqb08yd1g5YXpURXN0NkhKaGUtd1owSWJQLVljc2o1aTd3SkhzbHNVVFM1bWpSSG1YLXBjbklGd2dHdW1KQ1FYVFNmbmJvMS1walh1eldlYWJlNlNJRU1jQW95cTZsV3pkdHJQd085aDlaRdIBzgFBVV95cUxOWFZOYy1reThBcnZtUDgzRk50NGhldV9WQ096bDNFMlhyOTdWLXNlUVUyVHcwalJuelNtbEFaNXdzMjBsUTRsaUVmM2xxQk5MTllENE50bGdjMXJKQ3FxV3VYZXJOUzNVbVk3QkkzSnlPZm1EODE0dUFoTmN5NmlIVkxYVDN4YmVMMHpmb2ZwWGI3WEo2Q0Z0WFEySXVTRnFFeHg4bGdDbFcyNEFrcm13NUN3SlQ0SHI4R2ZETklRbTFhV3RxWDhNSEUtTFFTQQ?oc=5",
+          "title": "NCT 127 Adds Kuala Lumpur To Their World Tour In January 2027 - SAYS",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTE45cVBURGs1LWwwVGJ0MEhkUUVyX1IzaFd5Nmx1SEVNRjhUbnRxRmNPTGgyblgxTnFWMlptOGIybzJtSDVzNkc5emhxNFYyMXMxN2RYSkoweDFVS0xHZ2s0NU9HMklmdldXZ3lGT05McWFhUlUxNWVJcXNoZExvVnliOGxOcDFpWjBRSkVsbEZZNU42NmhjcDRESQ?oc=5",
           "source": "演唱会 / 现场活动 · 马来西亚英文源",
           "published": "2026-12-24"
         },
@@ -17718,25 +17802,19 @@ window.DASHBOARD_DATA = {
           "published": "2026-12-24"
         },
         {
-          "title": "NCT 127 Adds Kuala Lumpur To Their World Tour In January 2027 - SAYS",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTE45cVBURGs1LWwwVGJ0MEhkUUVyX1IzaFd5Nmx1SEVNRjhUbnRxRmNPTGgyblgxTnFWMlptOGIybzJtSDVzNkc5emhxNFYyMXMxN2RYSkoweDFVS0xHZ2s0NU9HMklmdldXZ3lGT05McWFhUlUxNWVJcXNoZExvVnliOGxOcDFpWjBRSkVsbEZZNU42NmhjcDRESQ?oc=5",
-          "source": "演唱会 / 现场活动 · 马来西亚英文源",
-          "published": "2026-12-24"
-        },
-        {
           "title": "Tickets for BIGBANG, 9 January 2027 — TM Stadium Nasional, Kuala Lumpur - KarloBag.eu",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUmdPbzJGa0JRWVE2TUJ1NlJFdHFVTlItNjQxRVd2VVBETlNjOWt0cHRFNUJpZWZnMDlWR3gzWjRkMGVEQlRseU9MUjNIOW5Ja0FJZlpjT3RKeFJfUkEtYTNWYVBZNl9DdFBLQW5jQnRZeGxHbFlsZXNlaHFCcjNxLUhYbE5sc25pSzdFSkVTX09jMHFqQlNRWUFhaHVsdDhOMDBjcnJR?oc=5",
           "source": "演唱会 / 现场活动 · 马来西亚英文源",
           "published": "2026-12-24"
         },
         {
-          "title": "Katseye skips Malaysia, heads to Singapore and Bangkok instead for The Wildworld Tour - Lifestyle Asia Hong Kong",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOEJuN2V0UUFta210ZnQ5VlB0NWg1TzJVTVJzQ1d0VVRqTUFkNEVzSWNXUDN3UzkxWnFQMjJWSFZvNVRQUFRyN1hjMTdPaGxXQXhGOU5vSlhTMTRQLTZ6Zk5ZdmRxQVZ5dVFRVUJubmlqTHZzSG9TS212TUhBZjdyUDVqWVNuamlTck12M2M2TTI0aEpjdGpoeXg0eFZzUm11djhVUXEwMXJJdkkwXzNac3JLUUNTdHpZTTE3ajhQbl9qQ0xVbFd6anVOd0lNamPSAdQBQVVfeXFMT2J6cFdRbG52bV9vTkJIY1N3SEFTdjcwTnlaSEU0eDFMd2xkN1ZkeUdpLW1FajdhNUJCOHpWLS1fRFVoRW5DRExxZ3pwaHgyQkwyYm51c3Jwb2FTZXI1ZWZHbHB3S1M2RFlsZ01QTE9naTFEWERCbjJFQWNBbm1UcV92QkVxVU53MEdWWmVRSWZ5TGtDUmFWcm5zcF9BUlFETW15VDVuQ1IwdHo5OUkzQU5GcDhSNWVrc0hLTTQyQ05TeGYzQnR1MV9SRTBfZHVOc0tPc1A?oc=5",
+          "title": "Babymonster set for Kuala Lumpur concert this November - The Sun Malaysia",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQODY1OFJMRkFjem9HQTZBWVlaWDNNQzhST3pmR1BLcHBLN3pjWF9PbVRqeVVuOXh4TndOaXVIZDV0Tk1mQ215NjZxNVZOQXhBSW9TM0hnSmJJZTdPaER0UVZpY3VwdVlwdjJqa2dIWlNCU09jNVZCdmlUUk5LMFJpSg?oc=5",
           "source": "演唱会 / 现场活动 · 马来西亚英文源",
           "published": "2026-12-24"
         }
       ],
-      "fetched_at": "2026-12-24 00:56:21",
+      "fetched_at": "2026-12-24 16:00:10",
       "stale": false,
       "source": "Google News RSS 本地语言与英文搜索结果；文章发布时间不代表活动日期"
     },
@@ -17744,14 +17822,14 @@ window.DASHBOARD_DATA = {
       "label": "泰马娱乐热点与游戏 / 动漫动态",
       "rows": [
         {
-          "title": "รักแห่งสยาม the musicalละครเวทีตำนานความรักให้กลับมาอีกครั้ง - TrueID InTrend",
-          "url": "https://news.google.com/rss/articles/CBMitwVBVV95cUxPWm4yMFBlQ3BFTG5RQVdJN1JpZmdDU3c0YzBZNElSZy1CdFFoMTRobkJObE1PNHZHN3o2b1FzcjAtVDRMYzZmemNvamJ0R0t5SHliVGdiVVBEYnd0cEwyV2ZtMnJTZV95SG5wQ2RxMnJtNmJOOHl1dDBJN2NWcGI4OExuVDd2aE1rSUY0dzhDaFp6YTNiMHJ5Q2s1ZUFrbl8zZy1BNFV0UU5paDgzY2dEelRKSlQ2NDRRdzZBQklHaFlabG80UHdxS0lHUGRrMTBZaFU0OFNuT3FCZG9Ea3pBOFUzSTlrZERMeVgzVUZhMmVUaDZORlMyYmU3OXJkSnNncF9NNjg2YUpyb0VfeW1ERkVsczM4VHRXUmNMdmtveUR1NkkyZWpwWmM3Zmh1WHdjaF81MXBwVWhVemJFcTZZV1hHY3h3aUZXYUwwSC00SzFkejNDMDVIMk9EbC1YelgxbE03NnlkcFUzeVg1c21MYWdwbFg3WUU0T25IM0lfeHJRUVFHNThDcF9oTndjRWw5WnRkb1hfaGhNSUgzcGJOTzRKTzVrZ2xTb0h3aU9ibW10Zk5uNXJWcVVFSkJ5UUJ4LWJhclowamVQaHNCeHMzcVhGNmw3V3FJbVhOZ2RoZFgyT0hFYTZ5V2l2ZzZwREZQR002NTl3c1lIdFp2UGF3RnhNQVJRZ1J3VllXamJEMndoT0Y3YXBPdDVYLTZET2lSc1RTR1VsalFiZmk3aHFDcm1SUEliMjA5ZEJXYUg1bHFSOGVTcENaWko4OWc5RmlNSHNKdEtMMDlwaFJhNmF6SEVKY3B2bm9idnRNRjl0bzJGT3ZIaWV0MUl2ZVBub3otTHpmZGpVRElaeEtfTHV3dUtZazB3Zm96dHkxbkNfcVJpUnNmOEQwTGtaY1Q4dlU1dkFERU5nTQ?oc=5",
+          "title": "เสียงกรี๊ดลั่นโรง! ธรรม-แม็ค จัดเต็มเพลงประกอบซีรีส์ จุดจีบสายมู - ททบ. 5",
+          "url": "https://news.google.com/rss/articles/CBMilwZBVV95cUxPdEVqMUx3QklzR2RFMnR5VEFFNm5lOEZ5aWw4eV9ZaEVVNzZaOGJZdkVLVUFGOTZIUHlsZjhFaGJSSzZDMjRhSHZScWhSUHBiLWtSWTJWekg3ZUY3cUQ0RU9RcmI0aVl5SHVJTlczNjhaRmZBc1J6bjdkbGxZdVpGUVFjbXpJUFhoVUlDTklocjBCZ3RkbFBzcFg2OVVNVlE0dTl1QS14R0RUclJTUkEwMlRPV3lXNmlGUXBRbUhzdVA4eC1iRGQzUGlza2czME5RUEN0LWphaEc2RE5tV2RBUW1rN1NpSmZ0OENLVTFjYnZNQkF3Q3dwYVRkSUhTeE1vN3pUQ3N2ZXh2Zmg3eGVULWFZa2xhUlRUV0NXSEMtRVFuVV9ZUDd2U2VkRDRFMFZfYkp1Vms1Uy1xZ1NYWC1PZThPVHVKQ2lUSmNTM1Z5M25ob2xnZUh4QVhrbEEtUjJpQXdVM3Z5LTV6dHJJVXVsdmRCRmlrd25Jc2xYdWd6NXhqcmM4bE9zd2wwRDhQd25BZUNFbVpZc1cyOGNaRWZaVG9xSUNvdkZyTUpKMDFTUnA0Tld3OTN1aENOWUZ1bkpudnRIVVY3QllGTFQyRmlieDFoRDdCSmN3cTBtZGlMbWRaVHJxMW12OVREVXJZWnNOOTR0TXpKUXZ4UDBFeEJpU3JWYmRycXpaYVQzdm5RdEdUeVItSEE2Q1JCd094Y2Y5SUJ4eVJnMk9kNV9EcTdOeTZ3UVRHZEFLeEJkV09LYW9UTXYxTnVKQTM2WDlyaHl2Z090aU1kczZEYkgtWDEway1FVHJacFlLdHFmM0lyb3Y0UThSeG1fS09KdXVvVy1wSnJPTnBlcmxLZXlrbDZFRi0yeUotclcyUHVmQnhSaG5sZllvYWJhTVNaLXg1LWhoU2k0dEdiNy00VDJlY1I3aVdKQ0dBekpsTnVMWjRfaWU5R2x1ZjhLaXBtOWNoX3hZUnNJdUx1NTJKdU9ac2ptWDlPS2NDWE14eE45a2gtNFdVdjYwZk9lMmVDZDJrS2hMWWk5M01Uaw?oc=5",
           "source": "泰国娱乐热点",
           "published": "2026-12-24"
         },
         {
-          "title": "เสียงกรี๊ดลั่นโรง! ธรรม-แม็ค จัดเต็มเพลงประกอบซีรีส์ จุดจีบสายมู - ททบ. 5",
-          "url": "https://news.google.com/rss/articles/CBMilwZBVV95cUxPdEVqMUx3QklzR2RFMnR5VEFFNm5lOEZ5aWw4eV9ZaEVVNzZaOGJZdkVLVUFGOTZIUHlsZjhFaGJSSzZDMjRhSHZScWhSUHBiLWtSWTJWekg3ZUY3cUQ0RU9RcmI0aVl5SHVJTlczNjhaRmZBc1J6bjdkbGxZdVpGUVFjbXpJUFhoVUlDTklocjBCZ3RkbFBzcFg2OVVNVlE0dTl1QS14R0RUclJTUkEwMlRPV3lXNmlGUXBRbUhzdVA4eC1iRGQzUGlza2czME5RUEN0LWphaEc2RE5tV2RBUW1rN1NpSmZ0OENLVTFjYnZNQkF3Q3dwYVRkSUhTeE1vN3pUQ3N2ZXh2Zmg3eGVULWFZa2xhUlRUV0NXSEMtRVFuVV9ZUDd2U2VkRDRFMFZfYkp1Vms1Uy1xZ1NYWC1PZThPVHVKQ2lUSmNTM1Z5M25ob2xnZUh4QVhrbEEtUjJpQXdVM3Z5LTV6dHJJVXVsdmRCRmlrd25Jc2xYdWd6NXhqcmM4bE9zd2wwRDhQd25BZUNFbVpZc1cyOGNaRWZaVG9xSUNvdkZyTUpKMDFTUnA0Tld3OTN1aENOWUZ1bkpudnRIVVY3QllGTFQyRmlieDFoRDdCSmN3cTBtZGlMbWRaVHJxMW12OVREVXJZWnNOOTR0TXpKUXZ4UDBFeEJpU3JWYmRycXpaYVQzdm5RdEdUeVItSEE2Q1JCd094Y2Y5SUJ4eVJnMk9kNV9EcTdOeTZ3UVRHZEFLeEJkV09LYW9UTXYxTnVKQTM2WDlyaHl2Z090aU1kczZEYkgtWDEway1FVHJacFlLdHFmM0lyb3Y0UThSeG1fS09KdXVvVy1wSnJPTnBlcmxLZXlrbDZFRi0yeUotclcyUHVmQnhSaG5sZllvYWJhTVNaLXg1LWhoU2k0dEdiNy00VDJlY1I3aVdKQ0dBekpsTnVMWjRfaWU5R2x1ZjhLaXBtOWNoX3hZUnNJdUx1NTJKdU9ac2ptWDlPS2NDWE14eE45a2gtNFdVdjYwZk9lMmVDZDJrS2hMWWk5M01Uaw?oc=5",
+          "title": "จากตัวละครไม่มีชีวิต สู่ดาราที่มีแฟนคลับและค่าตัวหลักล้าน วันนี้ไทยเปิดตัวพระ-นาง AI แล้ว\n #Newsstory #News1 #พระนางAI #กันตนา #ไทยเปิดตัวพระนางAI #การธาร - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMiighBVV95cUxPODhqWHM3Q01SSE1vVVRmbEllN0tJdjhOTWhqRF90RTVaNG14WmI1d055a1pVYTBfNmZqQzJoZVZKendUWXc1ZEtVUXlLcmJkUjZJejR4WWFEazF6S3d5QkFHMVRDT1E3eHBUZ3VVbTdVUzE1TE1BdnhYb1F1aGNIS0t0NkRtNnF0dW9Xbk8yOU01dnVtYW5VMWRNSWpnazJjMzZIY0s4eUdRWHBzWFNyRVZzUXoxbENtRjJ3Z3RIZVUtVVFlYTMybGNoanFQcFQ2Q25lMGYzTkhZdkIxRmRvTmJoZVFneER2ZFFDMGEyZDYwZEQ3cWFoejQzTmhrYWk4cHhUbmk2THZGSnhsZi1nUm5ZUnBrMkVWUktQcW5RcmdjZ2NjOVZmUE02WkNGWFk2S09CaEJ4V01lVThNZ3RHQ0VuQ0xua25QU0xsWTVxVUpFYlpucHhfNk5GbnZrblIxcEpWb1pFVkFMOE50OVRzdjA0ZWlGcHJvSmtFTDZyVFJKdkFTdUt6c1hzVGtCcmhZVkliSEpWMFY0V3U2dVZ3MkJGLXdCOUp5aTh2VmRiTGVUTXpnZmU2VzF1aGlTZFJzZC1pZlJUd0hXdGVyeTRiWWowNkI3eExPVDQ1WEwxUXVzN0JxenBCa1BmcDRsbGY3aVVmTnM5eXZYWGNHbWhxRmp1bnF1VFdlYy1MX2ZLX1RnTXRGaFRVZF9uSmpEaVUtcXRBeFB3dW9xQjlVaXhVQnBPZ0l0bEtqYTNSdVZZcUNITjNEcGdHalpIeE5KQmZpOFFQUjd0dVpDNGNXNVAxSkFYZzlGdXFiM0VvSXVfbnI3cVVZN21id1YwZUYtQUZNeG10Y0trR0hWRUc5MXR5R3BZT0lUVXV4cllRYThQSnBMUGQyOGJaS2tQLXpDeWVUNTdyT3hsTUx6NTlmT1dmcF9ITE5yTllCVV83R1VtSl9RU2lUc3FDNlRpRmlhZ0hQY1cwN3IwT09OQXVSS0NFdjduUmJaOUkzbDREMVUydnR0azRuNm81elFTMFNSaFRwdVVKc0h3TlV3RGJhRVFmblZXcTN4NEJ6M1NmQ0p0OHhuR3RaSjlHOHJ5V09ya01IMmVuSHdFUkNIWG1oWHZpMVlUbkNSaC1Ya2gzczItODVSZmNLYWJVNjRqY3hoQXpwSHBCOVI5MVpoNmN0aERraVZtYjVnYXpjanJmR1YyV1l0V2tMU281aFYwTVh4X093RWo1VDJ0X3NaVWV2MHJpbE45X3gyY0NmOXZPd3NLZzlfTUtNSW4wQmtua2t2VFB3dGh0dDM1cTR4YUxHQ2NjVHl2eER0dHc4aEtjNVNwZXdlbHVLNEpRUHpCWmhkMEVSQWl4TVFUVTBRdw?oc=5",
           "source": "泰国娱乐热点",
           "published": "2026-12-24"
         },
@@ -17768,8 +17846,8 @@ window.DASHBOARD_DATA = {
           "published": "2026-12-24"
         },
         {
-          "title": "จากตัวละครไม่มีชีวิต สู่ดาราที่มีแฟนคลับและค่าตัวหลักล้าน วันนี้ไทยเปิดตัวพระ-นาง AI แล้ว\n #Newsstory #News1 #พระนางAI #กันตนา #ไทยเปิดตัวพระนางAI #การธาร - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMiighBVV95cUxPODhqWHM3Q01SSE1vVVRmbEllN0tJdjhOTWhqRF90RTVaNG14WmI1d055a1pVYTBfNmZqQzJoZVZKendUWXc1ZEtVUXlLcmJkUjZJejR4WWFEazF6S3d5QkFHMVRDT1E3eHBUZ3VVbTdVUzE1TE1BdnhYb1F1aGNIS0t0NkRtNnF0dW9Xbk8yOU01dnVtYW5VMWRNSWpnazJjMzZIY0s4eUdRWHBzWFNyRVZzUXoxbENtRjJ3Z3RIZVUtVVFlYTMybGNoanFQcFQ2Q25lMGYzTkhZdkIxRmRvTmJoZVFneER2ZFFDMGEyZDYwZEQ3cWFoejQzTmhrYWk4cHhUbmk2THZGSnhsZi1nUm5ZUnBrMkVWUktQcW5RcmdjZ2NjOVZmUE02WkNGWFk2S09CaEJ4V01lVThNZ3RHQ0VuQ0xua25QU0xsWTVxVUpFYlpucHhfNk5GbnZrblIxcEpWb1pFVkFMOE50OVRzdjA0ZWlGcHJvSmtFTDZyVFJKdkFTdUt6c1hzVGtCcmhZVkliSEpWMFY0V3U2dVZ3MkJGLXdCOUp5aTh2VmRiTGVUTXpnZmU2VzF1aGlTZFJzZC1pZlJUd0hXdGVyeTRiWWowNkI3eExPVDQ1WEwxUXVzN0JxenBCa1BmcDRsbGY3aVVmTnM5eXZYWGNHbWhxRmp1bnF1VFdlYy1MX2ZLX1RnTXRGaFRVZF9uSmpEaVUtcXRBeFB3dW9xQjlVaXhVQnBPZ0l0bEtqYTNSdVZZcUNITjNEcGdHalpIeE5KQmZpOFFQUjd0dVpDNGNXNVAxSkFYZzlGdXFiM0VvSXVfbnI3cVVZN21id1YwZUYtQUZNeG10Y0trR0hWRUc5MXR5R3BZT0lUVXV4cllRYThQSnBMUGQyOGJaS2tQLXpDeWVUNTdyT3hsTUx6NTlmT1dmcF9ITE5yTllCVV83R1VtSl9RU2lUc3FDNlRpRmlhZ0hQY1cwN3IwT09OQXVSS0NFdjduUmJaOUkzbDREMVUydnR0azRuNm81elFTMFNSaFRwdVVKc0h3TlV3RGJhRVFmblZXcTN4NEJ6M1NmQ0p0OHhuR3RaSjlHOHJ5V09ya01IMmVuSHdFUkNIWG1oWHZpMVlUbkNSaC1Ya2gzczItODVSZmNLYWJVNjRqY3hoQXpwSHBCOVI5MVpoNmN0aERraVZtYjVnYXpjanJmR1YyV1l0V2tMU281aFYwTVh4X093RWo1VDJ0X3NaVWV2MHJpbE45X3gyY0NmOXZPd3NLZzlfTUtNSW4wQmtua2t2VFB3dGh0dDM1cTR4YUxHQ2NjVHl2eER0dHc4aEtjNVNwZXdlbHVLNEpRUHpCWmhkMEVSQWl4TVFUVTBRdw?oc=5",
+          "title": "\"สวีข่าย\" สุดละมุน ตกแฟนไทยหนักมาก เผยเบื้องหลังการทำงานในซีรีส์สนุกสนาน - TrueID",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55YW1LVzh3cUdnVmExQ1FBSWk1VDhwZEwyR1luaXo3RmN5bHZyYjBKOFVCRG5hNi1mc0J0M3p2S1lUMGhORV9HUmNkajNUeUpyU21qZVZucVNRWFZfa2JUbV9B?oc=5",
           "source": "泰国娱乐热点",
           "published": "2026-12-24"
         },
@@ -17789,12 +17867,6 @@ window.DASHBOARD_DATA = {
           "title": "อาลัย \"คนบันเทิง-ดารา\" สิ้นแสง ปี 2568 - Thai PBS",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzcEp0R3hkaGxpd0ZtNkZoMHRIQUFzQTNzNENkRkY2VzBiOE16OWxDQ09WMkxDOWl0XzVSYm85ZDdzZm4xZXo5MHJfSlQxemVqaXdoZWZUaHI?oc=5",
           "source": "泰国娱乐热点",
-          "published": "2026-12-24"
-        },
-        {
-          "title": "Arrora Salwa Sedar Tak Pandai Menyanyi, Kini Fokus Pada Bidang Lakonan - Budiey",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMm4wSS1fazM4Yy1SS05Xd2pmMWhQU21TMzZadF9nRXpwMTlsQWJJQlBUOFRuNGlpTVQ1Sk9qS2pHYjI5NDl2bDBiYVpBbzU3dFNfVG1ZQ3hKZGRFWERxZ2M2NWNqWURTekZpcE9UZXRRbUJOT0JhR0tuc0NSMXo0RVlzeFg4MjNkby12V2Z5SWkxMlJ3RWhQTg?oc=5",
-          "source": "马来西亚娱乐热点",
           "published": "2026-12-24"
         },
         {
@@ -17834,13 +17906,19 @@ window.DASHBOARD_DATA = {
           "published": "2026-12-24"
         },
         {
+          "title": "Björn Again Bawa Jelajah ABBA Forever Buat Pertama Kali Ke Kuala Lumpur - Budiey",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPODliNHF2WTZwZGFkcFBxSlVQeUhTMlFpcC1ETVEwMksxSkNuMHg1bDhQLXQxeUs0QXMxS2swclVKalJiMWdndTBOUi03N2p4eEpua2lCdTRRRUFsREFWdWdpUF9KR1JmTnFxb2VOZWxjSkpFai04eFJkc3c1OEZJM29mUUVQTk16WXNlakVPVnRXeHZPdXZBdUhoUQ?oc=5",
+          "source": "马来西亚娱乐热点",
+          "published": "2026-12-24"
+        },
+        {
           "title": "\"Saya Pendek & Tak Kacak\" - Shaheizy Sam Buka Cerita - BeritaHarian.sg",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR25fd1c3b05kVTc5TlhSLTZWMnl5YW9FZVpZVkJlcEZQRndWVC1WNWFUazgwazNzLTN4WkNjNk5OTnFweDBqcW1FMjFCNWxwV21LVnhQdDNBQWVoMUVyUXdwRi1fNjh3Q1Q2ZHBabWdwN3BQTU1oeHR5em82M01XNTl5Qm5DN2JaS1BuUE1sZmc2Q3RnWFE2UGVVa0luRFZfNi1JbUd5elF0T0E?oc=5",
           "source": "马来西亚娱乐热点",
           "published": "2026-12-24"
         }
       ],
-      "fetched_at": "2026-12-24 00:56:21",
+      "fetched_at": "2026-12-24 16:00:10",
       "stale": false,
       "source": "泰国 / 马来西亚本地语言 Google News RSS 搜索结果；按文章时间过滤近 7 天"
     }
@@ -17855,7 +17933,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Thai_people_setting_their_candle-lit_krathongs_in_the_Ping_river_at_night_during_Loy_Krathong_2015-10_%2822715933524%29.jpg/330px-Thai_people_setting_their_candle-lit_krathongs_in_the_Ping_river_at_night_during_Loy_Krathong_2015-10_%2822715933524%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 22430,
+      "views_30d": 22503,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -17868,7 +17946,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/LK_03_loy_krathong_yi_peng_san_sai.jpg/330px-LK_03_loy_krathong_yi_peng_san_sai.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 1477,
+      "views_30d": 1486,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -17881,7 +17959,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Songkrant_Khmer.jpg/330px-Songkrant_Khmer.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 948,
+      "views_30d": 990,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -17894,7 +17972,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Songkrant_Khmer.jpg/330px-Songkrant_Khmer.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 948,
+      "views_30d": 990,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -17907,7 +17985,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Celebrating_Eid_in_Tajikistan_10-13-2007.jpg/330px-Celebrating_Eid_in_Tajikistan_10-13-2007.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 956,
+      "views_30d": 1000,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -17920,7 +17998,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Red_lanterns%2C_Spring_Festival%2C_Ditan_Park_Beijing.JPG/330px-Red_lanterns%2C_Spring_Festival%2C_Ditan_Park_Beijing.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 5458,
+      "views_30d": 5737,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -17933,7 +18011,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Red_lanterns%2C_Spring_Festival%2C_Ditan_Park_Beijing.JPG/330px-Red_lanterns%2C_Spring_Festival%2C_Ditan_Park_Beijing.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 5458,
+      "views_30d": 5737,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -17946,7 +18024,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Red_lanterns_on_display_during_Chinese_New_Year_in_San_Francisco.jpg/330px-Red_lanterns_on_display_during_Chinese_New_Year_in_San_Francisco.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 1434,
+      "views_30d": 1529,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -17959,7 +18037,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/25_Largo_do_Senado%2C_Macau_-_panoramio.jpg/330px-25_Largo_do_Senado%2C_Macau_-_panoramio.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 1680,
+      "views_30d": 1731,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -17972,7 +18050,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/VM_3852_Singapore_-_Qu_Yuan_in_a_dragon_boat.jpg/330px-VM_3852_Singapore_-_Qu_Yuan_in_a_dragon_boat.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 2066,
+      "views_30d": 2136,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -17985,7 +18063,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Nativity_tree.jpg/330px-Nativity_tree.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 18098,
+      "views_30d": 29571,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -17998,7 +18076,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Julaftonen_av_Carl_Larsson_1904.jpg/330px-Julaftonen_av_Carl_Larsson_1904.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 2721,
+      "views_30d": 4412,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -18011,7 +18089,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Boxing_Day_lineup.jpg/330px-Boxing_Day_lineup.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 986,
+      "views_30d": 1142,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -18024,7 +18102,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Antique_Valentine_1909_01.jpg/330px-Antique_Valentine_1909_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 1428,
+      "views_30d": 1485,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -18037,7 +18115,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Mother%27s_Day_flowers%28Laoling%2C_China%29.jpg/330px-Mother%27s_Day_flowers%28Laoling%2C_China%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 605,
+      "views_30d": 619,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -18050,7 +18128,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Family_Reading_Hour.jpg/330px-Family_Reading_Hour.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 462,
+      "views_30d": 480,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -18063,7 +18141,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Jack-o%27-lantern_trio.jpg/330px-Jack-o%27-lantern_trio.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 2614,
+      "views_30d": 2698,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -18076,7 +18154,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/DCUSA.Gallery10.TargetBlackFriday.Wikipedia.jpg/330px-DCUSA.Gallery10.TargetBlackFriday.Wikipedia.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 11197,
+      "views_30d": 11224,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -18089,7 +18167,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 31629,
+      "views_30d": 31728,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -18102,7 +18180,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/2020%E5%B9%B411%E6%9C%883%E6%97%A5_%E2%80%9C%E5%A4%8D%E5%85%B4%E5%8F%B7%E2%80%9D%E9%80%81%E5%BF%AB%E9%80%92%EF%BC%81%E6%B9%96%E5%8C%97%E9%A6%96%E5%BC%80%E9%AB%98%E9%93%81%E8%B4%A7%E8%BF%90%E4%B8%93%E5%88%97%E6%9C%8D%E5%8A%A1%E7%94%B5%E5%95%86%E8%BF%90%E8%BE%93.webm/330px--2020%E5%B9%B411%E6%9C%883%E6%97%A5_%E2%80%9C%E5%A4%8D%E5%85%B4%E5%8F%B7%E2%80%9D%E9%80%81%E5%BF%AB%E9%80%92%EF%BC%81%E6%B9%96%E5%8C%97%E9%A6%96%E5%BC%80%E9%AB%98%E9%93%81%E8%B4%A7%E8%BF%90%E4%B8%93%E5%88%97%E6%9C%8D%E5%8A%A1%E7%94%B5%E5%95%86%E8%BF%90%E8%BE%93.webm.jpg",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 679,
+      "views_30d": 693,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -18115,7 +18193,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Observance_of_International_Workers%27_Day_RGBY.svg/330px-Observance_of_International_Workers%27_Day_RGBY.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 462,
+      "views_30d": 488,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -18128,7 +18206,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 1718,
+      "views_30d": 1923,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -18141,7 +18219,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f6/%E6%97%A5-order.gif?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 5292,
+      "views_30d": 5463,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -18154,7 +18232,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Frauentag_1914_Heraus_mit_dem_Frauenwahlrecht.jpg/330px-Frauentag_1914_Heraus_mit_dem_Frauenwahlrecht.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 543,
+      "views_30d": 576,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -18167,7 +18245,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/No%C3%ABl_Coypel_-_Resurrection_of_Christ_%28large_version%29.jpg/330px-No%C3%ABl_Coypel_-_Resurrection_of_Christ_%28large_version%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 2328,
+      "views_30d": 2422,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -18180,7 +18258,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/1_Wesak_Day_%28in_Thailand%29_2007.jpg/330px-1_Wesak_Day_%28in_Thailand%29_2007.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 408,
+      "views_30d": 414,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -18193,7 +18271,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Thaipusam_Murugan.jpg/330px-Thaipusam_Murugan.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 185,
+      "views_30d": 189,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -18206,7 +18284,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Magha_Puja.jpg/330px-Magha_Puja.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 502,
+      "views_30d": 526,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -18219,7 +18297,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/%E7%8E%89%E7%9A%87%E5%A4%A7%E5%B8%9D%E7%95%AB%E5%83%8F.jpg/330px-%E7%8E%89%E7%9A%87%E5%A4%A7%E5%B8%9D%E7%95%AB%E5%83%8F.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 9671,
+      "views_30d": 10036,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -18232,7 +18310,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/%E5%8C%97%E6%96%97%E4%B9%9D%E7%9A%87%E6%98%9F%E5%90%9B.jpg/330px-%E5%8C%97%E6%96%97%E4%B9%9D%E7%9A%87%E6%98%9F%E5%90%9B.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 781,
+      "views_30d": 795,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -18245,7 +18323,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 112,
+      "views_30d": 115,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -18258,7 +18336,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Star_Wars_Day_May_The_Fourth.svg/330px-Star_Wars_Day_May_The_Fourth.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 1604,
+      "views_30d": 1704,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -18271,7 +18349,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Larry_Shaw%2C_the_founder_of_Pi_Day%2C_at_the_Exploratorium_in_San_Francisco--2007_March_21.jpg/330px-Larry_Shaw%2C_the_founder_of_Pi_Day%2C_at_the_Exploratorium_in_San_Francisco--2007_March_21.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 129,
+      "views_30d": 131,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -18284,7 +18362,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Chocolate.jpg/330px-Chocolate.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 57,
+      "views_30d": 60,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -18297,7 +18375,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Noto_Emoji_v2.034_1f4c6.svg/330px-Noto_Emoji_v2.034_1f4c6.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 592,
+      "views_30d": 613,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -18310,7 +18388,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Barbie_Logo.svg/330px-Barbie_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 30785,
+      "views_30d": 31797,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -18323,7 +18401,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 40876,
+      "views_30d": 41985,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -18336,7 +18414,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/2018_San_Francisco_Pride.jpg/330px-2018_San_Francisco_Pride.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 219,
+      "views_30d": 230,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -18349,7 +18427,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 545,
+      "views_30d": 578,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -18362,7 +18440,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Stamp_of_Indonesia_-_2004_-_Colnect_773779_-_Hari_Guru_-_National_Teacher_s_Day.jpeg/330px-Stamp_of_Indonesia_-_2004_-_Colnect_773779_-_Hari_Guru_-_National_Teacher_s_Day.jpeg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 420,
+      "views_30d": 433,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -18375,7 +18453,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Kindness_Awareness_March2.jpg/330px-Kindness_Awareness_March2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 1246,
+      "views_30d": 1268,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -18388,7 +18466,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Lopburi_Prang_Sam_Yot_2.jpg/330px-Lopburi_Prang_Sam_Yot_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 493,
+      "views_30d": 502,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -18401,7 +18479,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Eastern_District_Dragon_Boat_Race_-_2008-06-01_10h27m16s_SN201415.JPG/330px-Eastern_District_Dragon_Boat_Race_-_2008-06-01_10h27m16s_SN201415.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 215,
+      "views_30d": 224,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -18414,7 +18492,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 3348,
+      "views_30d": 3474,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -18427,7 +18505,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 133,
+      "views_30d": 134,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -18440,7 +18518,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/2018_San_Francisco_Pride.jpg/330px-2018_San_Francisco_Pride.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 14:49:30",
-      "views_30d": 83571,
+      "views_30d": 86050,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -18454,7 +18532,7 @@ window.DASHBOARD_DATA = {
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 14:49:30",
       "wiki_title_resolved": "Rocket Festival",
-      "views_30d": 796,
+      "views_30d": 821,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     },
@@ -18467,7 +18545,7 @@ window.DASHBOARD_DATA = {
       "wiki_thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Gronau_Laga_2.jpg/330px-Gronau_Laga_2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "wiki_via": "action-batch",
       "fetched_at": "2026-11-13 15:30:22",
-      "views_30d": 384,
+      "views_30d": 398,
       "views_30d_asof": "2026-12-23",
       "views_source": "Wikimedia pageviews API (daily, 30d)"
     }
@@ -18476,329 +18554,329 @@ window.DASHBOARD_DATA = {
     "th": [
       {
         "rank": 1,
-        "title": "ซาอุดิอาระเบีย ซูเปอร์ คัพ",
+        "title": "happy new year",
         "traffic": "100+",
         "market": "🇹🇭 泰国实时飙升",
         "date": "2026-12-24",
-        "url": "https://www.google.com/search?q=%E0%B8%8B%E0%B8%B2%E0%B8%AD%E0%B8%B8%E0%B8%94%E0%B8%B4%E0%B8%AD%E0%B8%B2%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%9A%E0%B8%B5%E0%B8%A2%20%E0%B8%8B%E0%B8%B9%E0%B9%80%E0%B8%9B%E0%B8%AD%E0%B8%A3%E0%B9%8C%20%E0%B8%84%E0%B8%B1%E0%B8%9E&gl=th",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国实时飙升] 今日热搜词「ซาอุดิอาระเบีย ซูเปอร์ คัพ」（搜索量 100+）。关联新闻：Shock for Al-Hilal fans: unprecedented record如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
+        "url": "https://www.google.com/search?q=happy%20new%20year&gl=th",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国实时飙升] 今日热搜词「happy new year」（搜索量 100+）。关联新闻：Choose Something For Every Letter In \"Happy N如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
       },
       {
         "rank": 2,
-        "title": "อัลอะฮ์ลีอัสซะอูดี พบ อัล นาสร์ ริยาด",
-        "traffic": "2000+",
+        "title": "งบประมาณ",
+        "traffic": "200+",
         "market": "🇹🇭 泰国实时飙升",
         "date": "2026-12-24",
-        "url": "https://www.google.com/search?q=%E0%B8%AD%E0%B8%B1%E0%B8%A5%E0%B8%AD%E0%B8%B0%E0%B8%AE%E0%B9%8C%E0%B8%A5%E0%B8%B5%E0%B8%AD%E0%B8%B1%E0%B8%AA%E0%B8%8B%E0%B8%B0%E0%B8%AD%E0%B8%B9%E0%B8%94%E0%B8%B5%20%E0%B8%9E%E0%B8%9A%20%E0%B8%AD%E0%B8%B1%E0%B8%A5%20%E0%B8%99%E0%B8%B2%E0%B8%AA%E0%B8%A3%E0%B9%8C%20%E0%B8%A3%E0%B8%B4%E0%B8%A2%E0%B8%B2%E0%B8%94&gl=th",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国实时飙升] 今日热搜词「อัลอะฮ์ลีอัสซะอูดี พบ อัล นาสร์ ริยาด」（搜索量 2000+）。关联新闻：Al Ahli vs Al Nassr Live Updates: Al-Ghamdi s如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
+        "url": "https://www.google.com/search?q=%E0%B8%87%E0%B8%9A%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%B2%E0%B8%93&gl=th",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国实时飙升] 今日热搜词「งบประมาณ」（搜索量 200+）。关联新闻：ครม. เคาะกรอบงบปี 71 เข้มลดรายจ่ายประจำ ชะลอบ如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
       },
       {
         "rank": 3,
-        "title": "อัลนาสเซอร์",
-        "traffic": "500+",
-        "market": "🇹🇭 泰国实时飙升",
-        "date": "2026-12-24",
-        "url": "https://www.google.com/search?q=%E0%B8%AD%E0%B8%B1%E0%B8%A5%E0%B8%99%E0%B8%B2%E0%B8%AA%E0%B9%80%E0%B8%8B%E0%B8%AD%E0%B8%A3%E0%B9%8C&gl=th",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国实时飙升] 今日热搜词「อัลนาสเซอร์」（搜索量 500+）。关联新闻：LIVE ดูบอลสด อัล อาห์ลี พบ อัล นาสเซอร์ สด ซา如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
-      },
-      {
-        "rank": 4,
-        "title": "เวียดนาม",
-        "traffic": "200+",
-        "market": "🇹🇭 泰国实时飙升",
-        "date": "2026-12-24",
-        "url": "https://www.google.com/search?q=%E0%B9%80%E0%B8%A7%E0%B8%B5%E0%B8%A2%E0%B8%94%E0%B8%99%E0%B8%B2%E0%B8%A1&gl=th",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国实时飙升] 今日热搜词「เวียดนาม」（搜索量 200+）。关联新闻：เวียดนามชงเลื่อนเปิด ‘สนามบินลองถั่ญ’ เป็นเดื如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
-      },
-      {
-        "rank": 5,
-        "title": "หวยลาว23/12/69",
-        "traffic": "5000+",
-        "market": "🇹🇭 泰国实时飙升",
-        "date": "2026-12-24",
-        "url": "https://www.google.com/search?q=%E0%B8%AB%E0%B8%A7%E0%B8%A2%E0%B8%A5%E0%B8%B2%E0%B8%A723/12/69&gl=th",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国实时飙升] 今日热搜词「หวยลาว23/12/69」（搜索量 5000+）。关联新闻：หวยลาววันนี้ 23 ธันวาคม 2569 ตรวจผลหวยลาว หวย如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
-      },
-      {
-        "rank": 6,
-        "title": "อีเห็นโอว์สตัน",
-        "traffic": "200+",
-        "market": "🇹🇭 泰国实时飙升",
-        "date": "2026-12-24",
-        "url": "https://www.google.com/search?q=%E0%B8%AD%E0%B8%B5%E0%B9%80%E0%B8%AB%E0%B9%87%E0%B8%99%E0%B9%82%E0%B8%AD%E0%B8%A7%E0%B9%8C%E0%B8%AA%E0%B8%95%E0%B8%B1%E0%B8%99&gl=th",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国实时飙升] 今日热搜词「อีเห็นโอว์สตัน」（搜索量 200+）。关联新闻：ครั้งแรกในไทย พบ “อีเห็นโอว์สตัน” สัตว์ป่าหาย如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
-      },
-      {
-        "rank": 7,
-        "title": "super full moon",
-        "traffic": "500+",
-        "market": "🇹🇭 泰国实时飙升",
-        "date": "2026-12-24",
-        "url": "https://www.google.com/search?q=super%20full%20moon&gl=th",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国实时飙升] 今日热搜词「super full moon」（搜索量 500+）。关联新闻：นับตั้งแต่ปี 1787! “ซูเปอร์ฟูลมูน” คืนคริสต์ม如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
-      },
-      {
-        "rank": 8,
-        "title": "ตารางคะแนนไทยลีก",
-        "traffic": "2000+",
-        "market": "🇹🇭 泰国实时飙升",
-        "date": "2026-12-24",
-        "url": "https://www.google.com/search?q=%E0%B8%95%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B8%B0%E0%B9%81%E0%B8%99%E0%B8%99%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%A5%E0%B8%B5%E0%B8%81&gl=th",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国实时飙升] 今日热搜词「ตารางคะแนนไทยลีก」（搜索量 2000+）。关联新闻：ตารางคะแนน ไทยลีก BYD SEALION 6 ลีก 1 ฤดูกาล 如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
-      },
-      {
-        "rank": 9,
-        "title": "สสบุญญาพร",
-        "traffic": "500+",
-        "market": "🇹🇭 泰国实时飙升",
-        "date": "2026-12-24",
-        "url": "https://www.google.com/search?q=%E0%B8%AA%E0%B8%AA%E0%B8%9A%E0%B8%B8%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%9E%E0%B8%A3&gl=th",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国实时飙升] 今日热搜词「สสบุญญาพร」（搜索量 500+）。关联新闻：ป.ป.ช. ฟัน “บุญญาพร” อดีต สส. จัดสัมมนาเท็จ แ如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
-      },
-      {
-        "rank": 10,
-        "title": "อาฒยา ฐิติกุล",
+        "title": "นิคเคอิ 225",
         "traffic": "100+",
         "market": "🇹🇭 泰国实时飙升",
         "date": "2026-12-24",
-        "url": "https://www.google.com/search?q=%E0%B8%AD%E0%B8%B2%E0%B8%92%E0%B8%A2%E0%B8%B2%20%E0%B8%90%E0%B8%B4%E0%B8%95%E0%B8%B4%E0%B8%81%E0%B8%B8%E0%B8%A5&gl=th",
-        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国实时飙升] 今日热搜词「อาฒยา ฐิติกุล」（搜索量 100+）。关联新闻：2026 ปีที่แทบไม่มีอะไรให้ต้องพิสูจน์ของ จีโน่如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
+        "url": "https://www.google.com/search?q=%E0%B8%99%E0%B8%B4%E0%B8%84%E0%B9%80%E0%B8%84%E0%B8%AD%E0%B8%B4%20225&gl=th",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国实时飙升] 今日热搜词「นิคเคอิ 225」（搜索量 100+）。关联新闻：Trump says chip export control bill could ign如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
+      },
+      {
+        "rank": 4,
+        "title": "พิธีกรพีเค",
+        "traffic": "100+",
+        "market": "🇹🇭 泰国实时飙升",
+        "date": "2026-12-24",
+        "url": "https://www.google.com/search?q=%E0%B8%9E%E0%B8%B4%E0%B8%98%E0%B8%B5%E0%B8%81%E0%B8%A3%E0%B8%9E%E0%B8%B5%E0%B9%80%E0%B8%84&gl=th",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国实时飙升] 今日热搜词「พิธีกรพีเค」（搜索量 100+）。当地社媒高讨论度事件如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
+      },
+      {
+        "rank": 5,
+        "title": "clippers vs warriors",
+        "traffic": "100+",
+        "market": "🇹🇭 泰国实时飙升",
+        "date": "2026-12-24",
+        "url": "https://www.google.com/search?q=clippers%20vs%20warriors&gl=th",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国实时飙升] 今日热搜词「clippers vs warriors」（搜索量 100+）。关联新闻：NBA: Golden State Warriors at Los Angeles Cli如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
+      },
+      {
+        "rank": 6,
+        "title": "เตอร์กิช คัพ",
+        "traffic": "100+",
+        "market": "🇹🇭 泰国实时飙升",
+        "date": "2026-12-24",
+        "url": "https://www.google.com/search?q=%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%81%E0%B8%B4%E0%B8%8A%20%E0%B8%84%E0%B8%B1%E0%B8%9E&gl=th",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国实时飙升] 今日热搜词「เตอร์กิช คัพ」（搜索量 100+）。关联新闻：Jayden Oosterwolde, back on the field after 1如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
+      },
+      {
+        "rank": 7,
+        "title": "lakers vs nuggets",
+        "traffic": "200+",
+        "market": "🇹🇭 泰国实时飙升",
+        "date": "2026-12-24",
+        "url": "https://www.google.com/search?q=lakers%20vs%20nuggets&gl=th",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国实时飙升] 今日热搜词「lakers vs nuggets」（搜索量 200+）。关联新闻：Nikola Jokic applauds ‘partner in crime’ Jama如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
+      },
+      {
+        "rank": 8,
+        "title": "เลเกอส์ พบ นักเก็ตส์",
+        "traffic": "500+",
+        "market": "🇹🇭 泰国实时飙升",
+        "date": "2026-12-24",
+        "url": "https://www.google.com/search?q=%E0%B9%80%E0%B8%A5%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%AA%E0%B9%8C%20%E0%B8%9E%E0%B8%9A%20%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B9%80%E0%B8%81%E0%B9%87%E0%B8%95%E0%B8%AA%E0%B9%8C&gl=th",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国实时飙升] 今日热搜词「เลเกอส์ พบ นักเก็ตส์」（搜索量 500+）。关联新闻：Lakers' Luka Doncic injures right quad agains如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
+      },
+      {
+        "rank": 9,
+        "title": "kex",
+        "traffic": "100+",
+        "market": "🇹🇭 泰国实时飙升",
+        "date": "2026-12-24",
+        "url": "https://www.google.com/search?q=kex&gl=th",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国实时飙升] 今日热搜词「kex」（搜索量 100+）。关联新闻：Musk's SpaceX says it restricted Starlink in 如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
+      },
+      {
+        "rank": 10,
+        "title": "กพ",
+        "traffic": "200+",
+        "market": "🇹🇭 泰国实时飙升",
+        "date": "2026-12-24",
+        "url": "https://www.google.com/search?q=%E0%B8%81%E0%B8%9E&gl=th",
+        "ai_summary": "🤖 AI实时解读：[🇹🇭 泰国实时飙升] 今日热搜词「กพ」（搜索量 200+）。当地社媒高讨论度事件如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
       }
     ],
     "my": [
       {
         "rank": 1,
-        "title": "al-nassr fc",
-        "traffic": "100+",
+        "title": "jewel changi airport",
+        "traffic": "200+",
         "market": "🇲🇾 马来西亚实时飙升",
         "date": "2026-12-24",
-        "url": "https://www.google.com/search?q=al-nassr%20fc&gl=my",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚实时飙升] 今日热搜词「al-nassr fc」（搜索量 100+）。关联新闻：Who is Rakan Al-Ghamdi? Al Nassr youngster sc如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
+        "url": "https://www.google.com/search?q=jewel%20changi%20airport&gl=my",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚实时飙升] 今日热搜词「jewel changi airport」（搜索量 200+）。关联新闻：Man took phone left behind in Jewel Changi Ai如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
       },
       {
         "rank": 2,
-        "title": "christmas eve",
-        "traffic": "200+",
+        "title": "ayob khan mydin pitchay",
+        "traffic": "2000+",
         "market": "🇲🇾 马来西亚实时飙升",
         "date": "2026-12-24",
-        "url": "https://www.google.com/search?q=christmas%20eve&gl=my",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚实时飙升] 今日热搜词「christmas eve」（搜索量 200+）。关联新闻：150 million on alert as deadly cross-country 如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
+        "url": "https://www.google.com/search?q=ayob%20khan%20mydin%20pitchay&gl=my",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚实时飙升] 今日热搜词「ayob khan mydin pitchay」（搜索量 2000+）。关联新闻：Rafizi sahut cabaran Ayob, akan buat sidang m如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
       },
       {
         "rank": 3,
-        "title": "cliff booth",
-        "traffic": "100+",
+        "title": "rhb",
+        "traffic": "2000+",
         "market": "🇲🇾 马来西亚实时飙升",
         "date": "2026-12-24",
-        "url": "https://www.google.com/search?q=cliff%20booth&gl=my",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚实时飙升] 今日热搜词「cliff booth」（搜索量 100+）。关联新闻：‘The Further Mis-Adventures of Cliff Booth’: 如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
+        "url": "https://www.google.com/search?q=rhb&gl=my",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚实时飙升] 今日热搜词「rhb」（搜索量 2000+）。关联新闻：FBM KLCI extends gains in subdued Christmas E如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
       },
       {
         "rank": 4,
-        "title": "al ahli saudi fc lwn al-nassr",
-        "traffic": "1000+",
-        "market": "🇲🇾 马来西亚实时飙升",
-        "date": "2026-12-24",
-        "url": "https://www.google.com/search?q=al%20ahli%20saudi%20fc%20lwn%20al-nassr&gl=my",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚实时飙升] 今日热搜词「al ahli saudi fc lwn al-nassr」（搜索量 1000+）。关联新闻：Liga Pro Saudi: Al-Ahli SFC lwn Al Nassr FC: 如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
-      },
-      {
-        "rank": 5,
-        "title": "al-ahli vs al-nassr",
-        "traffic": "10000+",
-        "market": "🇲🇾 马来西亚实时飙升",
-        "date": "2026-12-24",
-        "url": "https://www.google.com/search?q=al-ahli%20vs%20al-nassr&gl=my",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚实时飙升] 今日热搜词「al-ahli vs al-nassr」（搜索量 10000+）。关联新闻：Postecoglou: Cristiano Ronaldo is ready, he's如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
-      },
-      {
-        "rank": 6,
-        "title": "bn ministers resign asyraf",
-        "traffic": "1000+",
-        "market": "🇲🇾 马来西亚实时飙升",
-        "date": "2026-12-24",
-        "url": "https://www.google.com/search?q=bn%20ministers%20resign%20asyraf&gl=my",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚实时飙升] 今日热搜词「bn ministers resign asyraf」（搜索量 1000+）。关联新闻：All BN cabinet members have tendered resignat如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
-      },
-      {
-        "rank": 7,
-        "title": "simu liu",
-        "traffic": "200+",
-        "market": "🇲🇾 马来西亚实时飙升",
-        "date": "2026-12-24",
-        "url": "https://www.google.com/search?q=simu%20liu&gl=my",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚实时飙升] 今日热搜词「simu liu」（搜索量 200+）。关联新闻：Anthony Mackie and Simu Liu Say They Want to 如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
-      },
-      {
-        "rank": 8,
-        "title": "jang dong joo",
+        "title": "sbs gayo daejeon 2026",
         "traffic": "100+",
         "market": "🇲🇾 马来西亚实时飙升",
         "date": "2026-12-24",
-        "url": "https://www.google.com/search?q=jang%20dong%20joo&gl=my",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚实时飙升] 今日热搜词「jang dong joo」（搜索量 100+）。关联新闻：South Korean actor Jang Dong-joo, 32, now wor如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
+        "url": "https://www.google.com/search?q=sbs%20gayo%20daejeon%202026&gl=my",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚实时飙升] 今日热搜词「sbs gayo daejeon 2026」（搜索量 100+）。关联新闻：BoA, CL and T-ara join IVE, TWS and more for 如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
       },
       {
-        "rank": 9,
-        "title": "former ministers retrieving personal items",
+        "rank": 5,
+        "title": "dr hamid arshat",
         "traffic": "200+",
         "market": "🇲🇾 马来西亚实时飙升",
         "date": "2026-12-24",
-        "url": "https://www.google.com/search?q=former%20ministers%20retrieving%20personal%20items&gl=my",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚实时飙升] 今日热搜词「former ministers retrieving personal items」（搜索量 200+）。关联新闻：Al Carns’s military medals stolen如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
+        "url": "https://www.google.com/search?q=dr%20hamid%20arshat&gl=my",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚实时飙升] 今日热搜词「dr hamid arshat」（搜索量 200+）。关联新闻：Pakar sakit puan Dr Hamid Arshat meninggal du如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
+      },
+      {
+        "rank": 6,
+        "title": "zohran mamdani",
+        "traffic": "100+",
+        "market": "🇲🇾 马来西亚实时飙升",
+        "date": "2026-12-24",
+        "url": "https://www.google.com/search?q=zohran%20mamdani&gl=my",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚实时飙升] 今日热搜词「zohran mamdani」（搜索量 100+）。关联新闻：The left’s patience with Mamdani-Trump is wea如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
+      },
+      {
+        "rank": 7,
+        "title": "kings vs mavericks",
+        "traffic": "100+",
+        "market": "🇲🇾 马来西亚实时飙升",
+        "date": "2026-12-24",
+        "url": "https://www.google.com/search?q=kings%20vs%20mavericks&gl=my",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚实时飙升] 今日热搜词「kings vs mavericks」（搜索量 100+）。关联新闻：Dallas Mavericks vs Sacramento Kings | Decemb如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
+      },
+      {
+        "rank": 8,
+        "title": "zahid hadi after bn exit",
+        "traffic": "5000+",
+        "market": "🇲🇾 马来西亚实时飙升",
+        "date": "2026-12-24",
+        "url": "https://www.google.com/search?q=zahid%20hadi%20after%20bn%20exit&gl=my",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚实时飙升] 今日热搜词「zahid hadi after bn exit」（搜索量 5000+）。关联新闻：Malaysia's king orders cabinet ministers who 如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
+      },
+      {
+        "rank": 9,
+        "title": "快船 - 勇士",
+        "traffic": "100+",
+        "market": "🇲🇾 马来西亚实时飙升",
+        "date": "2026-12-24",
+        "url": "https://www.google.com/search?q=%E5%BF%AB%E8%88%B9%20-%20%E5%8B%87%E5%A3%AB&gl=my",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚实时飙升] 今日热搜词「快船 - 勇士」（搜索量 100+）。关联新闻：伤心之地！勇士近10次在快船主场全部失利 上次赢球是在21年11月如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
       },
       {
         "rank": 10,
-        "title": "arrival card",
-        "traffic": "1000+",
+        "title": "湖人 - 掘金",
+        "traffic": "100+",
         "market": "🇲🇾 马来西亚实时飙升",
         "date": "2026-12-24",
-        "url": "https://www.google.com/search?q=arrival%20card&gl=my",
-        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚实时飙升] 今日热搜词「arrival card」（搜索量 1000+）。关联新闻：Singapore passport holders must submit Malays如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
+        "url": "https://www.google.com/search?q=%E6%B9%96%E4%BA%BA%20-%20%E6%8E%98%E9%87%91&gl=my",
+        "ai_summary": "🤖 AI实时解读：[🇲🇾 马来西亚实时飙升] 今日热搜词「湖人 - 掘金」（搜索量 100+）。关联新闻：东皇与八村膝盖对撞！大腿淤青明显年终大战出战存疑 湖蜜炮轰裁判如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
       }
     ],
-    "updated_at": "2026-12-24 00:56:21 UTC+8",
+    "updated_at": "2026-12-24 16:00:10 UTC+8",
     "global": [
       {
         "rank": 1,
-        "title": "michelle yeoh",
-        "traffic": "200+",
+        "title": "friday",
+        "traffic": "100+",
         "market": "🇺🇸 美国",
         "date": "2026-12-24",
-        "url": "https://www.google.com/search?q=michelle%20yeoh&gl=us",
-        "ai_summary": "🤖 AI实时解读：[🇺🇸 美国] 今日热搜词「michelle yeoh」（搜索量 200+）。关联新闻：Blade Runner 2099 Embraces The Philip K. Dick如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
+        "url": "https://www.google.com/search?q=friday&gl=us",
+        "ai_summary": "🤖 AI实时解读：[🇺🇸 美国] 今日热搜词「friday」（搜索量 100+）。关联新闻：Yosemite under a winter weather advisory Thur如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
       },
       {
         "rank": 2,
-        "title": "supercopa de arabia saudita",
+        "title": "remodeling",
         "traffic": "200+",
         "market": "🇺🇸 美国",
         "date": "2026-12-24",
-        "url": "https://www.google.com/search?q=supercopa%20de%20arabia%20saudita&gl=us",
-        "ai_summary": "🤖 AI实时解读：[🇺🇸 美国] 今日热搜词「supercopa de arabia saudita」（搜索量 200+）。关联新闻：Al Ahli - Al Nassr, en directo: Supercopa de 如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
+        "url": "https://www.google.com/search?q=remodeling&gl=us",
+        "ai_summary": "🤖 AI实时解读：[🇺🇸 美国] 今日热搜词「remodeling」（搜索量 200+）。关联新闻：Remodeling Expert Ben Murphy Outlines How Des如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
       },
       {
         "rank": 3,
-        "title": "bobby shantz",
-        "traffic": "200+",
+        "title": "nicki minaj",
+        "traffic": "100+",
         "market": "🇺🇸 美国",
         "date": "2026-12-24",
-        "url": "https://www.google.com/search?q=bobby%20shantz&gl=us",
-        "ai_summary": "🤖 AI实时解读：[🇺🇸 美国] 今日热搜词「bobby shantz」（搜索量 200+）。关联新闻：Former MVP, Yankees’ World Series champion, d如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
+        "url": "https://www.google.com/search?q=nicki%20minaj&gl=us",
+        "ai_summary": "🤖 AI实时解读：[🇺🇸 美国] 今日热搜词「nicki minaj」（搜索量 100+）。关联新闻：The Number Ones: Nicki Minaj’s “Super Freaky 如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
       },
       {
         "rank": 4,
-        "title": "walb",
+        "title": "isabel may",
         "traffic": "200+",
         "market": "🇺🇸 美国",
         "date": "2026-12-24",
-        "url": "https://www.google.com/search?q=walb&gl=us",
-        "ai_summary": "🤖 AI实时解读：[🇺🇸 美国] 今日热搜词「walb」（搜索量 200+）。关联新闻：Albany police ask for help identifying 3 men 如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
+        "url": "https://www.google.com/search?q=isabel%20may&gl=us",
+        "ai_summary": "🤖 AI实时解读：[🇺🇸 美国] 今日热搜词「isabel may」（搜索量 200+）。关联新闻：Isabel May on Her Hollywood Rise, Finding a M如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
       },
       {
         "rank": 5,
-        "title": "werewulf",
-        "traffic": "2000+",
+        "title": "white",
+        "traffic": "500+",
         "market": "🇺🇸 美国",
         "date": "2026-12-24",
-        "url": "https://www.google.com/search?q=werewulf&gl=us",
-        "ai_summary": "🤖 AI实时解读：[🇺🇸 美国] 今日热搜词「werewulf」（搜索量 2000+）。关联新闻：Robert Eggers’ ‘Werwulf’: First Reactions如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
+        "url": "https://www.google.com/search?q=white&gl=us",
+        "ai_summary": "🤖 AI实时解读：[🇺🇸 美国] 今日热搜词「white」（搜索量 500+）。关联新闻：What we know about the sale of Red Cross head如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
       },
       {
         "rank": 6,
-        "title": "covid flu rsv",
-        "traffic": "500+",
+        "title": "elsa pataky",
+        "traffic": "100+",
         "market": "🇺🇸 美国",
         "date": "2026-12-24",
-        "url": "https://www.google.com/search?q=covid%20flu%20rsv&gl=us",
-        "ai_summary": "🤖 AI实时解读：[🇺🇸 美国] 今日热搜词「covid flu rsv」（搜索量 500+）。关联新闻：‘Tripledemic’ of Flu, Covid and R.S.V. Threat如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
+        "url": "https://www.google.com/search?q=elsa%20pataky&gl=us",
+        "ai_summary": "🤖 AI实时解读：[🇺🇸 美国] 今日热搜词「elsa pataky」（搜索量 100+）。关联新闻：Elsa Pataky shares the rule her family follow如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
       },
       {
         "rank": 7,
-        "title": "devin royal",
-        "traffic": "500+",
+        "title": "costco price reductions tariff refunds",
+        "traffic": "200+",
         "market": "🇺🇸 美国",
         "date": "2026-12-24",
-        "url": "https://www.google.com/search?q=devin%20royal&gl=us",
-        "ai_summary": "🤖 AI实时解读：[🇺🇸 美国] 今日热搜词「devin royal」（搜索量 500+）。关联新闻：Devin Royal arrested in Ohio on multiple char如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
+        "url": "https://www.google.com/search?q=costco%20price%20reductions%20tariff%20refunds&gl=us",
+        "ai_summary": "🤖 AI实时解读：[🇺🇸 美国] 今日热搜词「costco price reductions tariff refunds」（搜索量 200+）。关联新闻：Costco uses tariff refunds to discount custom如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
       },
       {
         "rank": 8,
-        "title": "kelce reaction chiefs patriots game",
-        "traffic": "500+",
+        "title": "texans vs eagles",
+        "traffic": "200+",
         "market": "🇺🇸 美国",
         "date": "2026-12-24",
-        "url": "https://www.google.com/search?q=kelce%20reaction%20chiefs%20patriots%20game&gl=us",
-        "ai_summary": "🤖 AI实时解读：[🇺🇸 美国] 今日热搜词「kelce reaction chiefs patriots game」（搜索量 500+）。关联新闻：Travis Kelce explains what happened on Chiefs如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
+        "url": "https://www.google.com/search?q=texans%20vs%20eagles&gl=us",
+        "ai_summary": "🤖 AI实时解读：[🇺🇸 美国] 今日热搜词「texans vs eagles」（搜索量 200+）。关联新闻：Texans vs. Eagles Injury Report如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
       },
       {
         "rank": 9,
-        "title": "werwulf",
-        "traffic": "5000+",
+        "title": "kiyan anthony",
+        "traffic": "100+",
         "market": "🇺🇸 美国",
         "date": "2026-12-24",
-        "url": "https://www.google.com/search?q=werwulf&gl=us",
-        "ai_summary": "🤖 AI实时解读：[🇺🇸 美国] 今日热搜词「werwulf」（搜索量 5000+）。关联新闻：‘Werwulf’ Review: Death and Destruction in Me如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
+        "url": "https://www.google.com/search?q=kiyan%20anthony&gl=us",
+        "ai_summary": "🤖 AI实时解读：[🇺🇸 美国] 今日热搜词「kiyan anthony」（搜索量 100+）。关联新闻：Syracuse Coach Reveals What Has Changed With 如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
       },
       {
         "rank": 10,
-        "title": "schd dividend growth slowing",
-        "traffic": "1000+",
+        "title": "toyotarou",
+        "traffic": "500+",
         "market": "🇺🇸 美国",
         "date": "2026-12-24",
-        "url": "https://www.google.com/search?q=schd%20dividend%20growth%20slowing&gl=us",
-        "ai_summary": "🤖 AI实时解读：[🇺🇸 美国] 今日热搜词「schd dividend growth slowing」（搜索量 1000+）。关联新闻：SCHD: The 2022 Lead Did Not Last, And This Ti如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
+        "url": "https://www.google.com/search?q=toyotarou&gl=us",
+        "ai_summary": "🤖 AI实时解读：[🇺🇸 美国] 今日热搜词「toyotarou」（搜索量 500+）。关联新闻：Dragon Ball Super's Toyotarou Officially Brin如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
       },
       {
         "rank": 11,
-        "title": "exeter northampton draw referee decisions",
-        "traffic": "100+",
+        "title": "news",
+        "traffic": "2000+",
         "market": "🇬🇧 英国",
         "date": "2026-12-24",
-        "url": "https://www.google.com/search?q=exeter%20northampton%20draw%20referee%20decisions&gl=gb",
-        "ai_summary": "🤖 AI实时解读：[🇬🇧 英国] 今日热搜词「exeter northampton draw referee decisions」（搜索量 100+）。关联新闻：Exeter boss Rob Baxter holds referee talks af如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
+        "url": "https://www.google.com/search?q=news&gl=gb",
+        "ai_summary": "🤖 AI实时解读：[🇬🇧 英国] 今日热搜词「news」（搜索量 2000+）。关联新闻：BBC appeals to UN against Iran after being ca如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
       },
       {
         "rank": 12,
-        "title": "rangers f.c.",
-        "traffic": "1000+",
+        "title": "bishop",
+        "traffic": "200+",
         "market": "🇬🇧 英国",
         "date": "2026-12-24",
-        "url": "https://www.google.com/search?q=rangers%20f.c.&gl=gb",
-        "ai_summary": "🤖 AI实时解读：[🇬🇧 英国] 今日热搜词「rangers f.c.」（搜索量 1000+）。关联新闻：Rangers lose tickets for Hampden & McDiarmid 如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
+        "url": "https://www.google.com/search?q=bishop&gl=gb",
+        "ai_summary": "🤖 AI实时解读：[🇬🇧 英国] 今日热搜词「bishop」（搜索量 200+）。关联新闻：Bishop who stepped in amid scandal denied per如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
       },
       {
         "rank": 13,
-        "title": "tyson fury anthony joshua analysis",
-        "traffic": "200+",
+        "title": "bitcoin zcash price rally anthropic",
+        "traffic": "100+",
         "market": "🇬🇧 英国",
         "date": "2026-12-24",
-        "url": "https://www.google.com/search?q=tyson%20fury%20anthony%20joshua%20analysis&gl=gb",
-        "ai_summary": "🤖 AI实时解读：[🇬🇧 英国] 今日热搜词「tyson fury anthony joshua analysis」（搜索量 200+）。关联新闻：Analysts Have Rewatched Tyson Fury vs Anthony如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
+        "url": "https://www.google.com/search?q=bitcoin%20zcash%20price%20rally%20anthropic&gl=gb",
+        "ai_summary": "🤖 AI实时解读：[🇬🇧 英国] 今日热搜词「bitcoin zcash price rally anthropic」（搜索量 100+）。关联新闻：Anthropic turns cryptography on its head with如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
       },
       {
         "rank": 14,
-        "title": "oxford united fee restriction",
-        "traffic": "200+",
+        "title": "starlink",
+        "traffic": "100+",
         "market": "🇬🇧 英国",
         "date": "2026-12-24",
-        "url": "https://www.google.com/search?q=oxford%20united%20fee%20restriction&gl=gb",
-        "ai_summary": "🤖 AI实时解读：[🇬🇧 英国] 今日热搜词「oxford united fee restriction」（搜索量 200+）。关联新闻：Club Statement如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
+        "url": "https://www.google.com/search?q=starlink&gl=gb",
+        "ai_summary": "🤖 AI实时解读：[🇬🇧 英国] 今日热搜词「starlink」（搜索量 100+）。关联新闻：Musk's SpaceX says it restricted Starlink in 如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
       },
       {
         "rank": 15,
-        "title": "m56",
-        "traffic": "200+",
+        "title": "hospital ship",
+        "traffic": "100+",
         "market": "🇬🇧 英国",
         "date": "2026-12-24",
-        "url": "https://www.google.com/search?q=m56&gl=gb",
-        "ai_summary": "🤖 AI实时解读：[🇬🇧 英国] 今日热搜词「m56」（搜索量 200+）。关联新闻：M60 and M56 RECAP after traffic stopped and l如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
+        "url": "https://www.google.com/search?q=hospital%20ship&gl=gb",
+        "ai_summary": "🤖 AI实时解读：[🇬🇧 英国] 今日热搜词「hospital ship」（搜索量 100+）。关联新闻：In pics: Chinese navy hospital ship Auspiciou如涉及明星/赛事/IP切勿直接搬运肖像，可提炼幽默文案或周边概念做合规二创T恤。"
       }
     ],
     "global_note": "全球栏 = 本次成功抓取的非泰马市场（🇺🇸 美国、🇬🇧 英国、🇯🇵 日本、🇰🇷 韩国、🇸🇬 新加坡、🇮🇩 印尼、🇵🇭 菲律宾）实时飙升，按标题去重后取前 15 条；每条前的国旗标签为来源市场。未抓取成功的市场不参与，不与泰国/马来西亚两栏混排。"
   },
   "live_autocomplete": {
-    "updated_at": "2026-12-24 00:56:22 UTC+8",
+    "updated_at": "2026-12-24 16:00:11 UTC+8",
     "th": [
       {
         "keyword": "เสื้อยืดเปล่า",
@@ -18929,20 +19007,12 @@ window.DASHBOARD_DATA = {
         "rank": 16
       },
       {
-        "keyword": "เสื้อยืดลายสไบ",
-        "source": "Google实时联想",
-        "gl": "TH",
-        "url": "https://www.google.com/search?q=%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B8%B7%E0%B8%94%E0%B8%A5%E0%B8%B2%E0%B8%A2%E0%B8%AA%E0%B9%84%E0%B8%9A&gl=TH",
-        "date": "2026-12-24",
-        "rank": 17
-      },
-      {
         "keyword": "เสื้อยืด ลายไทย",
         "source": "Google实时联想",
         "gl": "TH",
         "url": "https://www.google.com/search?q=%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B8%B7%E0%B8%94%20%E0%B8%A5%E0%B8%B2%E0%B8%A2%E0%B9%84%E0%B8%97%E0%B8%A2&gl=TH",
         "date": "2026-12-24",
-        "rank": 18
+        "rank": 17
       },
       {
         "keyword": "เสื้อยืด ลายสูท",
@@ -18950,7 +19020,7 @@ window.DASHBOARD_DATA = {
         "gl": "TH",
         "url": "https://www.google.com/search?q=%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B8%B7%E0%B8%94%20%E0%B8%A5%E0%B8%B2%E0%B8%A2%E0%B8%AA%E0%B8%B9%E0%B8%97&gl=TH",
         "date": "2026-12-24",
-        "rank": 19
+        "rank": 18
       },
       {
         "keyword": "เสื้อยืด ลายการ์ตูนลิขสิทธิ์",
@@ -18958,7 +19028,7 @@ window.DASHBOARD_DATA = {
         "gl": "TH",
         "url": "https://www.google.com/search?q=%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B8%B7%E0%B8%94%20%E0%B8%A5%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%95%E0%B8%B9%E0%B8%99%E0%B8%A5%E0%B8%B4%E0%B8%82%E0%B8%AA%E0%B8%B4%E0%B8%97%E0%B8%98%E0%B8%B4%E0%B9%8C&gl=TH",
         "date": "2026-12-24",
-        "rank": 20
+        "rank": 19
       },
       {
         "keyword": "เสื้อยืด ลายชุดไทย",
@@ -18966,47 +19036,7 @@ window.DASHBOARD_DATA = {
         "gl": "TH",
         "url": "https://www.google.com/search?q=%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B8%B7%E0%B8%94%20%E0%B8%A5%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B8%E0%B8%94%E0%B9%84%E0%B8%97%E0%B8%A2&gl=TH",
         "date": "2026-12-24",
-        "rank": 21
-      },
-      {
-        "keyword": "เสื้อ ยืด ลาย ทาง",
-        "source": "Google实时联想",
-        "gl": "TH",
-        "url": "https://www.google.com/search?q=%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B9%89%E0%B8%AD%20%E0%B8%A2%E0%B8%B7%E0%B8%94%20%E0%B8%A5%E0%B8%B2%E0%B8%A2%20%E0%B8%97%E0%B8%B2%E0%B8%87&gl=TH",
-        "date": "2026-12-24",
-        "rank": 22
-      },
-      {
-        "keyword": "เสื้อ ยืด ลาย การ์ตูน",
-        "source": "Google实时联想",
-        "gl": "TH",
-        "url": "https://www.google.com/search?q=%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B9%89%E0%B8%AD%20%E0%B8%A2%E0%B8%B7%E0%B8%94%20%E0%B8%A5%E0%B8%B2%E0%B8%A2%20%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%95%E0%B8%B9%E0%B8%99&gl=TH",
-        "date": "2026-12-24",
-        "rank": 23
-      },
-      {
-        "keyword": "เสื้อ ยืด ลาย",
-        "source": "Google实时联想",
-        "gl": "TH",
-        "url": "https://www.google.com/search?q=%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B9%89%E0%B8%AD%20%E0%B8%A2%E0%B8%B7%E0%B8%94%20%E0%B8%A5%E0%B8%B2%E0%B8%A2&gl=TH",
-        "date": "2026-12-24",
-        "rank": 24
-      },
-      {
-        "keyword": "เสื้อ ยืด ลาย ดอก",
-        "source": "Google实时联想",
-        "gl": "TH",
-        "url": "https://www.google.com/search?q=%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B9%89%E0%B8%AD%20%E0%B8%A2%E0%B8%B7%E0%B8%94%20%E0%B8%A5%E0%B8%B2%E0%B8%A2%20%E0%B8%94%E0%B8%AD%E0%B8%81&gl=TH",
-        "date": "2026-12-24",
-        "rank": 25
-      },
-      {
-        "keyword": "เสื้อ ยืด ลาย ทหาร",
-        "source": "Google实时联想",
-        "gl": "TH",
-        "url": "https://www.google.com/search?q=%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B9%89%E0%B8%AD%20%E0%B8%A2%E0%B8%B7%E0%B8%94%20%E0%B8%A5%E0%B8%B2%E0%B8%A2%20%E0%B8%97%E0%B8%AB%E0%B8%B2%E0%B8%A3&gl=TH",
-        "date": "2026-12-24",
-        "rank": 26
+        "rank": 20
       },
       {
         "keyword": "เสื้อยืดลาย",
@@ -19014,7 +19044,7 @@ window.DASHBOARD_DATA = {
         "gl": "TH",
         "url": "https://www.youtube.com/results?search_query=%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B8%B7%E0%B8%94%E0%B8%A5%E0%B8%B2%E0%B8%A2&gl=TH",
         "date": "2026-12-24",
-        "rank": 27
+        "rank": 21
       },
       {
         "keyword": "เสื้อยืดลายพราง",
@@ -19022,7 +19052,7 @@ window.DASHBOARD_DATA = {
         "gl": "TH",
         "url": "https://www.youtube.com/results?search_query=%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B8%B7%E0%B8%94%E0%B8%A5%E0%B8%B2%E0%B8%A2%E0%B8%9E%E0%B8%A3%E0%B8%B2%E0%B8%87&gl=TH",
         "date": "2026-12-24",
-        "rank": 28
+        "rank": 22
       },
       {
         "keyword": "เสื้อยืดลายสวยๆ",
@@ -19030,7 +19060,15 @@ window.DASHBOARD_DATA = {
         "gl": "TH",
         "url": "https://www.youtube.com/results?search_query=%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B8%B7%E0%B8%94%E0%B8%A5%E0%B8%B2%E0%B8%A2%E0%B8%AA%E0%B8%A7%E0%B8%A2%E0%B9%86&gl=TH",
         "date": "2026-12-24",
-        "rank": 29
+        "rank": 23
+      },
+      {
+        "keyword": "เสื้อยืดลายไทย",
+        "source": "YouTube实时联想",
+        "gl": "TH",
+        "url": "https://www.youtube.com/results?search_query=%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B8%B7%E0%B8%94%E0%B8%A5%E0%B8%B2%E0%B8%A2%E0%B9%84%E0%B8%97%E0%B8%A2&gl=TH",
+        "date": "2026-12-24",
+        "rank": 24
       },
       {
         "keyword": "เสื้อสกรีน ราคาถูก",
@@ -19038,7 +19076,7 @@ window.DASHBOARD_DATA = {
         "gl": "TH",
         "url": "https://www.google.com/search?q=%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%AA%E0%B8%81%E0%B8%A3%E0%B8%B5%E0%B8%99%20%E0%B8%A3%E0%B8%B2%E0%B8%84%E0%B8%B2%E0%B8%96%E0%B8%B9%E0%B8%81&gl=TH",
         "date": "2026-12-24",
-        "rank": 30
+        "rank": 25
       },
       {
         "keyword": "เสื้อสกรีน dtg",
@@ -19046,7 +19084,7 @@ window.DASHBOARD_DATA = {
         "gl": "TH",
         "url": "https://www.google.com/search?q=%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%AA%E0%B8%81%E0%B8%A3%E0%B8%B5%E0%B8%99%20dtg&gl=TH",
         "date": "2026-12-24",
-        "rank": 31
+        "rank": 26
       },
       {
         "keyword": "เสื้อสกรีน dtf",
@@ -19054,7 +19092,7 @@ window.DASHBOARD_DATA = {
         "gl": "TH",
         "url": "https://www.google.com/search?q=%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%AA%E0%B8%81%E0%B8%A3%E0%B8%B5%E0%B8%99%20dtf&gl=TH",
         "date": "2026-12-24",
-        "rank": 32
+        "rank": 27
       },
       {
         "keyword": "เสื้อสกรีน dft",
@@ -19062,7 +19100,7 @@ window.DASHBOARD_DATA = {
         "gl": "TH",
         "url": "https://www.google.com/search?q=%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%AA%E0%B8%81%E0%B8%A3%E0%B8%B5%E0%B8%99%20dft&gl=TH",
         "date": "2026-12-24",
-        "rank": 33
+        "rank": 28
       },
       {
         "keyword": "เสื้อสกรีน ใกล้ฉัน",
@@ -19070,7 +19108,7 @@ window.DASHBOARD_DATA = {
         "gl": "TH",
         "url": "https://www.google.com/search?q=%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%AA%E0%B8%81%E0%B8%A3%E0%B8%B5%E0%B8%99%20%E0%B9%83%E0%B8%81%E0%B8%A5%E0%B9%89%E0%B8%89%E0%B8%B1%E0%B8%99&gl=TH",
         "date": "2026-12-24",
-        "rank": 34
+        "rank": 29
       },
       {
         "keyword": "เสื้อสกรีน ราคา",
@@ -19078,7 +19116,7 @@ window.DASHBOARD_DATA = {
         "gl": "TH",
         "url": "https://www.google.com/search?q=%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%AA%E0%B8%81%E0%B8%A3%E0%B8%B5%E0%B8%99%20%E0%B8%A3%E0%B8%B2%E0%B8%84%E0%B8%B2&gl=TH",
         "date": "2026-12-24",
-        "rank": 35
+        "rank": 30
       },
       {
         "keyword": "เสื้อสกรีน dtg คือ",
@@ -19086,7 +19124,7 @@ window.DASHBOARD_DATA = {
         "gl": "TH",
         "url": "https://www.google.com/search?q=%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%AA%E0%B8%81%E0%B8%A3%E0%B8%B5%E0%B8%99%20dtg%20%E0%B8%84%E0%B8%B7%E0%B8%AD&gl=TH",
         "date": "2026-12-24",
-        "rank": 36
+        "rank": 31
       },
       {
         "keyword": "เสื้อสกรีน ซักยังไง",
@@ -19094,7 +19132,7 @@ window.DASHBOARD_DATA = {
         "gl": "TH",
         "url": "https://www.google.com/search?q=%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%AA%E0%B8%81%E0%B8%A3%E0%B8%B5%E0%B8%99%20%E0%B8%8B%E0%B8%B1%E0%B8%81%E0%B8%A2%E0%B8%B1%E0%B8%87%E0%B9%84%E0%B8%87&gl=TH",
         "date": "2026-12-24",
-        "rank": 37
+        "rank": 32
       },
       {
         "keyword": "เสื้อสําเร็จรูป",
@@ -19102,7 +19140,7 @@ window.DASHBOARD_DATA = {
         "gl": "TH",
         "url": "https://www.youtube.com/results?search_query=%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%AA%E0%B9%8D%E0%B8%B2%E0%B9%80%E0%B8%A3%E0%B9%87%E0%B8%88%E0%B8%A3%E0%B8%B9%E0%B8%9B&gl=TH",
         "date": "2026-12-24",
-        "rank": 38
+        "rank": 33
       },
       {
         "keyword": "เสื้อสกรีน",
@@ -19110,13 +19148,53 @@ window.DASHBOARD_DATA = {
         "gl": "TH",
         "url": "https://www.youtube.com/results?search_query=%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%AA%E0%B8%81%E0%B8%A3%E0%B8%B5%E0%B8%99&gl=TH",
         "date": "2026-12-24",
-        "rank": 39
+        "rank": 34
       },
       {
         "keyword": "เสื้อวง nirvana",
         "source": "Google实时联想",
         "gl": "TH",
         "url": "https://www.google.com/search?q=%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%A7%E0%B8%87%20nirvana&gl=TH",
+        "date": "2026-12-24",
+        "rank": 35
+      },
+      {
+        "keyword": "เสื้อวง metallica",
+        "source": "Google实时联想",
+        "gl": "TH",
+        "url": "https://www.google.com/search?q=%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%A7%E0%B8%87%20metallica&gl=TH",
+        "date": "2026-12-24",
+        "rank": 36
+      },
+      {
+        "keyword": "เสื้อวง avenged sevenfold",
+        "source": "Google实时联想",
+        "gl": "TH",
+        "url": "https://www.google.com/search?q=%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%A7%E0%B8%87%20avenged%20sevenfold&gl=TH",
+        "date": "2026-12-24",
+        "rank": 37
+      },
+      {
+        "keyword": "เสื้อวง linkin park",
+        "source": "Google实时联想",
+        "gl": "TH",
+        "url": "https://www.google.com/search?q=%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%A7%E0%B8%87%20linkin%20park&gl=TH",
+        "date": "2026-12-24",
+        "rank": 38
+      },
+      {
+        "keyword": "เสื้อวง oasis",
+        "source": "Google实时联想",
+        "gl": "TH",
+        "url": "https://www.google.com/search?q=%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%A7%E0%B8%87%20oasis&gl=TH",
+        "date": "2026-12-24",
+        "rank": 39
+      },
+      {
+        "keyword": "เสื้อวง sweet mullet",
+        "source": "Google实时联想",
+        "gl": "TH",
+        "url": "https://www.google.com/search?q=%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%A7%E0%B8%87%20sweet%20mullet&gl=TH",
         "date": "2026-12-24",
         "rank": 40
       }
@@ -25121,7 +25199,7 @@ window.DASHBOARD_DATA = {
     }
   },
   "search_rankings_archive": {
-    "archived_at": "2026-12-24 00:56:21",
+    "archived_at": "2026-12-24 16:00:10",
     "snapshot_date": "2026-10-16",
     "reason": "人工基线 69 天未更新；原 14 天趋势曲线为写死数据",
     "data": {
